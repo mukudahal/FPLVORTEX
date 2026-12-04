@@ -1682,6 +1682,146 @@
           "awayGoals": 2
         }
       ]
+    },
+    {
+      "fixtureId": 121,
+      "homeTeamCode": 7,
+      "awayTeamCode": 11,
+      "versions": [
+        {
+          "observedAt": "2026-12-04T15:08:03.314Z",
+          "event": 13,
+          "kickoffTime": "2026-12-02T20:15:00Z",
+          "homeGoals": 2,
+          "awayGoals": 1
+        }
+      ]
+    },
+    {
+      "fixtureId": 122,
+      "homeTeamCode": 91,
+      "awayTeamCode": 36,
+      "versions": [
+        {
+          "observedAt": "2026-12-04T15:08:03.314Z",
+          "event": 13,
+          "kickoffTime": "2026-12-02T20:15:00Z",
+          "homeGoals": 0,
+          "awayGoals": 0
+        }
+      ]
+    },
+    {
+      "fixtureId": 123,
+      "homeTeamCode": 94,
+      "awayTeamCode": 3,
+      "versions": [
+        {
+          "observedAt": "2026-12-04T15:08:03.314Z",
+          "event": 13,
+          "kickoffTime": "2026-12-02T20:15:00Z",
+          "homeGoals": 1,
+          "awayGoals": 1
+        }
+      ]
+    },
+    {
+      "fixtureId": 124,
+      "homeTeamCode": 8,
+      "awayTeamCode": 31,
+      "versions": [
+        {
+          "observedAt": "2026-12-04T15:08:03.314Z",
+          "event": 13,
+          "kickoffTime": "2026-12-02T19:30:00Z",
+          "homeGoals": 2,
+          "awayGoals": 1
+        }
+      ]
+    },
+    {
+      "fixtureId": 125,
+      "homeTeamCode": 9,
+      "awayTeamCode": 40,
+      "versions": [
+        {
+          "observedAt": "2026-12-04T15:08:03.314Z",
+          "event": 13,
+          "kickoffTime": "2026-12-01T20:00:00Z",
+          "homeGoals": 2,
+          "awayGoals": 0
+        }
+      ]
+    },
+    {
+      "fixtureId": 126,
+      "homeTeamCode": 88,
+      "awayTeamCode": 17,
+      "versions": [
+        {
+          "observedAt": "2026-12-04T15:08:03.314Z",
+          "event": 13,
+          "kickoffTime": "2026-12-02T19:30:00Z",
+          "homeGoals": 1,
+          "awayGoals": 1
+        }
+      ]
+    },
+    {
+      "fixtureId": 127,
+      "homeTeamCode": 14,
+      "awayTeamCode": 56,
+      "versions": [
+        {
+          "observedAt": "2026-12-04T15:08:03.314Z",
+          "event": 13,
+          "kickoffTime": "2026-12-02T19:30:00Z",
+          "homeGoals": 2,
+          "awayGoals": 1
+        }
+      ]
+    },
+    {
+      "fixtureId": 128,
+      "homeTeamCode": 43,
+      "awayTeamCode": 2,
+      "versions": [
+        {
+          "observedAt": "2026-12-04T15:08:03.314Z",
+          "event": 13,
+          "kickoffTime": "2026-12-02T19:30:00Z",
+          "homeGoals": 2,
+          "awayGoals": 0
+        }
+      ]
+    },
+    {
+      "fixtureId": 129,
+      "homeTeamCode": 4,
+      "awayTeamCode": 1,
+      "versions": [
+        {
+          "observedAt": "2026-12-04T15:08:03.314Z",
+          "event": 13,
+          "kickoffTime": "2026-12-02T20:15:00Z",
+          "homeGoals": 2,
+          "awayGoals": 1
+        }
+      ]
+    },
+    {
+      "fixtureId": 130,
+      "homeTeamCode": 6,
+      "awayTeamCode": 54,
+      "versions": [
+        {
+          "observedAt": "2026-12-04T15:08:03.314Z",
+          "event": 13,
+          "kickoffTime": "2026-12-03T20:00:00Z",
+          "homeGoals": 1,
+          "awayGoals": 1
+        }
+      ]
     }
   ]
 }
