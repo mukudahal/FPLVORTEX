@@ -1,0 +1,20 @@
+/* Preview scope; retain existing light mode and brand assets. */
+:root[data-vortex-design="universal"]:not([data-theme="light"]) {
+  --bg: var(--vx-surface-canvas-primary);
+  --bg-elevated: var(--vx-surface-elevated-surface);
+  --panel: var(--vx-surface-card-surface);
+  --panel-solid: var(--vx-surface-card-surface);
+  --panel-soft: var(--vx-surface-elevated-surface);
+  --panel-hover: var(--vx-surface-elevated-surface);
+  --text-primary: var(--vx-text-primary);
+  --text-secondary: var(--vx-text-secondary);
+  --text-muted: var(--vx-text-muted);
+  --border: var(--vx-surface-border-subtle);
+  --border-strong: var(--vx-surface-border-active);
+  --accent: var(--vx-semantic-secondary-accent);
+  --success: var(--vx-semantic-positive);
+  --warning: var(--vx-semantic-warning);
+  --font: var(--vx-font-body);
+  --font-mono: var(--vx-font-numeric);
+}
+:root[data-vortex-design="universal"]:not([data-theme="light"]) body { background:var(--bg); font-variant-numeric:tabular-nums lining-nums; }
