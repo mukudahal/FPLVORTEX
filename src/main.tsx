@@ -4,6 +4,7 @@ import { AppErrorBoundary } from './components/AppErrorBoundary';
 import '../brand-kit/design-tokens.css';
 import './styles.css';
 import '../brand-kit/universal/theme.css';
+import '../brand-kit/universal/preview.css';
 
 // Explicit preview; normal website sessions keep their existing theme.
 if (new URLSearchParams(window.location.search).get('vortexDesign') === 'universal') {
