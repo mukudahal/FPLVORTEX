@@ -2,9 +2,13 @@ name: My Team Planner
 on:
   workflow_dispatch:
     inputs:
+      team_id:
+        description: Official FPL Team ID
+        default: '145784'
+        type: string
       horizon:
         description: Upcoming gameweeks from the next deadline
-        default: '8'
+        default: '5'
         type: choice
         options: ['1', '2', '3', '4', '5', '6', '7', '8']
       target_rank:
@@ -46,7 +50,8 @@ jobs:
           VORTEX_COMPLETED_TRANSFERS: ${{ inputs.completed_transfers }}
           VORTEX_ASSUMED_OWNED_PLAYER_ID: ${{ inputs.assumed_owned_player_id }}
           VORTEX_TARGET_RANK: ${{ inputs.target_rank || '10000' }}
-          PLAN_HORIZON: ${{ inputs.horizon || '8' }}
+          PLAN_HORIZON: ${{ inputs.horizon || '5' }}
+          PLAN_TEAM_ID: ${{ inputs.team_id || '145784' }}
           VORTEX_PLAN_CONTEXT: ${{ runner.temp }}/my-team-context.json
         run: |
           node --input-type=module <<'JS'
@@ -55,7 +60,8 @@ jobs:
             horizon: Number(process.env.PLAN_HORIZON),
           }), { mode: 0o600 });
           JS
-          node --import tsx scripts/export-my-team-plan.ts 145784 reports/my-team
+          [[ "$PLAN_TEAM_ID" =~ ^[1-9][0-9]{0,11}$ ]] || { echo "Invalid FPL Team ID"; exit 1; }
+          node --import tsx scripts/export-my-team-plan.ts "$PLAN_TEAM_ID" reports/my-team
       - name: Verify live squad and report transfer alternatives
         run: |
           jq -e '.weeks | length > 0' reports/my-team/plan.json >/dev/null
@@ -71,7 +77,9 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Render lineup and transfer roadmap
         run: node --import tsx scripts/render-my-team-boards.ts reports/my-team/plan.json reports/my-team/graphics
-      - name: Prepare the three PNGs and caption
+      - name: Render one-page cohort intelligence
+        run: node --import tsx scripts/render-cohort-intelligence.ts reports/my-team/plan.json reports/my-team/graphics/FPL_VORTEX_cohort_intelligence.png
+      - name: Prepare four PNGs and caption
         run: |
           gw=$(jq -er '.weeks[0].gw | select(type == "number" and . >= 1 and . <= 38)' reports/my-team/plan.json)
           printf -v padded_gw '%02d' "$gw"
@@ -80,7 +88,8 @@ jobs:
           cp -- reports/my-team/graphics/FPL_VORTEX_transfer_roadmap.png reports/my-team/current/02-FPL-VORTEX-Transfer-Roadmap.png
           cp -- reports/my-team/graphics/FPL_VORTEX_players_to_consider.png reports/my-team/current/03-FPL-VORTEX-Players-to-Consider.png
           cp -- reports/my-team/caption.txt reports/my-team/current/04-FPL-VORTEX-Caption-and-Hashtags.txt
-          test "$(find reports/my-team/current -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 3
+          cp -- reports/my-team/graphics/FPL_VORTEX_cohort_intelligence.png reports/my-team/current/05-FPL-VORTEX-Cohort-Intelligence.png
+          test "$(find reports/my-team/current -maxdepth 1 -type f -name '*.png' | wc -l)" -eq 4
           test "$(find reports/my-team/current -maxdepth 1 -type f -name '*.txt' | wc -l)" -eq 1
       - name: Preserve verified output for connected Drive delivery
         uses: actions/upload-artifact@v4
@@ -89,15 +98,18 @@ jobs:
           path: reports/my-team/current/
           if-no-files-found: error
           retention-days: 7
-      - name: Save the four files in My Drive / My Team
+      - name: Save the five files in My Drive / My Team
         id: drive
         env:
           VORTEX_DRIVE_OAUTH: ${{ secrets.VORTEX_DRIVE_OAUTH }}
           VORTEX_DRIVE_FOLDER_ID: ${{ vars.VORTEX_MY_TEAM_FOLDER_ID || '1-VAcLdUHQgt__sU3yf-RHTBvIsk76dhF' }}
         run: node scripts/save-player-considerations-drive.mjs reports/my-team/current
       - name: Save separate files in the private GitHub release when Drive is unconfigured
-        if: steps.drive.outputs.saved != 'true'
+        if: steps.drive.outputs.saved != 'true' && github.event.repository.private
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: bash scripts/save-my-team-output.sh reports/my-team/current
+      - name: Keep artifact when repository is public and Drive is unconfigured
+        if: steps.drive.outputs.saved != 'true' && !github.event.repository.private
+        run: echo 'Verified artifact retained; private release deliberately skipped. Connected Drive delivery may retrieve the artifact.' >> "$GITHUB_STEP_SUMMARY"

@@ -14,7 +14,7 @@ import {
 } from '../server/repoData.ts';
 import type { Snapshot } from '../src/lib/types.ts';
 
-test('loads primary repository benchmark CSV (667 players) as Tier-1 data source', async () => {
+test('loads dated benchmark CSV only for covered gameweeks', async () => {
   const benchmarks = await getRepoBenchmarks(8);
   assert.equal(benchmarks.count, 667);
   assert.deepEqual(benchmarks.horizonEvents, [8, 9, 10, 11, 12]);
@@ -23,7 +23,7 @@ test('loads primary repository benchmark CSV (667 players) as Tier-1 data source
   const rawSnapshot = JSON.parse(
     await readFile(path.resolve(process.cwd(), 'public/data/fpl-snapshot.json'), 'utf8'),
   ) as Snapshot;
-  const enrichedSnapshot = await enrichSnapshotWithRepoData(rawSnapshot);
+  const enrichedSnapshot = await enrichSnapshotWithRepoData({...rawSnapshot,meta:{...rawSnapshot.meta,nextEventId:8}});
   assert.equal(enrichedSnapshot.players.length, rawSnapshot.players.length);
   assert.deepEqual(enrichedSnapshot.players.map(p=>p.id),rawSnapshot.players.map(p=>p.id));
   assert.equal(enrichedSnapshot.meta.exampleEntryId, null);

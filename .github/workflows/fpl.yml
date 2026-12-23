@@ -1,0 +1,35 @@
+name: FPL published manager transfers
+on:
+  schedule:
+    - cron: "15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fpl-published-manager-tracker
+  cancel-in-progress: false
+jobs:
+  scrape:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Test tracker
+        run: python -m unittest discover -s tests -p test_fpl_tracker.py
+      - name: Capture public manager data
+        env:
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+        run: python scripts/track_fpl_managers.py $FORCE
+      - name: Commit verified public data only
+        run: |
+          git config user.name "fpl-tracker[bot]"
+          git config user.email "fpl-tracker[bot]@users.noreply.github.com"
+          git add data/fpl-managers/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update published FPL manager decisions $(date -u +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main

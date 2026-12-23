@@ -320,3 +320,61 @@ test('official rank goal uses the selected rank, discovered overall league and s
   assert.equal(await readRankGoal(123,10,3,read),null);
   assert.equal(await readRankGoal(123,11,5,read),null);
 });
+
+test('V2 decision policy deducts hits and banking exactly once; higher win bar on hits',async()=>{
+ const {decisionValue,valueBankedFt,extraBankedFt,PERSONAL_V2}=await import('../src/lib/repoModel/decisionPolicy');
+ assert.equal(extraBankedFt(5,1),0);assert.equal(extraBankedFt(1,1),1);
+ assert.equal(valueBankedFt(1,1,2),2);
+ assert.equal(valueBankedFt(5,1,2),0);
+ const a=decisionValue({gross:2.04,hit:0,ftCost:2,addedDefensivePairs:1,variance:0,probWin:.7,continuationGain:2});
+ assert.equal(a.eligible,false);
+ const b=decisionValue({gross:9.5,hit:4,ftCost:2,addedDefensivePairs:0,variance:0,probWin:.59,continuationGain:3.5});
+ assert.equal(b.eligible,false);assert.equal(b.requiredWin,.60);
+ assert.equal(decisionValue({gross:9.5,hit:4,ftCost:2,addedDefensivePairs:0,variance:0,probWin:.61,continuationGain:3.5},PERSONAL_V2).eligible,true);
+});
+test('published first-half chip inventory does not trigger premature new-half chips',()=>{
+ const {snapshot,entry,now}=scenario(17);
+ const spent={...entry,chipsUsed:[{name:'bboost',event:1},{name:'freehit',event:3},{name:'3xc',event:4},{name:'wildcard',event:7}]};
+ const report=buildFiveWeekPlan(snapshot,spent,now,undefined,{horizon:5});
+ assert.deepEqual(report.horizon,[17,18,19,20,21]);
+ assert.ok(report.weeks.every(w=>!w.chip));
+ assert.ok(report.personalAdvisor?.draws===10000);
+});
+test('historical win rate uses settled observations and separates ties',async()=>{
+ const {summarizeDecisionReplay}=await import('../scripts/backtest-personal-decisions');
+ assert.deepEqual(summarizeDecisionReplay([{jointVsHold:5},{jointVsHold:0},{jointVsHold:-1},{}],'jointVsHold'),{sampleSize:3,wins:1,ties:1,losses:1,winRate:1/3,netPoints:4});
+ assert.equal(summarizeDecisionReplay([{}],'transferVsHold').winRate,null);
+});
+
+test('cohort board labels partial coverage, chip denominator and all five next fixtures',async()=>{
+ const {renderCohortBoard,selectCohortTemplate}=await import('../scripts/render-cohort-intelligence');
+ const {snapshot,entry,now}=scenario(17);
+ const report=buildFiveWeekPlan(snapshot,entry,now);
+ const owned=snapshot.players.map((p,i)=>({playerId:p.id,player:p.name,managers:86-i,ownershipPct:(86-i)/86*100}));
+ const selected=selectCohortTemplate(snapshot,owned);
+ assert.equal(selected.xi.length,11);assert.equal(selected.bench.length,4);
+ const status={season:'2026-27',gameweek:16,checkedAt:now.toISOString(),expected:1000,captured:86,repeatTop10k:25,
+  chipCounts:{'3xc':13,none:67,wildcard:1,freehit:2,bboost:3},squadOwnership:owned,mostBought:[],mostSold:[]};
+ const html=renderCohortBoard(snapshot,report,status);
+ assert.match(html,/86 \/ 1,000 managers/);
+ assert.match(html,/GW 17 · 18 · 19 · 20 · 21/);
+ assert.match(html,/Actual published captured managers only/);
+ assert.match(html,/13<\/b>/);
+ assert.equal((html.match(/class="player(?: benchcard)?"/g)??[]).length,15);
+});
+test('planner graphics fit one-page cohort intelligence in Chromium',{skip:process.env.RUN_MY_TEAM_GRAPHICS_TEST!=='1'},async()=>{
+ const {renderCohortBoard,boardSize}=await import('../scripts/render-cohort-intelligence');
+ const {chromium}=await import('@playwright/test');
+ const {snapshot,entry,now}=scenario(17);
+ const report=buildFiveWeekPlan(snapshot,entry,now);
+ const owned=snapshot.players.map((p,i)=>({playerId:p.id,player:p.name,managers:86-i,ownershipPct:(86-i)/86*100}));
+ const status={season:'2026-27',gameweek:16,checkedAt:now.toISOString(),expected:1000,captured:86,repeatTop10k:25,
+  chipCounts:{'3xc':13,none:67,wildcard:1,freehit:2,bboost:3},squadOwnership:owned,mostBought:owned.slice(0,4).map(x=>({player:x.player,count:4})),mostSold:owned.slice(5,9).map(x=>({player:x.player,count:2}))};
+ const browser=await chromium.launch();try{
+  const page=await browser.newPage({viewport:boardSize});
+  await page.setContent(renderCohortBoard(snapshot,report,status));
+  assert.equal(await page.locator('.player').count(),15);
+  const box=await page.evaluate(()=>({width:document.body.scrollWidth,height:document.body.scrollHeight,footer:document.querySelector('.disclosure')!.getBoundingClientRect().bottom,right:document.querySelector('.right')!.getBoundingClientRect().bottom,last:document.querySelector('.right .panel:last-child')!.getBoundingClientRect().bottom}));
+  assert.ok(box.width<=boardSize.width&&box.height<=boardSize.height&&box.footer<=boardSize.height&&box.last<=box.right);
+ }finally{await browser.close()}
+});

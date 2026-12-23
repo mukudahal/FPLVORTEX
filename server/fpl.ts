@@ -334,6 +334,7 @@ function normalizeLeaguePayload(raw: RawRecord, id: string, source: DataSource):
 }
 
 export interface GetEntryOptions {
+  snapshot?: Snapshot;
   force?: boolean;
   gameweek?: number;
 }
@@ -345,7 +346,7 @@ export async function getEntry(id: string, options?: GetEntryOptions): Promise<E
       ? Math.round(options.gameweek)
       : undefined;
   const cacheKey = requestedGw ? `entry:${id}:gw:${requestedGw}` : `entry:${id}`;
-  if (!options?.force) {
+  if (!options?.force && !options?.snapshot) {
     const cached = readCache<EntryData>(cacheKey);
     if (cached) {
       return {
@@ -354,7 +355,7 @@ export async function getEntry(id: string, options?: GetEntryOptions): Promise<E
       };
     }
   }
-  const snapshot = await getSnapshot(Boolean(options?.force));
+  const snapshot = options?.snapshot ?? await getSnapshot(Boolean(options?.force));
   const enriched = enrichPlayers(snapshot, 'balanced');
   try {
     const root = await fetchFplJson<RawRecord>(`/entry/${id}/`, { retries: 1 });

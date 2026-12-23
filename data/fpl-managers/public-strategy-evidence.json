@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "season": "2026-27",
+  "gameweek": 17,
+  "checkedDate": "2026-12-23",
+  "observations": [
+    {"type":"editorial","source":"Premier League Scout","publishedDate":"2026-12-23","url":"https://www.premierleague.com/en/news/4803735/scout-selection-best-fantasy-team-for-gameweek-17","summary":"Scout's GW17 editorial still selects Jacquet and De Cuyper. Its captain preference is Fernandes, with Haaland vice. Thiago and Ouattara are fixture-led alternatives, not confirmed manager transfers."},
+    {"type":"official_rules_guidance","source":"Premier League Scout","publishedDate":"2026-12-23","url":"https://www.premierleague.com/en/news/4362085/how-and-when-to-use-your-chips","summary":"Remaining first-half chips expire after GW19; second-half timing must consider confirmed doubles, blanks and available chips. No need to force a chip that is already used."},
+    {"type":"published_discussion","source":"The FPL Wire","publishedDate":"2026-12-22","url":"https://www.youtube.com/watch?v=zcGBa_Uxbb4","summary":"Public episode description lists festive fixture congestion, striker transfers and Free Hit timing across GW17–19. No individual transfer or chip commitment can be verified from the description."},
+    {"type":"published_discussion","source":"FPL Focal","publishedDate":"2026-12-21","url":"https://podfollow.com/fpl-focal/episode/e2b8439eef88f3dd282e47e52dbd7e864fa08cbf/view","summary":"Public episode listing previews early GW17 team selection and transfer thinking. Exact moves not confirmed from the listing."}
+  ],
+  "policy": "Evidence is separate from official locked transfer and chip records; no copying proprietary rankings, no inference of unpublished transfers, no numerical weight without backtesting."
+}

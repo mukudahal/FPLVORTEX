@@ -10,6 +10,7 @@ import type { ChipGwSimulation, ChipSimulationSummary, OptimizerOptionComparison
 import { computePlayerXPts, computePositionPriors } from './xpts';
 import { runMonteCarlo, mixSeed, type McPath, type McPlayerGw } from './monteCarlo';
 import { nextFreeTransfers, pointsHit, type PlanningChip } from './scoring';
+import { decisionValue, valueBankedFt, type DecisionPolicy } from './decisionPolicy';
 import { createLineupExpectation, gameweekAbsence } from './lineupExpectation';
 import { marginalFtOptionValue } from './marginalFtOption';
 import { expectedFixturePoints } from './playerModel';
@@ -39,6 +40,11 @@ export interface PlannerSimulationInput extends FplReviewSimInput {
   chipPolicy?: 'auto' | 'manual';
   /** Product solver limits the search and diagnostics to the selected next 1–10 GWs. */
   horizonOnly?: boolean;
+  /** Current-half automatic chip limit; manual scenarios remain explicit. */
+  automaticChipThroughGw?: number;
+  /** Personal risk/FT policy; absent leaves existing site solver unchanged. */
+  personalV2?: DecisionPolicy;
+
   /** Authoritative browser-saved decisions. They are constraints, not overwritable suggestions. */
   manualPlan?: Pick<StoredTransferPlan, 'id' | 'name' | 'startGw' | 'transfers' | 'lineups' | 'captains' | 'chips'>;
   /** Hits already committed by manual scenario transfers, charged once in the first GW. */
@@ -101,6 +107,8 @@ export interface PlannerSimulationOutput extends FplReviewSimOutput {
       rollingXPts: number; movingXPts: number; comparedGameweeks: number };
   };
   forecastByGw: Record<number, Record<number, number>>;
+  personalAdvisor?: {rollPath:{gw:number;starters:number[];bench:number[];captainId:number;viceId:number;chip?:PlanningChip;hit:number}[];comparisonPath?:{gw:number;starters:number[];bench:number[];captainId:number;viceId:number;chip?:PlanningChip;hit:number}[];comparisonProbability?:number;draws:number;rollExpectedPoints:number;ftValueNextGw:number;recommended:string; candidates:{label:string;transfers:{outId:number;inId:number}[];hit:number;netExpectedPoints:number;gross:number;ftCost:number;stackCost:number;varianceCost:number;netEV:number;probWin:number;interval80:[number,number];margin:number;requiredWin:number;continuationGain:number;eligible:boolean}[]};
+
   lineupBaselinesByGw: Record<number, { fixedHold: LineupSolution; rollThisWeek: LineupSolution; sameSquadNoChip: LineupSolution }>;
   warnings: string[];
   sourcePlan?: { id: string; name: string; committedGameweeks: number; lockedPlayers: number };
@@ -296,6 +304,7 @@ export function runPlannerSimulation(input: PlannerSimulationInput, onProgress?:
       const value = (p: EnrichedPlayer) => transferOffsets(gw).reduce((sum, o) => sum + Math.pow(decay, o) * (forecastByGw[gw + o]?.[p.id] ?? 0), 0);
       eligible.sort((a, b) => value(b) - value(a) || a.id - b.id).slice(0, 14).forEach(p => pool.add(p.id));
       eligible.sort((a, b) => a.cost - b.cost || value(b) - value(a)).slice(0, 4).forEach(p => pool.add(p.id));
+      if(input.personalV2)eligible.filter(p=>Number.isFinite(p.ownership)&&p.ownership<10).sort((a,b)=>value(b)-value(a)||a.id-b.id).slice(0,4).forEach(p=>pool.add(p.id));
     }
     pools.set(gw, [...pool]);
   }
@@ -516,7 +525,20 @@ export function runPlannerSimulation(input: PlannerSimulationInput, onProgress?:
     return { squad: chip === 'fh' ? state.squad : action.squad, bank: chip === 'fh' ? state.bank : action.bank, sell: chip === 'fh' ? state.sell : action.sell, ft: ftAfter, uses, weeks: [...state.weeks, week], score: state.score + Math.pow(decay, gw - nextGw) * week.netXPts, total: state.total + week.netXPts };
   };
   const searchGws = allGws;
-  const search = (withChips: boolean, firstMoves?: number, firstChipPolicy?: { chip: PlanningChip; mode: 'play' | 'defer' }, noOpeningChip = false): SearchState => {
+  const autoChipAllowed = (gw:number)=>input.automaticChipThroughGw===undefined||gw<=input.automaticChipThroughGw;
+  const defensivePairs=(sq:readonly number[])=>{
+    const clubs=new Map<number,number>();
+    for(const id of sq){const p=byId.get(id)!;if(p.type<=2)clubs.set(p.team,(clubs.get(p.team)??0)+1);}
+    return [...clubs.values()].reduce((n,c)=>n+c*(c-1)/2,0);
+  };
+  const futureAllowed=(state:SearchState,action:Action,gw:number)=>{
+    if(!input.personalV2||gw===nextGw||!action.moves.length)return true;
+    const policy=input.personalV2,hit=pointsHit(action.moves.length,state.ft);
+    const gap=squadValue(action.squad,gw)-squadValue(state.squad,gw)-hit;
+    const bankCost=gw<gws.at(-1)!?valueBankedFt(state.ft,action.moves.length,0,policy.ftPrior):0;
+    return gap-bankCost-policy.stackPenalty*Math.max(0,defensivePairs(action.squad)-defensivePairs(state.squad))>(hit?policy.hitMargin:policy.freeMargin);
+  };
+  const search = (withChips: boolean, firstMoves?: number, firstChipPolicy?: { chip: PlanningChip; mode: 'play' | 'defer' }, noOpeningChip = false, firstAction?: Action): SearchState => {
     let beam: SearchState[] = [initial];
     for (const gw of searchGws) {
       const expanded: SearchState[] = [];
@@ -524,7 +546,7 @@ export function runPlannerSimulation(input: PlannerSimulationInput, onProgress?:
         const hasCommittedMoves = (manualPlan?.transfers[gw]?.length ?? 0) > 0;
         const committed = hasCommittedMoves ? committedAction(state, gw) : null;
         if (hasCommittedMoves && !committed) continue; // Skip branches that invalidate a later saved transfer.
-        const actions = (committed ? [committed] : actionsAt(state, gw))
+        const actions = (committed ? [committed] : gw===nextGw&&firstAction?[firstAction]:actionsAt(state, gw))
           .filter(a => gw !== nextGw || firstMoves === undefined || a.moves.length === firstMoves);
         const fixedChip = chipAt(gw);
         const chipPolicy = gw === nextGw ? firstChipPolicy : undefined;
@@ -548,11 +570,11 @@ export function runPlannerSimulation(input: PlannerSimulationInput, onProgress?:
           continue;
         }
         for (const action of actions) {
-          if (chipPolicy?.mode !== 'play') add(action);
-          if (withChips && input.chipPolicy !== 'manual') for (const chip of ['bb', 'tc'] as const)
-            if (allowedFirstChip(chip) && available(state, gw, chip)) add(action, chip);
+          if (chipPolicy?.mode !== 'play' && (committed||futureAllowed(state,action,gw))) add(action);
+          if (withChips && autoChipAllowed(gw) && input.chipPolicy !== 'manual') for (const chip of ['bb', 'tc'] as const)
+            if (allowedFirstChip(chip) && available(state, gw, chip) && (committed||futureAllowed(state,action,gw))) add(action, chip);
         }
-        if (withChips && input.chipPolicy !== 'manual' && !hasCommittedMoves) for (const chip of ['wc', 'fh'] as const)
+        if (withChips && autoChipAllowed(gw) && input.chipPolicy !== 'manual' && !hasCommittedMoves) for (const chip of ['wc', 'fh'] as const)
           if (allowedFirstChip(chip) && available(state, gw, chip)) {
             const built = rebuild(state, gw, chip);
             if (built) add(built, chip);
@@ -572,7 +594,7 @@ export function runPlannerSimulation(input: PlannerSimulationInput, onProgress?:
         const remaining = searchGws.filter(g => g > gw).reduce((sum, g) => sum + Math.pow(decay, g - nextGw) * lineup(s.squad, g).totalXPts, 0);
         // Remaining chip value helps prevent premature use; no hard-coded play-now threshold.
         const optionValue = withChips ? (['bb', 'tc'] as const).reduce((sum, c) => {
-          const gains = searchGws.filter(g => g > gw && available(s, g, c)).map(g => {
+          const gains = searchGws.filter(g => g > gw && autoChipAllowed(g) && available(s, g, c)).map(g => {
             const l = lineup(s.squad, g);
             return Math.pow(decay, g - nextGw) * (lineup(s.squad, g, c).totalXPts - l.totalXPts);
           });
@@ -646,7 +668,7 @@ export function runPlannerSimulation(input: PlannerSimulationInput, onProgress?:
   let openingPaths: { move: SearchState; roll: SearchState } | undefined;
   const guard = input.openingTransferGuard;
   if (guard && !manualPlan && !requested.length && best.weeks[0]?.moves.length && !best.weeks[0].chip) {
-    const canUseChip = searchGws.some(gw => CHIPS.some(chip => available(initial, gw, chip)));
+    const canUseChip = searchGws.some(gw => autoChipAllowed(gw)&&CHIPS.some(chip => available(initial, gw, chip)));
     const rolling = canUseChip ? search(true, 0, undefined, true) : variants[0];
     const total = (state: SearchState) => r2(state.weeks.slice(0, gws.length).reduce((sum, week) => sum + week.netXPts, 0));
     if (rolling.weeks.length === best.weeks.length && !rolling.weeks[0]?.moves.length) {
@@ -658,6 +680,37 @@ export function runPlannerSimulation(input: PlannerSimulationInput, onProgress?:
       openingTransferDecision = { rolled, gain, minimumGain, immediateHit, rollingXPts, movingXPts, comparedGameweeks: gws.length };
       openingPaths = {move:best,roll:rolling};
       if (rolled) { best = rolling; chipTiming = null; }
+    }
+  }
+  let personalAdvisor:PlannerSimulationOutput['personalAdvisor'];
+  if(input.personalV2&&!manualPlan&&!requested.length&&!best.weeks[0]?.chip){
+    const p=input.personalV2,draws=input.draws??10000;
+    const withChips=searchGws.some(g=>autoChipAllowed(g)&&CHIPS.some(c=>available(initial,g,c)));
+    const roll=search(withChips,0,undefined,true);
+    const candidates=actionsAt(initial,nextGw).filter(a=>a.moves.length).map((action,i)=>({id:'v2_'+i,action,state:search(withChips,action.moves.length,undefined,true,action)}))
+      .filter(c=>c.state.weeks.length===allGws.length&&c.state.weeks[0].moves.length===c.action.moves.length);
+    if(roll.weeks.length===allGws.length){
+      const asPath=(id:string,state:SearchState):McPath=>({id,label:id,hitCost:0,hitAt:g=>state.weeks.find(w=>w.gw===g)?.hitCost??0,lineupAt:g=>state.weeks.find(w=>w.gw===g)?.lineup??null,chipAt:g=>state.weeks.find(w=>w.gw===g)?.chip});
+      const sim=runMonteCarlo({gws,paths:[asPath('v2_roll',roll),...candidates.map(c=>asPath(c.id,c.state))],holdId:'v2_roll',referenceId:'v2_roll',recommendedId:'v2_roll',draws,seed:mixSeed(nextGw,...initial.squad.slice().sort((a,b)=>a-b)),captaincyViceFallback:input.captaincyViceFallback,playerAt:(id,g)=>elements.has(id)&&models.has(id+':'+g)?playerExpectation(id,g).distribution:null});
+      const total=(s:SearchState)=>r2(s.weeks.filter(w=>gws.includes(w.gw)).reduce((sum,w)=>sum+w.netXPts,0));
+      const discount=(s:SearchState)=>s.weeks.filter(w=>gws.includes(w.gw)).reduce((sum,w)=>sum+Math.pow(decay,w.gw-nextGw)*w.netXPts,0);
+      const ftEstimate=gws.includes(nextGw+1)?decay*bankedFtOptionAt({...initial,ft:nextFreeTransfers(initial.ft,0)},nextGw+1):0;
+      const ranked=candidates.flatMap(c=>{
+        const stat=sim.paths.find(x=>x.id===c.id)?.vsReference;if(!stat)return [];
+        const gross=squadValue(c.action.squad,nextGw)-squadValue(initial.squad,nextGw);
+        const hit=c.state.weeks[0].hitCost,ftCost=gws.length>1?valueBankedFt(initial.ft,c.action.moves.length,ftEstimate,p.ftPrior):0;
+        const continuationGain=discount(c.state)-discount(roll);
+        const result=decisionValue({gross,hit,ftCost,addedDefensivePairs:defensivePairs(c.action.squad)-defensivePairs(initial.squad),variance:stat.meanStandardError**2*draws,probWin:stat.probWin,continuationGain},p);
+        return [{state:c.state,label:c.action.moves.map(m=>playerMap.get(m.outId)!.name+' → '+playerMap.get(m.inId)!.name).join(', '),transfers:c.action.moves,hit,netExpectedPoints:total(c.state),gross:r2(gross),ftCost:r2(ftCost),stackCost:r2(result.stackCost),varianceCost:r2(result.varianceCost),netEV:r2(result.net),probWin:stat.probWin,interval80:[stat.deltaP10,stat.deltaP90] as [number,number],margin:result.margin,requiredWin:result.requiredWin,continuationGain:r2(continuationGain),eligible:result.eligible}];
+      }).sort((a,b)=>b.netEV-a.netEV||b.probWin-a.probWin);
+      const selected=ranked.find(c=>c.eligible),comparison=selected??ranked[0];
+      best=selected?.state??roll;chipTiming=null;
+      if(comparison){
+        openingPaths={move:comparison.state,roll};
+        openingTransferDecision={rolled:!selected,gain:r2(comparison.netExpectedPoints-total(roll)),minimumGain:comparison.margin,immediateHit:comparison.hit,rollingXPts:total(roll),movingXPts:comparison.netExpectedPoints,comparedGameweeks:gws.length};
+      }
+      const freeze=(state:SearchState)=>state.weeks.filter(w=>gws.includes(w.gw)).map(w=>({gw:w.gw,starters:w.lineup.starters,bench:w.lineup.bench,captainId:w.lineup.captainId,viceId:w.lineup.viceId,chip:w.chip,hit:w.hitCost}));
+      personalAdvisor={rollPath:freeze(roll),comparisonPath:comparison?freeze(comparison.state):undefined,comparisonProbability:comparison?.probWin,draws,rollExpectedPoints:total(roll),ftValueNextGw:r2(gws.length>1?valueBankedFt(initial.ft,1,ftEstimate,p.ftPrior):0),recommended:selected?.label??'ROLL',candidates:ranked.slice(0,5).map(({state:_,...r})=>r)};
     }
   }
   const holdWeeks = allGws.map(gw => ({ gw, lineup: lineup(initial.squad, gw) }));
@@ -769,13 +822,13 @@ export function runPlannerSimulation(input: PlannerSimulationInput, onProgress?:
   return {
     nextGw, gws, chipHalfGws, freeTransfersNow: initial.ft, freeTransfersAfterRoll: nextFreeTransfers(initial.ft, 0),
     bankTenths: initial.bank, totalSellBudgetTenths, bankedTransferValueNextGw,
-    options, winner, recommendedDecision: openingTransferDecision?.rolled || winner.action === 'ROLL' ? 'ROLL' : 'TRANSFER',
+    options, winner, recommendedDecision: personalAdvisor ? (personalAdvisor.recommended==='ROLL'?'ROLL':'TRANSFER') : openingTransferDecision?.rolled || winner.action === 'ROLL' ? 'ROLL' : 'TRANSFER',
     recommendedChipDecision: { action: firstChip?.gw === nextGw ? 'PLAY' : 'HOLD', chip: firstChip?.gw === nextGw ? CHIP_NAMES[firstChip.chip] : null, gainNow: firstChip?.gw === nextGw ? chipDecision?.gainNow ?? 0 : 0, bestFutureGw: firstChip?.gw ?? null, bestFutureChip: firstChip ? CHIP_NAMES[firstChip.chip] : null, bestFutureGain: chipDecision?.bestGain ?? 0, why: firstChip ? `Joint plan: ${CHIP_LABELS[firstChip.chip]} in GW${firstChip.gw}; re-evaluate before the deadline.` : 'Keep chips available and re-evaluate when data changes.' },
     lineup0: first0.lineup, lineup1: firstOf(1).lineup, lineup2: firstOf(2).lineup,
     squad0: first0.squad, squad1: firstOf(1).squad, squad2: firstOf(2).squad,
     chipSimulations, chipMatrixByGw: matrix,
     multiGwRollout: best.weeks.filter(w => gws.includes(w.gw)).map(w => ({ gw: w.gw, lineup: w.lineup, ftAvailable: w.ftBefore })),
-    monteCarlo, forecastByGw, lineupBaselinesByGw, warnings, transferWeeks: baseline.weeks,
+    monteCarlo, forecastByGw, personalAdvisor, lineupBaselinesByGw, warnings, transferWeeks: baseline.weeks,
     sourcePlan: manualPlan ? { id: manualPlan.id, name: manualPlan.name,
       committedGameweeks: new Set([...Object.keys(manualPlan.transfers), ...Object.keys(manualPlan.lineups), ...Object.keys(manualPlan.captains), ...Object.keys(manualPlan.chips)]).size,
       lockedPlayers: locked.size } : undefined,
