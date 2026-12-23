@@ -1,0 +1,25 @@
+entry_id: null          # your FPL manager ID
+horizon: 6
+discount: 0.9
+hit_margin: 1.5
+free_margin: 0.5
+risk_preference: max_p_reach
+n_sims: 20000
+cache_dir: .cache
+sleep_seconds: 0.5
+history_dir: history    # vaastav data/ folder
+
+factors:
+  enabled: [availability, suspension, rotation]   # passed the ablation
+  workload_tau_days: 8
+  deadline_minutes_before_first_kickoff: 90
+  yellow_rules: [[5, 19, 1], [10, 32, 2], [15, 38, 3]]   # cards, by club match, ban
+  red_ban_matches: 1
+  referee_card_multiplier: 1.0
+  absences: []            # {name: "...", from_gw: 1, to_gw: 1, reason: "..."}
+  manager_changes: []     # {team: "...", gw: 1}  (off until tested)
+  new_manager_weight: 0.5
+  new_manager_games: 4
+  v_M_points_per_0_1m: 0.2   # assumption, set to taste
+  total_managers: 11000000
+  ci_dir: FPL-Core-Insights/data

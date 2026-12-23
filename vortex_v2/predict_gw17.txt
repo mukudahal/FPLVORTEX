@@ -1,0 +1,7 @@
+Erling Haaland: avail=1.00 start=0.97 p60=0.95 mins=82+-14 GW17=5.09 (raw 4.98) 6GW=30.9 (raw 30.2) P(rise)=0.31 P(fall)=0.20 value=-0.041 | no flags
+Bruno Borges Fernandes: avail=1.00 start=0.97 p60=0.92 mins=82+-15 GW17=5.44 (raw 5.41) 6GW=31.2 (raw 31.0) P(rise)=0.17 P(fall)=0.13 value=-0.026 | no flags
+Jeremy Jacquet: avail=1.00 start=0.93 p60=0.91 mins=82+-23 GW17=4.09 (raw 4.07) 6GW=23.6 (raw 23.4) P(rise)=0.12 P(fall)=0.08 value=-0.017 | no flags
+Tarik Muharemović: avail=1.00 start=0.94 p60=0.91 mins=82+-22 GW17=3.58 (raw 3.55) 6GW=24.2 (raw 24.0) P(rise)=0.18 P(fall)=0.09 value=-0.019 | no flags
+Maxim De Cuyper: avail=1.00 start=0.95 p60=0.91 mins=82+-20 GW17=4.34 (raw 4.11) 6GW=23.9 (raw 24.4) P(rise)=0.27 P(fall)=0.17 value=-0.035 | 4 yellows, one from ban | P(ban triggered this GW)=0.17
+price rise {'brier': np.float64(0.01650887079745789), 'base_rate_brier': np.float64(0.022426020109722986)} 
+price fall {'brier': np.float64(0.06787742359801749), 'base_rate_brier': np.float64(0.07278616024973986)}

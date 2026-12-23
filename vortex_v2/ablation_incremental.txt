@@ -1,0 +1,10 @@
+test player-fixtures=34966 gameweeks=46
+                 rmse      mae  brier_start  brier_60  ece_start  dRMSE_hi95  dBrier_hi95
+base          1.92927  0.98199      0.07332   0.07731    0.00687     0.00000      0.00000
+suspension    1.92864  0.98116      0.07323   0.07731    0.00655    -0.00002      0.00009
+rotation      1.92881  0.98152      0.07331   0.07729    0.00729    -0.00011     -0.00000
+fatigue       1.92875  0.98942      0.07325   0.07724    0.00808     0.00106      0.00028
+competitions  1.92973  0.98506      0.07341   0.07739    0.00650     0.00108      0.00017
+KEEP: ['suspension', 'rotation']
+penalties_order actual/expected takers 1.101 others 0.942 n 709
+corners_and_indirect_freekicks_order actual/expected takers 0.99 others 0.953 n 798
