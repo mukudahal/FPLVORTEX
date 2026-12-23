@@ -1,0 +1,471 @@
+{
+  "season": "2026-27",
+  "leagueId": 314,
+  "observedAt": "2026-12-23T18:57:40Z",
+  "selection": "fixed cohort covering screenshot ranks 1–65, including tied ranks",
+  "source": "https://fantasy.premierleague.com/api/leagues-classic/314/standings/",
+  "managers": [
+    {
+      "id": 54837,
+      "rank": 1,
+      "rankSort": 1,
+      "team": "Michael's Team",
+      "points": 1182
+    },
+    {
+      "id": 263770,
+      "rank": 2,
+      "rankSort": 2,
+      "team": "Johan Mandembi",
+      "points": 1178
+    },
+    {
+      "id": 8377701,
+      "rank": 3,
+      "rankSort": 3,
+      "team": "T-TOP",
+      "points": 1175
+    },
+    {
+      "id": 4713363,
+      "rank": 4,
+      "rankSort": 4,
+      "team": "TheDonKibathi",
+      "points": 1174
+    },
+    {
+      "id": 774358,
+      "rank": 5,
+      "rankSort": 5,
+      "team": "Brewdogs Ballers",
+      "points": 1173
+    },
+    {
+      "id": 695378,
+      "rank": 6,
+      "rankSort": 6,
+      "team": "Top VH",
+      "points": 1169
+    },
+    {
+      "id": 551402,
+      "rank": 7,
+      "rankSort": 7,
+      "team": "Andreas Robbo YNWA",
+      "points": 1168
+    },
+    {
+      "id": 6487823,
+      "rank": 8,
+      "rankSort": 8,
+      "team": "Hmhm2027",
+      "points": 1167
+    },
+    {
+      "id": 7563,
+      "rank": 9,
+      "rankSort": 9,
+      "team": "Tayamada-san",
+      "points": 1166
+    },
+    {
+      "id": 33049,
+      "rank": 9,
+      "rankSort": 10,
+      "team": "♣️El Profesor♣️",
+      "points": 1166
+    },
+    {
+      "id": 426058,
+      "rank": 9,
+      "rankSort": 11,
+      "team": "amar koen",
+      "points": 1166
+    },
+    {
+      "id": 799349,
+      "rank": 12,
+      "rankSort": 12,
+      "team": "The Tonali Files",
+      "points": 1166
+    },
+    {
+      "id": 4153423,
+      "rank": 13,
+      "rankSort": 13,
+      "team": "LeWin",
+      "points": 1165
+    },
+    {
+      "id": 3338716,
+      "rank": 14,
+      "rankSort": 14,
+      "team": "Massive Attack",
+      "points": 1163
+    },
+    {
+      "id": 481707,
+      "rank": 15,
+      "rankSort": 15,
+      "team": "Kneesweak Armstrong",
+      "points": 1162
+    },
+    {
+      "id": 469175,
+      "rank": 16,
+      "rankSort": 16,
+      "team": "Up in the Ajer",
+      "points": 1162
+    },
+    {
+      "id": 1654,
+      "rank": 17,
+      "rankSort": 17,
+      "team": "Isak Schrader",
+      "points": 1161
+    },
+    {
+      "id": 7580288,
+      "rank": 17,
+      "rankSort": 18,
+      "team": "Turkish De Ligt",
+      "points": 1161
+    },
+    {
+      "id": 49526,
+      "rank": 19,
+      "rankSort": 19,
+      "team": "Diallo or nothing",
+      "points": 1160
+    },
+    {
+      "id": 99157,
+      "rank": 20,
+      "rankSort": 20,
+      "team": "Candy Kickers",
+      "points": 1160
+    },
+    {
+      "id": 109576,
+      "rank": 20,
+      "rankSort": 21,
+      "team": "A indigo trazis",
+      "points": 1160
+    },
+    {
+      "id": 263454,
+      "rank": 20,
+      "rankSort": 22,
+      "team": "Scholes Royce",
+      "points": 1160
+    },
+    {
+      "id": 563391,
+      "rank": 20,
+      "rankSort": 23,
+      "team": "Unai Believe It",
+      "points": 1160
+    },
+    {
+      "id": 5454446,
+      "rank": 24,
+      "rankSort": 24,
+      "team": "Good, Bad, & Bruno",
+      "points": 1160
+    },
+    {
+      "id": 1422600,
+      "rank": 25,
+      "rankSort": 25,
+      "team": "10PLǍĞǓËŞ UniteĎ",
+      "points": 1159
+    },
+    {
+      "id": 876095,
+      "rank": 26,
+      "rankSort": 26,
+      "team": "Klich Bate",
+      "points": 1159
+    },
+    {
+      "id": 4800950,
+      "rank": 26,
+      "rankSort": 27,
+      "team": "The Swan and Mido",
+      "points": 1159
+    },
+    {
+      "id": 2759830,
+      "rank": 28,
+      "rankSort": 28,
+      "team": "HBK",
+      "points": 1158
+    },
+    {
+      "id": 1038466,
+      "rank": 29,
+      "rankSort": 29,
+      "team": "Epic Hawks Real",
+      "points": 1158
+    },
+    {
+      "id": 1475036,
+      "rank": 29,
+      "rankSort": 30,
+      "team": "Trosßard Challenge",
+      "points": 1158
+    },
+    {
+      "id": 1829025,
+      "rank": 29,
+      "rankSort": 31,
+      "team": "Isik's Team",
+      "points": 1158
+    },
+    {
+      "id": 1483758,
+      "rank": 32,
+      "rankSort": 32,
+      "team": "Lachlan's Team",
+      "points": 1157
+    },
+    {
+      "id": 135772,
+      "rank": 33,
+      "rankSort": 33,
+      "team": "Real Mushypeas",
+      "points": 1157
+    },
+    {
+      "id": 151010,
+      "rank": 33,
+      "rankSort": 34,
+      "team": "Jacquet Patato",
+      "points": 1157
+    },
+    {
+      "id": 8795741,
+      "rank": 35,
+      "rankSort": 35,
+      "team": "Ballon dorgu",
+      "points": 1156
+    },
+    {
+      "id": 68808,
+      "rank": 36,
+      "rankSort": 36,
+      "team": "Beef Cherki",
+      "points": 1156
+    },
+    {
+      "id": 5083767,
+      "rank": 36,
+      "rankSort": 37,
+      "team": "Kinder Mbeumo",
+      "points": 1156
+    },
+    {
+      "id": 1287126,
+      "rank": 38,
+      "rankSort": 38,
+      "team": "Mandalorian & Dorgu",
+      "points": 1156
+    },
+    {
+      "id": 7940727,
+      "rank": 39,
+      "rankSort": 39,
+      "team": "Marcos's Team",
+      "points": 1156
+    },
+    {
+      "id": 892186,
+      "rank": 40,
+      "rankSort": 40,
+      "team": "Boys from Norway",
+      "points": 1156
+    },
+    {
+      "id": 76566,
+      "rank": 41,
+      "rankSort": 41,
+      "team": "Vanilla Rice",
+      "points": 1155
+    },
+    {
+      "id": 45211,
+      "rank": 42,
+      "rankSort": 42,
+      "team": "FC Sabrinside",
+      "points": 1155
+    },
+    {
+      "id": 5801667,
+      "rank": 43,
+      "rankSort": 43,
+      "team": "Xman Voodoo",
+      "points": 1155
+    },
+    {
+      "id": 754869,
+      "rank": 44,
+      "rankSort": 44,
+      "team": "Quantum of Tzolis",
+      "points": 1154
+    },
+    {
+      "id": 5705327,
+      "rank": 45,
+      "rankSort": 45,
+      "team": "Tosh XI",
+      "points": 1154
+    },
+    {
+      "id": 816652,
+      "rank": 46,
+      "rankSort": 46,
+      "team": "Long Live Kimmich",
+      "points": 1154
+    },
+    {
+      "id": 800050,
+      "rank": 47,
+      "rankSort": 47,
+      "team": "The Villans",
+      "points": 1154
+    },
+    {
+      "id": 800710,
+      "rank": 48,
+      "rankSort": 48,
+      "team": "Groß Misconduct",
+      "points": 1153
+    },
+    {
+      "id": 8425180,
+      "rank": 48,
+      "rankSort": 49,
+      "team": "SlapMeSlapMeAgain",
+      "points": 1153
+    },
+    {
+      "id": 379776,
+      "rank": 50,
+      "rankSort": 50,
+      "team": "Viltrumite XI",
+      "points": 1153
+    },
+    {
+      "id": 154290,
+      "rank": 51,
+      "rankSort": 51,
+      "team": "carlosdawg",
+      "points": 1153
+    },
+    {
+      "id": 3720028,
+      "rank": 51,
+      "rankSort": 52,
+      "team": "Kai me a river",
+      "points": 1153
+    },
+    {
+      "id": 8105350,
+      "rank": 51,
+      "rankSort": 53,
+      "team": "Magic rises",
+      "points": 1153
+    },
+    {
+      "id": 2726811,
+      "rank": 54,
+      "rankSort": 54,
+      "team": "The Special Ones",
+      "points": 1153
+    },
+    {
+      "id": 8568048,
+      "rank": 54,
+      "rankSort": 55,
+      "team": "CunhaBelieveIt!",
+      "points": 1153
+    },
+    {
+      "id": 4373347,
+      "rank": 56,
+      "rankSort": 56,
+      "team": "Mozart de Catamarca",
+      "points": 1153
+    },
+    {
+      "id": 5234587,
+      "rank": 57,
+      "rankSort": 57,
+      "team": "YANITED",
+      "points": 1152
+    },
+    {
+      "id": 2332819,
+      "rank": 58,
+      "rankSort": 58,
+      "team": "MatejYNWA",
+      "points": 1152
+    },
+    {
+      "id": 16818,
+      "rank": 59,
+      "rankSort": 59,
+      "team": "Forever Blowin'",
+      "points": 1152
+    },
+    {
+      "id": 79464,
+      "rank": 59,
+      "rankSort": 60,
+      "team": "Iheanacho Libre",
+      "points": 1152
+    },
+    {
+      "id": 661476,
+      "rank": 59,
+      "rankSort": 61,
+      "team": "Estupinan Legends",
+      "points": 1152
+    },
+    {
+      "id": 1937640,
+      "rank": 59,
+      "rankSort": 62,
+      "team": "Brownies",
+      "points": 1152
+    },
+    {
+      "id": 820114,
+      "rank": 63,
+      "rankSort": 63,
+      "team": "HARRY MAGGJAMES",
+      "points": 1152
+    },
+    {
+      "id": 5185099,
+      "rank": 63,
+      "rankSort": 64,
+      "team": "Gavin's Team",
+      "points": 1152
+    },
+    {
+      "id": 160214,
+      "rank": 65,
+      "rankSort": 65,
+      "team": "Bugaga",
+      "points": 1151
+    },
+    {
+      "id": 4022137,
+      "rank": 65,
+      "rankSort": 66,
+      "team": "Iraola Grande",
+      "points": 1151
+    }
+  ]
+}

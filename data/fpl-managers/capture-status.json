@@ -1,0 +1,332 @@
+{
+  "season": "2026-27",
+  "gameweek": 16,
+  "deadline": "2026-12-19T11:00:00Z",
+  "checkedAt": "2026-12-23T19:08:05.987274+00:00",
+  "expected": 66,
+  "captured": 66,
+  "failed": [],
+  "completeGameweek": 16,
+  "settled": true,
+  "mostBought": [
+    {
+      "playerId": 566,
+      "player": "Silva",
+      "count": 8
+    },
+    {
+      "playerId": 40,
+      "player": "Rogers",
+      "count": 7
+    },
+    {
+      "playerId": 79,
+      "player": "Evanilson",
+      "count": 7
+    },
+    {
+      "playerId": 15,
+      "player": "Ødegaard",
+      "count": 6
+    },
+    {
+      "playerId": 115,
+      "player": "De Cuyper",
+      "count": 4
+    },
+    {
+      "playerId": 60,
+      "player": "Hill",
+      "count": 4
+    },
+    {
+      "playerId": 480,
+      "player": "Gibbs-White",
+      "count": 4
+    },
+    {
+      "playerId": 154,
+      "player": "Palmer",
+      "count": 3
+    },
+    {
+      "playerId": 106,
+      "player": "Thiago",
+      "count": 3
+    },
+    {
+      "playerId": 4,
+      "player": "Gabriel",
+      "count": 3
+    }
+  ],
+  "mostSold": [
+    {
+      "playerId": 166,
+      "player": "N.Jackson",
+      "count": 12
+    },
+    {
+      "playerId": 112,
+      "player": "Van Hecke",
+      "count": 11
+    },
+    {
+      "playerId": 426,
+      "player": "B.Fernandes",
+      "count": 7
+    },
+    {
+      "playerId": 53,
+      "player": "Manzambi",
+      "count": 7
+    },
+    {
+      "playerId": 356,
+      "player": "Virgil",
+      "count": 6
+    },
+    {
+      "playerId": 31,
+      "player": "Konsa",
+      "count": 4
+    },
+    {
+      "playerId": 453,
+      "player": "Barnes",
+      "count": 3
+    },
+    {
+      "playerId": 427,
+      "player": "Mbeumo",
+      "count": 2
+    },
+    {
+      "playerId": 40,
+      "player": "Rogers",
+      "count": 2
+    },
+    {
+      "playerId": 496,
+      "player": "Kinsky",
+      "count": 2
+    }
+  ],
+  "captains": [
+    {
+      "playerId": 411,
+      "player": "Haaland",
+      "count": 63
+    },
+    {
+      "playerId": 115,
+      "player": "De Cuyper",
+      "count": 3
+    }
+  ],
+  "repeatTop10k": 5,
+  "squadOwnership": [
+    {
+      "playerId": 411,
+      "player": "Haaland",
+      "managers": 66,
+      "ownershipPct": 100.0
+    },
+    {
+      "playerId": 334,
+      "player": "Muharemović",
+      "managers": 59,
+      "ownershipPct": 89.39
+    },
+    {
+      "playerId": 115,
+      "player": "De Cuyper",
+      "managers": 57,
+      "ownershipPct": 86.36
+    },
+    {
+      "playerId": 124,
+      "player": "Groß",
+      "managers": 57,
+      "ownershipPct": 86.36
+    },
+    {
+      "playerId": 346,
+      "player": "Calvert-Lewin",
+      "managers": 56,
+      "ownershipPct": 84.85
+    },
+    {
+      "playerId": 366,
+      "player": "Wirtz",
+      "managers": 48,
+      "ownershipPct": 72.73
+    },
+    {
+      "playerId": 566,
+      "player": "Silva",
+      "managers": 44,
+      "ownershipPct": 66.67
+    },
+    {
+      "playerId": 166,
+      "player": "N.Jackson",
+      "managers": 44,
+      "ownershipPct": 66.67
+    },
+    {
+      "playerId": 68,
+      "player": "Tavernier",
+      "managers": 41,
+      "ownershipPct": 62.12
+    },
+    {
+      "playerId": 109,
+      "player": "Verbruggen",
+      "managers": 36,
+      "ownershipPct": 54.55
+    },
+    {
+      "playerId": 112,
+      "player": "Van Hecke",
+      "managers": 34,
+      "ownershipPct": 51.52
+    },
+    {
+      "playerId": 40,
+      "player": "Rogers",
+      "managers": 34,
+      "ownershipPct": 51.52
+    },
+    {
+      "playerId": 453,
+      "player": "Barnes",
+      "managers": 29,
+      "ownershipPct": 43.94
+    },
+    {
+      "playerId": 480,
+      "player": "Gibbs-White",
+      "managers": 26,
+      "ownershipPct": 39.39
+    },
+    {
+      "playerId": 60,
+      "player": "Hill",
+      "managers": 24,
+      "ownershipPct": 36.36
+    },
+    {
+      "playerId": 362,
+      "player": "Jacquet",
+      "managers": 23,
+      "ownershipPct": 34.85
+    },
+    {
+      "playerId": 1,
+      "player": "Raya",
+      "managers": 22,
+      "ownershipPct": 33.33
+    },
+    {
+      "playerId": 504,
+      "player": "Vuskovic",
+      "managers": 22,
+      "ownershipPct": 33.33
+    },
+    {
+      "playerId": 426,
+      "player": "B.Fernandes",
+      "managers": 21,
+      "ownershipPct": 31.82
+    },
+    {
+      "playerId": 385,
+      "player": "Trafford",
+      "managers": 20,
+      "ownershipPct": 30.3
+    }
+  ],
+  "provenMostBought": [
+    {
+      "playerId": 480,
+      "player": "Gibbs-White",
+      "count": 1
+    },
+    {
+      "playerId": 566,
+      "player": "Silva",
+      "count": 1
+    },
+    {
+      "playerId": 330,
+      "player": "Bogle",
+      "count": 1
+    },
+    {
+      "playerId": 106,
+      "player": "Thiago",
+      "count": 1
+    },
+    {
+      "playerId": 60,
+      "player": "Hill",
+      "count": 1
+    },
+    {
+      "playerId": 40,
+      "player": "Rogers",
+      "count": 1
+    },
+    {
+      "playerId": 154,
+      "player": "Palmer",
+      "count": 1
+    }
+  ],
+  "provenMostSold": [
+    {
+      "playerId": 426,
+      "player": "B.Fernandes",
+      "count": 2
+    },
+    {
+      "playerId": 31,
+      "player": "Konsa",
+      "count": 1
+    },
+    {
+      "playerId": 356,
+      "player": "Virgil",
+      "count": 1
+    },
+    {
+      "playerId": 166,
+      "player": "N.Jackson",
+      "count": 1
+    },
+    {
+      "playerId": 112,
+      "player": "Van Hecke",
+      "count": 1
+    },
+    {
+      "playerId": 453,
+      "player": "Barnes",
+      "count": 1
+    }
+  ],
+  "normalDecisionHistory": {
+    "observations": 872,
+    "rolls": 376,
+    "hitWeeks": 5,
+    "hitPointsPaid": 20
+  },
+  "provenDecisionHistory": {
+    "observations": 66,
+    "rolls": 31,
+    "hitWeeks": 1,
+    "hitPointsPaid": 4
+  },
+  "hitRoi": null
+}

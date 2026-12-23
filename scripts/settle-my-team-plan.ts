@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
+import { appendDecisionSettlement } from './personal-decision-log';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { gunzipSync } from 'node:zlib';
@@ -35,7 +36,12 @@ export function settleWeek(report:Report, gw:number, snapshot:Snapshot, live:Off
   const positions=new Map([...report.weeks[0].currentSquad,...week.finalSquad].map(p=>[p.id,positionToType(p.position)]));
   const hold=week.fixedHoldLineup;
   const advised={starters:week.starters.map(p=>p.id),bench:week.bench.map(p=>p.id),captainId:week.captain.id,viceId:week.vice.id};
-  const required=[...new Set([...hold.starters,...hold.bench,...advised.starters,...advised.bench])];
+  const rollPath=report.personalAdvisor?.rollPath.find(w=>w.gw===gw);
+  const comparisonPath=report.personalAdvisor?.comparisonPath?.find(w=>w.gw===gw);
+  const required=[...new Set([...hold.starters,...hold.bench,...advised.starters,...advised.bench,...(rollPath?.starters??[]),...(rollPath?.bench??[]),...(comparisonPath?.starters??[]),...(comparisonPath?.bench??[])])];
+  // A comparison squad can contain another legal incoming player, identified using
+  // the official snapshot rather than inventing a position.
+  for(const id of required)if(!positions.has(id)){const p=snapshot.players.find(v=>v.id===id);if(p)positions.set(id,positionToType(p.position));}
   if (byId.size!==live.elements.length || required.some(id=>{
     const s=byId.get(id);
     return !positions.has(id)||!s||!Number.isInteger(s.total_points)||!Number.isInteger(s.minutes)||s.minutes<0||typeof s.played!=='boolean';
@@ -69,7 +75,11 @@ export function settleWeek(report:Report, gw:number, snapshot:Snapshot, live:Off
   return {gw,observedAt,entryId:report.entryId,season:report.season,computedAt:report.computedAt,snapshotAt:report.snapshotAt,
     inputId:report.provenance.snapshotId,modelVersion:report.provenance.modelVersion,revision:report.provenance.revision,
     expectedPoints:week.xPts,realisedAdviceNet:advisedNet,realisedFixedHold:held,realisedGain:advisedNet-held,
-    predictionMinusActual:week.xPts-advisedNet,realisedCaptainExtra:capExtra*(week.chip==='tc'?2:1),
+    predictionMinusActual:week.xPts-advisedNet,
+    realisedV2Roll:rollPath?scoreLineup(rollPath,outcome,rollPath.chip)-rollPath.hit:null,
+    realisedV2Comparison:comparisonPath?scoreLineup(comparisonPath,outcome,comparisonPath.chip)-comparisonPath.hit:null,
+    comparisonProbability:report.personalAdvisor?.comparisonProbability??null,
+    realisedCaptainExtra:capExtra*(week.chip==='tc'?2:1),
     captainRegretAmongAdvisedXI:Math.max(...advised.starters.map(id=>outcome.played(id)?outcome.pts(id):capExtra))-capExtra,
     sameSquadScoringChipEffect:week.chip==='bb'||week.chip==='tc'?advisedNet-noChip:null,
     actualManagerNet:picks.entry_history.points-actualHit,managerOverallRank:picks.entry_history.overall_rank,
@@ -105,6 +115,7 @@ async function main() {
       if (!await writeImmutableArchive(file,settled)) settled=await readExisting();
     }
     results.push(settled);
+    if(gw===report.horizon[0])await appendDecisionSettlement(join(output,'decision-settlements.csv'),report,settled);
   }
   for (const n of [1,3,5]) {
     const rows=results.slice(0,n);
@@ -112,7 +123,12 @@ async function main() {
     const sum=(key:'realisedAdviceNet'|'realisedFixedHold'|'actualManagerNet')=>rows.reduce((total,r)=>total+r[key],0);
     await writeImmutableArchive(join(folder,'first-'+n+'-weeks.json.gz'),{entryId:report.entryId,season:report.season,recommendationSha256:identity,
       modelVersion:report.provenance?.modelVersion,revision:report.provenance?.revision,issuedAt:report.computedAt,observedAt:rows.at(-1)!.observedAt,
-      gameweeks:rows.map(r=>r.gw),advice:sum('realisedAdviceNet'),hold:sum('realisedFixedHold'),manager:sum('actualManagerNet'),gainVsHold:sum('realisedAdviceNet')-sum('realisedFixedHold')});
+      gameweeks:rows.map(r=>r.gw),advice:sum('realisedAdviceNet'),hold:sum('realisedFixedHold'),manager:sum('actualManagerNet'),gainVsHold:sum('realisedAdviceNet')-sum('realisedFixedHold'),
+      calibration:n===report.horizon.length&&rows.every(r=>r.realisedV2Roll!=null&&r.realisedV2Comparison!=null)&&report.personalAdvisor?.comparisonProbability!=null?{
+        forecastProbability:report.personalAdvisor.comparisonProbability,
+        realisedDelta:rows.reduce((s,r)=>s+r.realisedV2Comparison!-r.realisedV2Roll!,0),
+        realisedWin:Number(rows.reduce((s,r)=>s+r.realisedV2Comparison!-r.realisedV2Roll!,0)>0),
+        brier:(report.personalAdvisor.comparisonProbability-Number(rows.reduce((s,r)=>s+r.realisedV2Comparison!-r.realisedV2Roll!,0)>0))**2}:null});
   }
   console.log('Recorded '+results.length+' final gameweeks for recommendation '+identity+'.');
 }

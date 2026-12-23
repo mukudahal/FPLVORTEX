@@ -212,7 +212,9 @@ test('exact parity on 2026/27 scoring rules, FPLReview chip simulator, and paire
 
   assert.equal(sim.options.length, 3);
   assert.equal(sim.chipSimulations.length, 4);
-  assert.ok(sim.chipMatrixByGw.length >= 5);
+  const end=Math.min(snapshot.meta.nextEventId<=19?19:38,snapshot.meta.nextEventId+9);
+  assert.equal(sim.chipMatrixByGw.length,end-snapshot.meta.nextEventId+1);
+  assert.equal(sim.chipMatrixByGw.at(-1)?.gw,end);
   assert.equal(sim.monteCarlo.draws, 400);
   assert.ok(sim.monteCarlo.paths.length >= 2);
   assert.ok(sim.monteCarlo.captains.length >= 3);
