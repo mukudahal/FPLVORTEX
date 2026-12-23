@@ -21,3 +21,11 @@ class TrackerTests(unittest.TestCase):
         self.assertEqual(len(m),1);self.assertEqual(m[0]["captain_id"],411);self.assertEqual(m[0]["points"],70)
         self.assertEqual(len(merge_rows([r],[r],["season","entry","gw"])),1)
 if __name__=="__main__":unittest.main()
+
+class BatchTests(unittest.TestCase):
+    def test_resume_preserves_pinned_members_and_defers_failures(self):
+        from track_fpl_managers import select_batch
+        ids=list(range(1,1001))
+        self.assertEqual(select_batch(ids,set(range(1,67)),[67],3),[68,69,70])
+        self.assertEqual(select_batch(ids,set(ids),[],240),[])
+        self.assertEqual(len(select_batch(ids,{1},[],240)),240)

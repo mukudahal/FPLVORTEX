@@ -1,8 +1,8 @@
 {
   "season": "2026-27",
   "leagueId": 314,
-  "observedAt": "2026-12-23T18:57:40Z",
-  "selection": "fixed cohort covering screenshot ranks 1–65, including tied ranks",
+  "observedAt": "2026-12-23T19:20:22.282461+00:00",
+  "selection": "Fixed 1,000-manager official cohort: original 66 plus 20 individually verified long-term managers and highest-ranked remaining official entries. Not an exact third-party ranking or a representative rank bracket.",
   "source": "https://fantasy.premierleague.com/api/leagues-classic/314/standings/",
   "managers": [
     {
@@ -10,462 +10,8003 @@
       "rank": 1,
       "rankSort": 1,
       "team": "Michael's Team",
-      "points": 1182
+      "points": 1182,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 263770,
       "rank": 2,
       "rankSort": 2,
       "team": "Johan Mandembi",
-      "points": 1178
+      "points": 1178,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 8377701,
       "rank": 3,
       "rankSort": 3,
       "team": "T-TOP",
-      "points": 1175
+      "points": 1175,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 4713363,
       "rank": 4,
       "rankSort": 4,
       "team": "TheDonKibathi",
-      "points": 1174
+      "points": 1174,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 774358,
       "rank": 5,
       "rankSort": 5,
       "team": "Brewdogs Ballers",
-      "points": 1173
+      "points": 1173,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 695378,
       "rank": 6,
       "rankSort": 6,
       "team": "Top VH",
-      "points": 1169
+      "points": 1169,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 551402,
       "rank": 7,
       "rankSort": 7,
       "team": "Andreas Robbo YNWA",
-      "points": 1168
+      "points": 1168,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 6487823,
       "rank": 8,
       "rankSort": 8,
       "team": "Hmhm2027",
-      "points": 1167
+      "points": 1167,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 7563,
       "rank": 9,
       "rankSort": 9,
       "team": "Tayamada-san",
-      "points": 1166
+      "points": 1166,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 33049,
       "rank": 9,
       "rankSort": 10,
       "team": "♣️El Profesor♣️",
-      "points": 1166
+      "points": 1166,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 426058,
       "rank": 9,
       "rankSort": 11,
       "team": "amar koen",
-      "points": 1166
+      "points": 1166,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 799349,
       "rank": 12,
       "rankSort": 12,
       "team": "The Tonali Files",
-      "points": 1166
+      "points": 1166,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 4153423,
       "rank": 13,
       "rankSort": 13,
       "team": "LeWin",
-      "points": 1165
+      "points": 1165,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 3338716,
       "rank": 14,
       "rankSort": 14,
       "team": "Massive Attack",
-      "points": 1163
+      "points": 1163,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 481707,
       "rank": 15,
       "rankSort": 15,
       "team": "Kneesweak Armstrong",
-      "points": 1162
+      "points": 1162,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 469175,
       "rank": 16,
       "rankSort": 16,
       "team": "Up in the Ajer",
-      "points": 1162
+      "points": 1162,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 1654,
       "rank": 17,
       "rankSort": 17,
       "team": "Isak Schrader",
-      "points": 1161
+      "points": 1161,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 7580288,
       "rank": 17,
       "rankSort": 18,
       "team": "Turkish De Ligt",
-      "points": 1161
+      "points": 1161,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 49526,
       "rank": 19,
       "rankSort": 19,
       "team": "Diallo or nothing",
-      "points": 1160
+      "points": 1160,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 99157,
       "rank": 20,
       "rankSort": 20,
       "team": "Candy Kickers",
-      "points": 1160
+      "points": 1160,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 109576,
       "rank": 20,
       "rankSort": 21,
       "team": "A indigo trazis",
-      "points": 1160
+      "points": 1160,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 263454,
       "rank": 20,
       "rankSort": 22,
       "team": "Scholes Royce",
-      "points": 1160
+      "points": 1160,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 563391,
       "rank": 20,
       "rankSort": 23,
       "team": "Unai Believe It",
-      "points": 1160
+      "points": 1160,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 5454446,
       "rank": 24,
       "rankSort": 24,
       "team": "Good, Bad, & Bruno",
-      "points": 1160
+      "points": 1160,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 1422600,
       "rank": 25,
       "rankSort": 25,
       "team": "10PLǍĞǓËŞ UniteĎ",
-      "points": 1159
+      "points": 1159,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 876095,
       "rank": 26,
       "rankSort": 26,
       "team": "Klich Bate",
-      "points": 1159
+      "points": 1159,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 4800950,
       "rank": 26,
       "rankSort": 27,
       "team": "The Swan and Mido",
-      "points": 1159
+      "points": 1159,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 2759830,
       "rank": 28,
       "rankSort": 28,
       "team": "HBK",
-      "points": 1158
+      "points": 1158,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 1038466,
       "rank": 29,
       "rankSort": 29,
       "team": "Epic Hawks Real",
-      "points": 1158
+      "points": 1158,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 1475036,
       "rank": 29,
       "rankSort": 30,
       "team": "Trosßard Challenge",
-      "points": 1158
+      "points": 1158,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 1829025,
       "rank": 29,
       "rankSort": 31,
       "team": "Isik's Team",
-      "points": 1158
+      "points": 1158,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 1483758,
       "rank": 32,
       "rankSort": 32,
       "team": "Lachlan's Team",
-      "points": 1157
+      "points": 1157,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 135772,
       "rank": 33,
       "rankSort": 33,
       "team": "Real Mushypeas",
-      "points": 1157
+      "points": 1157,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 151010,
       "rank": 33,
       "rankSort": 34,
       "team": "Jacquet Patato",
-      "points": 1157
+      "points": 1157,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 8795741,
       "rank": 35,
       "rankSort": 35,
       "team": "Ballon dorgu",
-      "points": 1156
+      "points": 1156,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 68808,
       "rank": 36,
       "rankSort": 36,
       "team": "Beef Cherki",
-      "points": 1156
+      "points": 1156,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 5083767,
       "rank": 36,
       "rankSort": 37,
       "team": "Kinder Mbeumo",
-      "points": 1156
+      "points": 1156,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 1287126,
       "rank": 38,
       "rankSort": 38,
       "team": "Mandalorian & Dorgu",
-      "points": 1156
+      "points": 1156,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 7940727,
       "rank": 39,
       "rankSort": 39,
       "team": "Marcos's Team",
-      "points": 1156
+      "points": 1156,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 892186,
       "rank": 40,
       "rankSort": 40,
       "team": "Boys from Norway",
-      "points": 1156
+      "points": 1156,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 76566,
       "rank": 41,
       "rankSort": 41,
       "team": "Vanilla Rice",
-      "points": 1155
+      "points": 1155,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 45211,
       "rank": 42,
       "rankSort": 42,
       "team": "FC Sabrinside",
-      "points": 1155
+      "points": 1155,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 5801667,
       "rank": 43,
       "rankSort": 43,
       "team": "Xman Voodoo",
-      "points": 1155
+      "points": 1155,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 754869,
       "rank": 44,
       "rankSort": 44,
       "team": "Quantum of Tzolis",
-      "points": 1154
+      "points": 1154,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 5705327,
       "rank": 45,
       "rankSort": 45,
       "team": "Tosh XI",
-      "points": 1154
+      "points": 1154,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 816652,
       "rank": 46,
       "rankSort": 46,
       "team": "Long Live Kimmich",
-      "points": 1154
+      "points": 1154,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 800050,
       "rank": 47,
       "rankSort": 47,
       "team": "The Villans",
-      "points": 1154
+      "points": 1154,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 800710,
       "rank": 48,
       "rankSort": 48,
       "team": "Groß Misconduct",
-      "points": 1153
+      "points": 1153,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 8425180,
       "rank": 48,
       "rankSort": 49,
       "team": "SlapMeSlapMeAgain",
-      "points": 1153
+      "points": 1153,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 379776,
       "rank": 50,
       "rankSort": 50,
       "team": "Viltrumite XI",
-      "points": 1153
+      "points": 1153,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 154290,
       "rank": 51,
       "rankSort": 51,
       "team": "carlosdawg",
-      "points": 1153
+      "points": 1153,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 3720028,
       "rank": 51,
       "rankSort": 52,
       "team": "Kai me a river",
-      "points": 1153
+      "points": 1153,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 8105350,
       "rank": 51,
       "rankSort": 53,
       "team": "Magic rises",
-      "points": 1153
+      "points": 1153,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 2726811,
       "rank": 54,
       "rankSort": 54,
       "team": "The Special Ones",
-      "points": 1153
+      "points": 1153,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 8568048,
       "rank": 54,
       "rankSort": 55,
       "team": "CunhaBelieveIt!",
-      "points": 1153
+      "points": 1153,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 4373347,
       "rank": 56,
       "rankSort": 56,
       "team": "Mozart de Catamarca",
-      "points": 1153
+      "points": 1153,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 5234587,
       "rank": 57,
       "rankSort": 57,
       "team": "YANITED",
-      "points": 1152
+      "points": 1152,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 2332819,
       "rank": 58,
       "rankSort": 58,
       "team": "MatejYNWA",
-      "points": 1152
+      "points": 1152,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 16818,
       "rank": 59,
       "rankSort": 59,
       "team": "Forever Blowin'",
-      "points": 1152
+      "points": 1152,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 79464,
       "rank": 59,
       "rankSort": 60,
       "team": "Iheanacho Libre",
-      "points": 1152
+      "points": 1152,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 661476,
       "rank": 59,
       "rankSort": 61,
       "team": "Estupinan Legends",
-      "points": 1152
+      "points": 1152,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 1937640,
       "rank": 59,
       "rankSort": 62,
       "team": "Brownies",
-      "points": 1152
+      "points": 1152,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 820114,
       "rank": 63,
       "rankSort": 63,
       "team": "HARRY MAGGJAMES",
-      "points": 1152
+      "points": 1152,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 5185099,
       "rank": 63,
       "rankSort": 64,
       "team": "Gavin's Team",
-      "points": 1152
+      "points": 1152,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 160214,
       "rank": 65,
       "rankSort": 65,
       "team": "Bugaga",
-      "points": 1151
+      "points": 1151,
+      "cohortOrigin": "original screenshot leaders"
     },
     {
       "id": 4022137,
       "rank": 65,
       "rankSort": 66,
       "team": "Iraola Grande",
-      "points": 1151
+      "points": 1151,
+      "cohortOrigin": "original screenshot leaders"
+    },
+    {
+      "id": 2076855,
+      "team": "Team",
+      "rank": 127385,
+      "points": 1046,
+      "pastTop10kFinishes": 5,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 9267,
+      "team": "Stach to the Future",
+      "rank": 67139,
+      "points": 1060,
+      "pastTop10kFinishes": 4,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 31365,
+      "team": "Flying Without Ings",
+      "rank": 7915,
+      "points": 1096,
+      "pastTop10kFinishes": 2,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 616,
+      "team": "Peaked at 24",
+      "rank": 14688,
+      "points": 1087,
+      "pastTop10kFinishes": 3,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 2116184,
+      "team": "Paul's Prodigies",
+      "rank": 3576,
+      "points": 1107,
+      "pastTop10kFinishes": 2,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 2712,
+      "team": "Edersonian Approach",
+      "rank": 8471,
+      "points": 1095,
+      "pastTop10kFinishes": 4,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 287178,
+      "team": "Old Coulsdon Colts",
+      "rank": 27128,
+      "points": 1077,
+      "pastTop10kFinishes": 3,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 24964,
+      "team": "XG FC",
+      "rank": 28773,
+      "points": 1076,
+      "pastTop10kFinishes": 4,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 4109079,
+      "team": "Will's Team",
+      "rank": 46748,
+      "points": 1067,
+      "pastTop10kFinishes": 3,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 2721176,
+      "team": "Unge spillere",
+      "rank": 132,
+      "points": 1144,
+      "pastTop10kFinishes": 3,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 22493,
+      "team": "Yoro Wizard Bruno",
+      "rank": 85011,
+      "points": 1055,
+      "pastTop10kFinishes": 3,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 16499,
+      "team": "Andoni’s Wirtzdom",
+      "rank": 10490,
+      "points": 1092,
+      "pastTop10kFinishes": 5,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 236708,
+      "team": "GWG Utd",
+      "rank": 6604,
+      "points": 1099,
+      "pastTop10kFinishes": 2,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 711054,
+      "team": "Ødeparfum",
+      "rank": 54675,
+      "points": 1064,
+      "pastTop10kFinishes": 3,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 1690,
+      "team": "Reisenissene",
+      "rank": 162,
+      "points": 1142,
+      "pastTop10kFinishes": 4,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 48683,
+      "team": "Surke FC",
+      "rank": 8541,
+      "points": 1095,
+      "pastTop10kFinishes": 3,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 130,
+      "team": "Hamburgs & Gladbachs",
+      "rank": 20174,
+      "points": 1082,
+      "pastTop10kFinishes": 4,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 32058,
+      "team": "Roll the Dyche",
+      "rank": 66926,
+      "points": 1060,
+      "pastTop10kFinishes": 3,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 216412,
+      "team": "Chum Bucket",
+      "rank": 10842,
+      "points": 1092,
+      "pastTop10kFinishes": 3,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 152507,
+      "team": "Blue Streaks",
+      "rank": 4193,
+      "points": 1105,
+      "pastTop10kFinishes": 2,
+      "cohortOrigin": "official history verified repeat top-10k"
+    },
+    {
+      "id": 765710,
+      "team": "Tekkerz",
+      "rank": 67,
+      "rankSort": 67,
+      "points": 1151,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1030235,
+      "team": "Andrey The Giant",
+      "rank": 67,
+      "rankSort": 68,
+      "points": 1151,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 38834,
+      "team": "class on grass",
+      "rank": 69,
+      "rankSort": 69,
+      "points": 1151,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3459399,
+      "team": "Oufa FC",
+      "rank": 69,
+      "rankSort": 70,
+      "points": 1151,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1583013,
+      "team": "The Speciel One",
+      "rank": 71,
+      "rankSort": 71,
+      "points": 1150,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1501235,
+      "team": "your Wirtz nightmare",
+      "rank": 72,
+      "rankSort": 72,
+      "points": 1150,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5402465,
+      "team": "Cooper's Troopers",
+      "rank": 72,
+      "rankSort": 73,
+      "points": 1150,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 464709,
+      "team": "ViPa",
+      "rank": 74,
+      "rankSort": 74,
+      "points": 1150,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 881148,
+      "team": "Discount Leeds",
+      "rank": 74,
+      "rankSort": 75,
+      "points": 1150,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1052778,
+      "team": "Jolly Rhinos Casuals",
+      "rank": 76,
+      "rankSort": 76,
+      "points": 1150,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 320424,
+      "team": "Ctrl Alt Deligt",
+      "rank": 77,
+      "rankSort": 77,
+      "points": 1149,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2663404,
+      "team": "Flaming Mo's",
+      "rank": 77,
+      "rankSort": 78,
+      "points": 1149,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5831,
+      "team": "Abu Dhabi United",
+      "rank": 79,
+      "rankSort": 79,
+      "points": 1149,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 939502,
+      "team": "Iron Aces County",
+      "rank": 79,
+      "rankSort": 80,
+      "points": 1149,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8050576,
+      "team": "Pique Blinders",
+      "rank": 79,
+      "rankSort": 81,
+      "points": 1149,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 20202,
+      "team": "FLASH",
+      "rank": 82,
+      "rankSort": 82,
+      "points": 1149,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 939541,
+      "team": "Dunk and disorderly",
+      "rank": 82,
+      "rankSort": 83,
+      "points": 1149,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1729294,
+      "team": "Mangelfull innsikt",
+      "rank": 82,
+      "rankSort": 84,
+      "points": 1149,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 41809,
+      "team": "Mcginn & Tonic",
+      "rank": 85,
+      "rankSort": 85,
+      "points": 1148,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 748196,
+      "team": "Studs Up",
+      "rank": 85,
+      "rankSort": 86,
+      "points": 1148,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1865468,
+      "team": "Casemiracle",
+      "rank": 85,
+      "rankSort": 87,
+      "points": 1148,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 687,
+      "team": "KP's Nuts",
+      "rank": 88,
+      "rankSort": 88,
+      "points": 1148,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 305064,
+      "team": "ballon d'Orgu",
+      "rank": 88,
+      "rankSort": 89,
+      "points": 1148,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 668763,
+      "team": "Hugo Ate A Tea Cake",
+      "rank": 90,
+      "rankSort": 90,
+      "points": 1148,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5359755,
+      "team": "Ville's Team",
+      "rank": 90,
+      "rankSort": 91,
+      "points": 1148,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 420555,
+      "team": "Fraggle Rock FC",
+      "rank": 92,
+      "rankSort": 92,
+      "points": 1148,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 936917,
+      "team": "Emegha Big Mess",
+      "rank": 92,
+      "rankSort": 93,
+      "points": 1148,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1447927,
+      "team": "3 Delayed Jabs",
+      "rank": 92,
+      "rankSort": 94,
+      "points": 1148,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 414519,
+      "team": "The Iraola Effect",
+      "rank": 95,
+      "rankSort": 95,
+      "points": 1148,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6824588,
+      "team": "Craig's Dragons",
+      "rank": 96,
+      "rankSort": 96,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 953182,
+      "team": "FC First Fleet",
+      "rank": 97,
+      "rankSort": 97,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 605526,
+      "team": "Rice and Dal",
+      "rank": 98,
+      "rankSort": 98,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3746366,
+      "team": "Petezeeboys",
+      "rank": 98,
+      "rankSort": 99,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 208675,
+      "team": "Mad Dogs & Peacocks",
+      "rank": 100,
+      "rankSort": 100,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 340429,
+      "team": "Fc Zare",
+      "rank": 100,
+      "rankSort": 101,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 703096,
+      "team": "Combined United",
+      "rank": 100,
+      "rankSort": 102,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1025033,
+      "team": "Swift Dynamos Orient",
+      "rank": 100,
+      "rankSort": 103,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1058571,
+      "team": "Aston Filler",
+      "rank": 100,
+      "rankSort": 104,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2415383,
+      "team": "ZACKS FC",
+      "rank": 100,
+      "rankSort": 105,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5860483,
+      "team": "Not too Xabi",
+      "rank": 100,
+      "rankSort": 106,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6608382,
+      "team": "red angels fc",
+      "rank": 100,
+      "rankSort": 107,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7466513,
+      "team": "Magic",
+      "rank": 100,
+      "rankSort": 108,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 134957,
+      "team": "A Cunha Mateta",
+      "rank": 109,
+      "rankSort": 109,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 483424,
+      "team": "King Cuyper! #1774",
+      "rank": 109,
+      "rankSort": 110,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 645511,
+      "team": "Petrolul",
+      "rank": 109,
+      "rankSort": 111,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3102364,
+      "team": "Klimistr1892",
+      "rank": 109,
+      "rankSort": 112,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6946826,
+      "team": "Reece Lightning",
+      "rank": 109,
+      "rankSort": 113,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8354098,
+      "team": "Tzolis and Gromit",
+      "rank": 109,
+      "rankSort": 114,
+      "points": 1147,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 567554,
+      "team": "Neville's Team",
+      "rank": 115,
+      "rankSort": 115,
+      "points": 1146,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1393423,
+      "team": "Not too Xabi",
+      "rank": 116,
+      "rankSort": 116,
+      "points": 1146,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 205261,
+      "team": "szac team",
+      "rank": 117,
+      "rankSort": 117,
+      "points": 1146,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 591952,
+      "team": "Let's Get Messi",
+      "rank": 117,
+      "rankSort": 118,
+      "points": 1146,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5864538,
+      "team": "Blackjack celly",
+      "rank": 117,
+      "rankSort": 119,
+      "points": 1146,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6293132,
+      "team": "Hole in One",
+      "rank": 117,
+      "rankSort": 120,
+      "points": 1146,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1057752,
+      "team": "Quick Jaguars XI",
+      "rank": 121,
+      "rankSort": 121,
+      "points": 1146,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2953815,
+      "team": "Albion16",
+      "rank": 121,
+      "rankSort": 122,
+      "points": 1146,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5236630,
+      "team": "Nono",
+      "rank": 121,
+      "rankSort": 123,
+      "points": 1146,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 293389,
+      "team": "Too EZE",
+      "rank": 124,
+      "rankSort": 124,
+      "points": 1145,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2584504,
+      "team": "Cole Dancers",
+      "rank": 124,
+      "rankSort": 125,
+      "points": 1145,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4872386,
+      "team": "Elgin City",
+      "rank": 124,
+      "rankSort": 126,
+      "points": 1145,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7141134,
+      "team": "Abo Naif",
+      "rank": 127,
+      "rankSort": 127,
+      "points": 1145,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 836822,
+      "team": "Sesko Deewane",
+      "rank": 128,
+      "rankSort": 128,
+      "points": 1145,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 904783,
+      "team": "RSFC",
+      "rank": 128,
+      "rankSort": 129,
+      "points": 1145,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1349025,
+      "team": "Califiori Dreamin'",
+      "rank": 128,
+      "rankSort": 130,
+      "points": 1145,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4471762,
+      "team": "Change Name",
+      "rank": 128,
+      "rankSort": 131,
+      "points": 1145,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6673857,
+      "team": "Charlie's Champions",
+      "rank": 132,
+      "rankSort": 133,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 614444,
+      "team": "Corn on the Kobbie",
+      "rank": 134,
+      "rankSort": 134,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 433296,
+      "team": "Kålhovederne",
+      "rank": 135,
+      "rankSort": 135,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 157499,
+      "team": "THE UNDERDOGS",
+      "rank": 136,
+      "rankSort": 136,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 158536,
+      "team": "KIWAJO JAKOTAKO",
+      "rank": 136,
+      "rankSort": 137,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 209970,
+      "team": "Dorgusfand",
+      "rank": 136,
+      "rankSort": 138,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 558174,
+      "team": "kawo fc",
+      "rank": 136,
+      "rankSort": 139,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1573587,
+      "team": "Balasz Steel",
+      "rank": 136,
+      "rankSort": 140,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1937257,
+      "team": "The Damned United",
+      "rank": 136,
+      "rankSort": 141,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7453958,
+      "team": "Worse than Hull",
+      "rank": 136,
+      "rankSort": 142,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 487030,
+      "team": "Baldy Helm 2",
+      "rank": 143,
+      "rankSort": 143,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 678576,
+      "team": "BIG SAM",
+      "rank": 143,
+      "rankSort": 144,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5595941,
+      "team": "1otb jake",
+      "rank": 143,
+      "rankSort": 145,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6395931,
+      "team": "Darren's Dazzlers",
+      "rank": 143,
+      "rankSort": 146,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2089946,
+      "team": "مسا مسا يا رؤوف",
+      "rank": 147,
+      "rankSort": 147,
+      "points": 1144,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 171328,
+      "team": "State Of Our Wes FC",
+      "rank": 148,
+      "rankSort": 148,
+      "points": 1143,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 245325,
+      "team": "Wheaton Terriers",
+      "rank": 148,
+      "rankSort": 149,
+      "points": 1143,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8434029,
+      "team": "AlwaysTOP",
+      "rank": 148,
+      "rankSort": 150,
+      "points": 1143,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 42821,
+      "team": "FPL VAN DE HECKE",
+      "rank": 151,
+      "rankSort": 151,
+      "points": 1143,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5189645,
+      "team": "Jordan College FC",
+      "rank": 151,
+      "rankSort": 152,
+      "points": 1143,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 499509,
+      "team": "AJAXTREES",
+      "rank": 153,
+      "rankSort": 153,
+      "points": 1143,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 956866,
+      "team": "Obi  Wan-Bissaka",
+      "rank": 153,
+      "rankSort": 154,
+      "points": 1143,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 47874,
+      "team": "salmonator",
+      "rank": 155,
+      "rankSort": 155,
+      "points": 1143,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 638087,
+      "team": "Malvinas Son Ingles",
+      "rank": 155,
+      "rankSort": 156,
+      "points": 1143,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1367416,
+      "team": "Ba3am",
+      "rank": 155,
+      "rankSort": 157,
+      "points": 1143,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2823691,
+      "team": "Florian Bum Hirtz",
+      "rank": 155,
+      "rankSort": 158,
+      "points": 1143,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4923597,
+      "team": "1877",
+      "rank": 155,
+      "rankSort": 159,
+      "points": 1143,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 11486,
+      "team": "Sindre's Team",
+      "rank": 160,
+      "rankSort": 160,
+      "points": 1143,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4182037,
+      "team": "Fox in the box",
+      "rank": 161,
+      "rankSort": 161,
+      "points": 1143,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 16124,
+      "team": "FC IRON TANK",
+      "rank": 162,
+      "rankSort": 163,
+      "points": 1142,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 38,
+      "team": "The Szobfather",
+      "rank": 164,
+      "rankSort": 164,
+      "points": 1142,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2570128,
+      "team": "Rogers That!",
+      "rank": 164,
+      "rankSort": 165,
+      "points": 1142,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 102826,
+      "team": "Pep Sounds",
+      "rank": 166,
+      "rankSort": 166,
+      "points": 1142,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 177999,
+      "team": "OrionStartedTheFire",
+      "rank": 166,
+      "rankSort": 167,
+      "points": 1142,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 246300,
+      "team": "Baldie Reds",
+      "rank": 166,
+      "rankSort": 168,
+      "points": 1142,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1605982,
+      "team": "FC MEH",
+      "rank": 166,
+      "rankSort": 169,
+      "points": 1142,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4892987,
+      "team": "Rautaset",
+      "rank": 166,
+      "rankSort": 170,
+      "points": 1142,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8243730,
+      "team": "Jakobsens drenge",
+      "rank": 166,
+      "rankSort": 171,
+      "points": 1142,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1929106,
+      "team": "Yamal Sells Avon",
+      "rank": 172,
+      "rankSort": 172,
+      "points": 1142,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2118566,
+      "team": "Neville wears Prada",
+      "rank": 172,
+      "rankSort": 173,
+      "points": 1142,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3024643,
+      "team": "gouter",
+      "rank": 172,
+      "rankSort": 174,
+      "points": 1142,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3393153,
+      "team": "ScottishChessGuy",
+      "rank": 172,
+      "rankSort": 175,
+      "points": 1142,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6981516,
+      "team": "pass to cherki",
+      "rank": 172,
+      "rankSort": 176,
+      "points": 1142,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2970,
+      "team": "Snoop Udogie Dogg",
+      "rank": 177,
+      "rankSort": 177,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 21895,
+      "team": "Gross Misconduct",
+      "rank": 177,
+      "rankSort": 178,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2783624,
+      "team": "Tood's Team",
+      "rank": 177,
+      "rankSort": 179,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3091326,
+      "team": "The Bowen Supremacy",
+      "rank": 177,
+      "rankSort": 180,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4338950,
+      "team": "GGs",
+      "rank": 177,
+      "rankSort": 181,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6301731,
+      "team": "Backstreet Moyes",
+      "rank": 177,
+      "rankSort": 182,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 28824,
+      "team": "Fergie's Fledglings",
+      "rank": 183,
+      "rankSort": 183,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 113327,
+      "team": "Tiki Tikka",
+      "rank": 183,
+      "rankSort": 184,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 252172,
+      "team": "Groß Misconduct",
+      "rank": 183,
+      "rankSort": 185,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 375939,
+      "team": "Michel's Team",
+      "rank": 183,
+      "rankSort": 186,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8310869,
+      "team": "Jaujau",
+      "rank": 183,
+      "rankSort": 187,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8678969,
+      "team": "Réaltaí Réiltín",
+      "rank": 183,
+      "rankSort": 188,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1875531,
+      "team": "Jammy Rogers",
+      "rank": 189,
+      "rankSort": 189,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2693634,
+      "team": "Masterblues",
+      "rank": 189,
+      "rankSort": 190,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3111648,
+      "team": "mazembe",
+      "rank": 189,
+      "rankSort": 191,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4406460,
+      "team": "Giuke FC",
+      "rank": 189,
+      "rankSort": 192,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1237474,
+      "team": "Only Vans",
+      "rank": 193,
+      "rankSort": 193,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4633220,
+      "team": "Red againagainagain",
+      "rank": 193,
+      "rankSort": 194,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5333454,
+      "team": "ĐOGERI",
+      "rank": 193,
+      "rankSort": 195,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8222800,
+      "team": "Burek Means Burek",
+      "rank": 193,
+      "rankSort": 196,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8469417,
+      "team": "DUBAI CELTIC",
+      "rank": 193,
+      "rankSort": 197,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 198528,
+      "team": "Netflix & Chillwell",
+      "rank": 198,
+      "rankSort": 198,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8637254,
+      "team": "115 FC",
+      "rank": 199,
+      "rankSort": 199,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1454002,
+      "team": "Freire fc",
+      "rank": 200,
+      "rankSort": 200,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1889454,
+      "team": "EnglishHotspur",
+      "rank": 200,
+      "rankSort": 201,
+      "points": 1141,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3696857,
+      "team": "Beto Call Saul",
+      "rank": 202,
+      "rankSort": 202,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3491916,
+      "team": "Not too Xabi",
+      "rank": 203,
+      "rankSort": 203,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4430567,
+      "team": "Rhys The Beast FC",
+      "rank": 203,
+      "rankSort": 204,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 104119,
+      "team": "Monga-loreans",
+      "rank": 205,
+      "rankSort": 205,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 849843,
+      "team": "Yellow SubMerino",
+      "rank": 206,
+      "rankSort": 206,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2861580,
+      "team": "YNWA-Team",
+      "rank": 206,
+      "rankSort": 207,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5431804,
+      "team": "Rayan Air",
+      "rank": 206,
+      "rankSort": 208,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 625649,
+      "team": "Haul of Fame",
+      "rank": 209,
+      "rankSort": 209,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 626302,
+      "team": "Change Name",
+      "rank": 209,
+      "rankSort": 210,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 819758,
+      "team": "Pole Calmer",
+      "rank": 209,
+      "rankSort": 211,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1678467,
+      "team": "Großly Overrated",
+      "rank": 209,
+      "rankSort": 212,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2711622,
+      "team": "Beef Cherki",
+      "rank": 209,
+      "rankSort": 213,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2978754,
+      "team": "Francis McWard",
+      "rank": 209,
+      "rankSort": 214,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3693631,
+      "team": "LASBASMANIA",
+      "rank": 209,
+      "rankSort": 215,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 10249,
+      "team": "Roll the Dyche",
+      "rank": 216,
+      "rankSort": 216,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 106739,
+      "team": "Chicken Chow Mainoo",
+      "rank": 216,
+      "rankSort": 217,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 141596,
+      "team": "Miggerton Town",
+      "rank": 216,
+      "rankSort": 218,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1014738,
+      "team": "Ruthless Cannons",
+      "rank": 216,
+      "rankSort": 219,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1020943,
+      "team": "Savage Comets City",
+      "rank": 216,
+      "rankSort": 220,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2419913,
+      "team": "Down To Football",
+      "rank": 216,
+      "rankSort": 221,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3785270,
+      "team": "عمران رشید رسول محمد",
+      "rank": 216,
+      "rankSort": 222,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4864317,
+      "team": "Bruno's 11",
+      "rank": 216,
+      "rankSort": 223,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6279327,
+      "team": "Klich and collect",
+      "rank": 216,
+      "rankSort": 224,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6494808,
+      "team": "@3204 FC",
+      "rank": 216,
+      "rankSort": 225,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 13113,
+      "team": "RedArmy",
+      "rank": 226,
+      "rankSort": 226,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 28895,
+      "team": "Boehlying for Soup",
+      "rank": 226,
+      "rankSort": 227,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 323383,
+      "team": "Red Saints",
+      "rank": 226,
+      "rankSort": 228,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 339015,
+      "team": "ABCDE FC",
+      "rank": 226,
+      "rankSort": 229,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 351723,
+      "team": "Ryans XI",
+      "rank": 226,
+      "rankSort": 230,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4145910,
+      "team": "Harry's Team",
+      "rank": 226,
+      "rankSort": 231,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7273126,
+      "team": "Amin e Trønder",
+      "rank": 226,
+      "rankSort": 232,
+      "points": 1140,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8316294,
+      "team": "TPM United",
+      "rank": 233,
+      "rankSort": 233,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 37515,
+      "team": "Average FC",
+      "rank": 234,
+      "rankSort": 234,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 966490,
+      "team": "Mancos FC",
+      "rank": 234,
+      "rankSort": 235,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1038115,
+      "team": "Lett seier!!!",
+      "rank": 234,
+      "rankSort": 236,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1516189,
+      "team": "Sunder My Land",
+      "rank": 234,
+      "rankSort": 237,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2232955,
+      "team": "Baba Bruno",
+      "rank": 238,
+      "rankSort": 238,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3971005,
+      "team": "FC Real Sektor",
+      "rank": 238,
+      "rankSort": 239,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 511528,
+      "team": "tbytfc",
+      "rank": 240,
+      "rankSort": 240,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 838193,
+      "team": "Walker Republic",
+      "rank": 240,
+      "rankSort": 241,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1263702,
+      "team": "Bijol and End-All",
+      "rank": 240,
+      "rankSort": 242,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2156305,
+      "team": "D0CT0RD00M",
+      "rank": 240,
+      "rankSort": 243,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2669779,
+      "team": "Grand Theft Palmer",
+      "rank": 240,
+      "rankSort": 244,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7889601,
+      "team": "BringAJacquet",
+      "rank": 240,
+      "rankSort": 245,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 71824,
+      "team": "Bijol Šešku?",
+      "rank": 246,
+      "rankSort": 246,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 534233,
+      "team": "Farke",
+      "rank": 246,
+      "rankSort": 247,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 587658,
+      "team": "Fairey FC",
+      "rank": 246,
+      "rankSort": 248,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1616725,
+      "team": "Harry & the dogs",
+      "rank": 246,
+      "rankSort": 249,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3541755,
+      "team": "Famous Last Wirtz",
+      "rank": 246,
+      "rankSort": 250,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8440777,
+      "team": "MUFC21",
+      "rank": 246,
+      "rankSort": 251,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8509408,
+      "team": "H@$$@n",
+      "rank": 246,
+      "rankSort": 252,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2892197,
+      "team": "Livin Saliba Loca",
+      "rank": 253,
+      "rankSort": 253,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6346118,
+      "team": "Perth Celtic",
+      "rank": 253,
+      "rankSort": 254,
+      "points": 1139,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1039050,
+      "team": "NoonFC",
+      "rank": 255,
+      "rankSort": 255,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2425213,
+      "team": "President's Estate",
+      "rank": 255,
+      "rankSort": 256,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2563750,
+      "team": "HaramballFC",
+      "rank": 255,
+      "rankSort": 257,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6638449,
+      "team": "Khalid s",
+      "rank": 255,
+      "rankSort": 258,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 299809,
+      "team": "gausiii",
+      "rank": 259,
+      "rankSort": 259,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 743729,
+      "team": "Croatia Cemehovec",
+      "rank": 259,
+      "rankSort": 260,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3460117,
+      "team": "McNuggets",
+      "rank": 259,
+      "rankSort": 261,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 669,
+      "team": "20 FPL Years of Hurt",
+      "rank": 262,
+      "rankSort": 262,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 27561,
+      "team": "Maraq laham",
+      "rank": 262,
+      "rankSort": 263,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 563466,
+      "team": "No Glasner, No Glory",
+      "rank": 262,
+      "rankSort": 264,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3825157,
+      "team": "KOVICK united",
+      "rank": 262,
+      "rankSort": 265,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5137147,
+      "team": "Mačini veprovi",
+      "rank": 262,
+      "rankSort": 266,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 59030,
+      "team": "Rebbet FC",
+      "rank": 267,
+      "rankSort": 267,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 851134,
+      "team": "Wilson to the Bone",
+      "rank": 267,
+      "rankSort": 268,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 942719,
+      "team": "Rising Aces XI",
+      "rank": 267,
+      "rankSort": 269,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 959760,
+      "team": "Lucky Crows Ultras",
+      "rank": 267,
+      "rankSort": 270,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1273879,
+      "team": "William's Team",
+      "rank": 267,
+      "rankSort": 271,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1321322,
+      "team": "OKBYE",
+      "rank": 267,
+      "rankSort": 272,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6032737,
+      "team": "Saka Potatoes",
+      "rank": 267,
+      "rankSort": 273,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1974277,
+      "team": "GK_Yanited",
+      "rank": 274,
+      "rankSort": 274,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4110942,
+      "team": "AfroB",
+      "rank": 275,
+      "rankSort": 275,
+      "points": 1138,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2017260,
+      "team": "Rosehill",
+      "rank": 276,
+      "rankSort": 276,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 14316,
+      "team": "oksarg",
+      "rank": 277,
+      "rankSort": 277,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6167333,
+      "team": "AlphaSquad",
+      "rank": 278,
+      "rankSort": 278,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1196,
+      "team": "Define Insanity FC",
+      "rank": 279,
+      "rankSort": 279,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 659992,
+      "team": "Wizard of Munoz",
+      "rank": 279,
+      "rankSort": 280,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 964751,
+      "team": "Class on Grass",
+      "rank": 279,
+      "rankSort": 281,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1839536,
+      "team": "znaskakotiimponuje",
+      "rank": 279,
+      "rankSort": 282,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5217385,
+      "team": "Change Name",
+      "rank": 279,
+      "rankSort": 283,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5559355,
+      "team": "All Blacks",
+      "rank": 279,
+      "rankSort": 284,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 48831,
+      "team": "raiyanshishir",
+      "rank": 285,
+      "rankSort": 285,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 78555,
+      "team": "Gjøstein FC",
+      "rank": 285,
+      "rankSort": 286,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 292598,
+      "team": "Greverne",
+      "rank": 285,
+      "rankSort": 287,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4233493,
+      "team": "Wirtz Team Ever",
+      "rank": 285,
+      "rankSort": 288,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 464566,
+      "team": "ecow999",
+      "rank": 289,
+      "rankSort": 289,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 549016,
+      "team": "Superbia in Proelio",
+      "rank": 289,
+      "rankSort": 290,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 715016,
+      "team": "Palmers Pals",
+      "rank": 289,
+      "rankSort": 291,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 857014,
+      "team": "Pereira Dream Team",
+      "rank": 289,
+      "rankSort": 292,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 895045,
+      "team": "Jake Crow Sliced Jam",
+      "rank": 289,
+      "rankSort": 293,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 931436,
+      "team": "Atomic Otters XI",
+      "rank": 289,
+      "rankSort": 294,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1021664,
+      "team": "Magic Vikings County",
+      "rank": 289,
+      "rankSort": 295,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2455750,
+      "team": "Declan O'Rice",
+      "rank": 289,
+      "rankSort": 296,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 780827,
+      "team": "Rudolf Boyz",
+      "rank": 297,
+      "rankSort": 297,
+      "points": 1137,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 748,
+      "team": "instinctive.substack",
+      "rank": 298,
+      "rankSort": 298,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 95813,
+      "team": "Anderson’s XI",
+      "rank": 298,
+      "rankSort": 299,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 112097,
+      "team": "Argaliot tut",
+      "rank": 300,
+      "rankSort": 300,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 553180,
+      "team": "Iraola Mode",
+      "rank": 300,
+      "rankSort": 301,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3391135,
+      "team": "Longshots Utd XI",
+      "rank": 300,
+      "rankSort": 302,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3844179,
+      "team": "Me Myself Ndiaye",
+      "rank": 300,
+      "rankSort": 303,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 21778,
+      "team": "Rugby Rams",
+      "rank": 304,
+      "rankSort": 304,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 171759,
+      "team": "Nick's Royal Family",
+      "rank": 304,
+      "rankSort": 305,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 357205,
+      "team": "Swampathers",
+      "rank": 304,
+      "rankSort": 306,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1260789,
+      "team": "Knight Rider",
+      "rank": 304,
+      "rankSort": 307,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2380179,
+      "team": "Barberini",
+      "rank": 304,
+      "rankSort": 308,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4581114,
+      "team": "Militarii",
+      "rank": 304,
+      "rankSort": 309,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7198463,
+      "team": "Jabronies on Ponies",
+      "rank": 304,
+      "rankSort": 310,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7545829,
+      "team": "Lombard FC",
+      "rank": 304,
+      "rankSort": 311,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 258226,
+      "team": "Oranges and Lammens",
+      "rank": 312,
+      "rankSort": 312,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 334495,
+      "team": "HaCunhaMateta",
+      "rank": 312,
+      "rankSort": 313,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 549616,
+      "team": "I'll be back",
+      "rank": 312,
+      "rankSort": 314,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 649938,
+      "team": "Korona Dobrzechów",
+      "rank": 312,
+      "rankSort": 315,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 745793,
+      "team": "Jeremy Jack-It",
+      "rank": 312,
+      "rankSort": 316,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1707864,
+      "team": "Xabi and Scooby",
+      "rank": 312,
+      "rankSort": 317,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3393938,
+      "team": "Bruno Way Out",
+      "rank": 312,
+      "rankSort": 318,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3495560,
+      "team": "Ikea Casillas",
+      "rank": 312,
+      "rankSort": 319,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5003758,
+      "team": "Flatters back 4",
+      "rank": 312,
+      "rankSort": 320,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8287717,
+      "team": "Nice to Michu",
+      "rank": 312,
+      "rankSort": 321,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 361,
+      "team": "Ballon d’Orgu",
+      "rank": 322,
+      "rankSort": 322,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 26760,
+      "team": "GK SALTO ZADAR",
+      "rank": 322,
+      "rankSort": 323,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 58869,
+      "team": "Leeky Blinders",
+      "rank": 322,
+      "rankSort": 324,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 328227,
+      "team": "Ahmed Said",
+      "rank": 322,
+      "rankSort": 325,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 819972,
+      "team": "Appu",
+      "rank": 322,
+      "rankSort": 326,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1009010,
+      "team": "Crimson Badgers",
+      "rank": 322,
+      "rankSort": 327,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3682933,
+      "team": "Omar never lose",
+      "rank": 322,
+      "rankSort": 328,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5455958,
+      "team": "فريق Mohamed",
+      "rank": 322,
+      "rankSort": 329,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6283328,
+      "team": "John Locke & Load",
+      "rank": 322,
+      "rankSort": 330,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8872810,
+      "team": "Ari & ET Ballers",
+      "rank": 322,
+      "rankSort": 331,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 459061,
+      "team": "Andoni Anchovies",
+      "rank": 332,
+      "rankSort": 332,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2400678,
+      "team": "JerryHatrick",
+      "rank": 332,
+      "rankSort": 333,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4525061,
+      "team": "Borhom",
+      "rank": 332,
+      "rankSort": 334,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8533525,
+      "team": "Elsker AI",
+      "rank": 332,
+      "rankSort": 335,
+      "points": 1136,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1741245,
+      "team": "SAFFENPRODUKT",
+      "rank": 336,
+      "rankSort": 336,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 77072,
+      "team": "Bone crusher of Gram",
+      "rank": 337,
+      "rankSort": 337,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1014785,
+      "team": "Saka Potatoes",
+      "rank": 337,
+      "rankSort": 338,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1854835,
+      "team": "Full Metal Jacquet",
+      "rank": 337,
+      "rankSort": 339,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 15823,
+      "team": "Kustosz Jabłko",
+      "rank": 340,
+      "rankSort": 340,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 331738,
+      "team": "AFM FC",
+      "rank": 340,
+      "rankSort": 341,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 578409,
+      "team": "Ben FC",
+      "rank": 340,
+      "rankSort": 342,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8703761,
+      "team": "Joe's Team",
+      "rank": 340,
+      "rankSort": 343,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 17479,
+      "team": "God Dream",
+      "rank": 344,
+      "rankSort": 344,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 144851,
+      "team": "J",
+      "rank": 344,
+      "rankSort": 345,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1516005,
+      "team": "Shalini's Team",
+      "rank": 344,
+      "rankSort": 346,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1801819,
+      "team": "Magic",
+      "rank": 344,
+      "rankSort": 347,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3154804,
+      "team": "Theatre of Screams",
+      "rank": 344,
+      "rankSort": 348,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6937378,
+      "team": "CDCFC",
+      "rank": 344,
+      "rankSort": 349,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 250692,
+      "team": "Glas half full",
+      "rank": 350,
+      "rankSort": 350,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 276017,
+      "team": "Eze Come, Eze Go",
+      "rank": 350,
+      "rankSort": 351,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 519918,
+      "team": "Grautegramsan",
+      "rank": 350,
+      "rankSort": 352,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 861763,
+      "team": "Vidic Zone",
+      "rank": 350,
+      "rankSort": 353,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1754746,
+      "team": "Ødegaard's Muffins",
+      "rank": 350,
+      "rankSort": 354,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2030062,
+      "team": "LFC wins Prem",
+      "rank": 350,
+      "rankSort": 355,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2254522,
+      "team": "404",
+      "rank": 350,
+      "rankSort": 356,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2972348,
+      "team": "Carlton XI",
+      "rank": 350,
+      "rankSort": 357,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7678668,
+      "team": "Ryan's Team",
+      "rank": 350,
+      "rankSort": 358,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 377758,
+      "team": "enzo owns us",
+      "rank": 359,
+      "rankSort": 359,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 423538,
+      "team": "real madryt",
+      "rank": 359,
+      "rankSort": 360,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 521269,
+      "team": "FC Suvela",
+      "rank": 359,
+      "rankSort": 361,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 990424,
+      "team": "Feral Rovers Town",
+      "rank": 359,
+      "rankSort": 362,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1130984,
+      "team": "Rice Rice Baby",
+      "rank": 359,
+      "rankSort": 363,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1185060,
+      "team": "Game Set & Snatch",
+      "rank": 359,
+      "rankSort": 364,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2022775,
+      "team": "Silent But Deadly",
+      "rank": 359,
+      "rankSort": 365,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3871956,
+      "team": "Andys Sky Blue Army",
+      "rank": 359,
+      "rankSort": 366,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5125229,
+      "team": "HaalandGlobetrotters",
+      "rank": 359,
+      "rankSort": 367,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 659579,
+      "team": "Reddevil_Shubha",
+      "rank": 368,
+      "rankSort": 368,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 863740,
+      "team": "Cold Palmer",
+      "rank": 368,
+      "rankSort": 369,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 884098,
+      "team": "General John Stone",
+      "rank": 368,
+      "rankSort": 370,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4574770,
+      "team": "Lil Uzi Havertz",
+      "rank": 368,
+      "rankSort": 371,
+      "points": 1135,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 225223,
+      "team": "Abra Dubravka",
+      "rank": 372,
+      "rankSort": 372,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 108508,
+      "team": "Finding Timo",
+      "rank": 373,
+      "rankSort": 373,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 710791,
+      "team": "Soccer is Life",
+      "rank": 374,
+      "rankSort": 374,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2306111,
+      "team": "neXTry",
+      "rank": 374,
+      "rankSort": 375,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2571321,
+      "team": "اوس الغابري",
+      "rank": 374,
+      "rankSort": 376,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4175626,
+      "team": "LTwan27",
+      "rank": 377,
+      "rankSort": 377,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5578453,
+      "team": "RIMply The Best",
+      "rank": 377,
+      "rankSort": 378,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 71002,
+      "team": "Who Ajer",
+      "rank": 379,
+      "rankSort": 379,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 222768,
+      "team": "greekfreak",
+      "rank": 379,
+      "rankSort": 380,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 230165,
+      "team": "Cooper Heroes",
+      "rank": 379,
+      "rankSort": 381,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 622445,
+      "team": "Mainoo-nited",
+      "rank": 379,
+      "rankSort": 382,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1760225,
+      "team": "HougangABCFC",
+      "rank": 379,
+      "rankSort": 383,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2293217,
+      "team": "JoeRodonExperience",
+      "rank": 379,
+      "rankSort": 384,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2801261,
+      "team": "Bayern Bru",
+      "rank": 379,
+      "rankSort": 385,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5734308,
+      "team": "audi",
+      "rank": 379,
+      "rankSort": 386,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7690196,
+      "team": "The Unforgiven",
+      "rank": 379,
+      "rankSort": 387,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8866613,
+      "team": "Le Fee",
+      "rank": 379,
+      "rankSort": 388,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 317608,
+      "team": "Nothing Else Madders",
+      "rank": 389,
+      "rankSort": 389,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 404734,
+      "team": "Gwladys St Preachers",
+      "rank": 389,
+      "rankSort": 390,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1174213,
+      "team": "Beans 11",
+      "rank": 389,
+      "rankSort": 391,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3216244,
+      "team": "yanitedlol",
+      "rank": 389,
+      "rankSort": 392,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3221836,
+      "team": "MC Hammered",
+      "rank": 389,
+      "rankSort": 393,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3383383,
+      "team": "Munners FC",
+      "rank": 389,
+      "rankSort": 394,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4136980,
+      "team": "Mo Salad",
+      "rank": 389,
+      "rankSort": 395,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5426905,
+      "team": "TROMBONES",
+      "rank": 389,
+      "rankSort": 396,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7244742,
+      "team": "Gyrid or go home",
+      "rank": 389,
+      "rankSort": 397,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7340710,
+      "team": "McGinn and Tonic",
+      "rank": 389,
+      "rankSort": 398,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1823131,
+      "team": "Teranga boys",
+      "rank": 399,
+      "rankSort": 399,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3831725,
+      "team": "Saka Saki",
+      "rank": 399,
+      "rankSort": 400,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8276960,
+      "team": "Morski Kraljevi",
+      "rank": 399,
+      "rankSort": 401,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8878247,
+      "team": "miloooo",
+      "rank": 399,
+      "rankSort": 402,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3965,
+      "team": "Anfield Taxman",
+      "rank": 403,
+      "rankSort": 403,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 503357,
+      "team": "Kapustyniaki",
+      "rank": 403,
+      "rankSort": 404,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3307413,
+      "team": "S63 XI",
+      "rank": 403,
+      "rankSort": 405,
+      "points": 1134,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 585796,
+      "team": "Al-Quenda",
+      "rank": 406,
+      "rankSort": 406,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 786058,
+      "team": "Bens team",
+      "rank": 407,
+      "rankSort": 407,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 35448,
+      "team": "זנדר פוטבול",
+      "rank": 408,
+      "rankSort": 408,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 163110,
+      "team": "TieleMyMansShutUp",
+      "rank": 408,
+      "rankSort": 409,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1157732,
+      "team": "Més Que Un Club",
+      "rank": 408,
+      "rankSort": 410,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2835955,
+      "team": "Dennis Twerkamp",
+      "rank": 408,
+      "rankSort": 411,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3630249,
+      "team": "GOAT",
+      "rank": 408,
+      "rankSort": 412,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3990363,
+      "team": "Beef Cherki",
+      "rank": 408,
+      "rankSort": 413,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4605716,
+      "team": "Eleets Xi",
+      "rank": 408,
+      "rankSort": 414,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 43981,
+      "team": "Moriarty's CoffeeBoy",
+      "rank": 415,
+      "rankSort": 415,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 98410,
+      "team": "hello",
+      "rank": 415,
+      "rankSort": 416,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 356967,
+      "team": "da ladsx�",
+      "rank": 415,
+      "rankSort": 417,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1035149,
+      "team": "Jimmy's at the wheel",
+      "rank": 415,
+      "rankSort": 418,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2115780,
+      "team": "In My Fantasy Era",
+      "rank": 415,
+      "rankSort": 419,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2696371,
+      "team": "MisterBluePants FC",
+      "rank": 415,
+      "rankSort": 420,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7794502,
+      "team": "Ndiaye for the Badge",
+      "rank": 415,
+      "rankSort": 421,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 406472,
+      "team": "Super John Mcginn!!",
+      "rank": 422,
+      "rankSort": 422,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1438252,
+      "team": "PepRouletteSurvivors",
+      "rank": 422,
+      "rankSort": 423,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1819063,
+      "team": "Röhl with it",
+      "rank": 422,
+      "rankSort": 424,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3438908,
+      "team": "Take My Breath (A)",
+      "rank": 422,
+      "rankSort": 425,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3948289,
+      "team": "hemudikra",
+      "rank": 422,
+      "rankSort": 426,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4330223,
+      "team": "Penjarol",
+      "rank": 422,
+      "rankSort": 427,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4794447,
+      "team": "BKL",
+      "rank": 422,
+      "rankSort": 428,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5393965,
+      "team": "هلانداوي اصلي",
+      "rank": 422,
+      "rankSort": 429,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7062497,
+      "team": "Martial's Art",
+      "rank": 422,
+      "rankSort": 430,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8511451,
+      "team": "HalloBijesss!",
+      "rank": 422,
+      "rankSort": 431,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 781675,
+      "team": "Empire Struijks Back",
+      "rank": 432,
+      "rankSort": 432,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8108607,
+      "team": "Jødegaard",
+      "rank": 432,
+      "rankSort": 433,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5696133,
+      "team": "Дон Дуци",
+      "rank": 434,
+      "rankSort": 434,
+      "points": 1133,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6341460,
+      "team": "ProjectTomHeaton",
+      "rank": 435,
+      "rankSort": 435,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5809,
+      "team": "Lavia en rose",
+      "rank": 436,
+      "rankSort": 436,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 12632,
+      "team": "Rahh FC",
+      "rank": 436,
+      "rankSort": 437,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 152730,
+      "team": "Gwarfly",
+      "rank": 436,
+      "rankSort": 438,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 833014,
+      "team": "Chicken Palmer",
+      "rank": 436,
+      "rankSort": 439,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 145931,
+      "team": "Croz XI",
+      "rank": 440,
+      "rankSort": 440,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1750627,
+      "team": "Top o' Stach",
+      "rank": 440,
+      "rankSort": 441,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3693085,
+      "team": "Roberto di Herbie",
+      "rank": 440,
+      "rankSort": 442,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3959401,
+      "team": "johnson again oleole",
+      "rank": 440,
+      "rankSort": 443,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 270550,
+      "team": "Reverse HoweGirl",
+      "rank": 444,
+      "rankSort": 444,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 900739,
+      "team": "Red Devil SG",
+      "rank": 444,
+      "rankSort": 445,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1937064,
+      "team": "Flushed (A)",
+      "rank": 444,
+      "rankSort": 446,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3630921,
+      "team": "ScranAndLagerSan",
+      "rank": 444,
+      "rankSort": 447,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5031544,
+      "team": "yarada lijoch",
+      "rank": 444,
+      "rankSort": 448,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5466218,
+      "team": "Persepolis",
+      "rank": 444,
+      "rankSort": 449,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6181243,
+      "team": "Waterman",
+      "rank": 444,
+      "rankSort": 450,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 19967,
+      "team": "FPL Davit",
+      "rank": 451,
+      "rankSort": 451,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 54831,
+      "team": "Je®️emie Ping Pong",
+      "rank": 451,
+      "rankSort": 452,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 281707,
+      "team": "FantasyFox",
+      "rank": 451,
+      "rankSort": 453,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 585958,
+      "team": "Quantum of Tzolis",
+      "rank": 451,
+      "rankSort": 454,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 634785,
+      "team": "عمك برضو",
+      "rank": 451,
+      "rankSort": 455,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 811821,
+      "team": "Zuma FC",
+      "rank": 451,
+      "rankSort": 456,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 950158,
+      "team": "Quick Wizards FC",
+      "rank": 451,
+      "rankSort": 457,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2134282,
+      "team": "Quantum of Tzolis",
+      "rank": 451,
+      "rankSort": 458,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2275625,
+      "team": "Baz",
+      "rank": 451,
+      "rankSort": 459,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4736358,
+      "team": "CJs Bus is Broken",
+      "rank": 451,
+      "rankSort": 460,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6160402,
+      "team": "Sensei FC",
+      "rank": 451,
+      "rankSort": 461,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6727529,
+      "team": "Get the ball down!",
+      "rank": 451,
+      "rankSort": 462,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8653303,
+      "team": "Amad Taxi",
+      "rank": 451,
+      "rankSort": 463,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4883,
+      "team": "FPL AFFAIRS (Magpie)",
+      "rank": 464,
+      "rankSort": 464,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 12010,
+      "team": "Obi Wan Kenobi Nil",
+      "rank": 464,
+      "rankSort": 465,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 54864,
+      "team": "Bravehearts FC",
+      "rank": 464,
+      "rankSort": 466,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 973368,
+      "team": "Hmamteam",
+      "rank": 464,
+      "rankSort": 467,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1148820,
+      "team": "Pain in Dias",
+      "rank": 464,
+      "rankSort": 468,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1513247,
+      "team": "Dasilva Surfer",
+      "rank": 464,
+      "rankSort": 469,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2525088,
+      "team": "Djedi Master",
+      "rank": 464,
+      "rankSort": 470,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3120622,
+      "team": "Life gave me Lammens",
+      "rank": 464,
+      "rankSort": 471,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4566634,
+      "team": "Svi u gol",
+      "rank": 464,
+      "rankSort": 472,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5931352,
+      "team": "ilmo67",
+      "rank": 464,
+      "rankSort": 473,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6551675,
+      "team": "Srinjoy's Team",
+      "rank": 464,
+      "rankSort": 474,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3753938,
+      "team": "United Is Back Again",
+      "rank": 475,
+      "rankSort": 475,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5340179,
+      "team": "Flat Cap Galácticos",
+      "rank": 475,
+      "rankSort": 476,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2916308,
+      "team": "McDarnells",
+      "rank": 477,
+      "rankSort": 477,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6284656,
+      "team": "Iraola Grande",
+      "rank": 477,
+      "rankSort": 478,
+      "points": 1132,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1120807,
+      "team": "GO_LOSE_FAST",
+      "rank": 479,
+      "rankSort": 479,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2634455,
+      "team": "PANDA XI",
+      "rank": 479,
+      "rankSort": 480,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7668910,
+      "team": "Dal Rice",
+      "rank": 479,
+      "rankSort": 481,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 44263,
+      "team": "Wills Athletic",
+      "rank": 482,
+      "rankSort": 482,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 86172,
+      "team": "WACC Attack",
+      "rank": 482,
+      "rankSort": 483,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 155899,
+      "team": "FPL Toro",
+      "rank": 482,
+      "rankSort": 484,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 965992,
+      "team": "JESUS SAVES",
+      "rank": 482,
+      "rankSort": 485,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1093613,
+      "team": "Much Ado 'Bout Zerbi",
+      "rank": 482,
+      "rankSort": 486,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1216511,
+      "team": "Ludah FC",
+      "rank": 482,
+      "rankSort": 487,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2053202,
+      "team": "So Cole Me Maybe",
+      "rank": 482,
+      "rankSort": 488,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2187911,
+      "team": "Schar Wars: ANewPope",
+      "rank": 482,
+      "rankSort": 489,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7968907,
+      "team": "The Brogelinis",
+      "rank": 482,
+      "rankSort": 490,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 15631,
+      "team": "Friends call me Nova",
+      "rank": 491,
+      "rankSort": 491,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 28782,
+      "team": "MurderOnZidanesFloor",
+      "rank": 491,
+      "rankSort": 492,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 77252,
+      "team": "Kinder Mbuemo",
+      "rank": 491,
+      "rankSort": 493,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 90889,
+      "team": "Arteta of War",
+      "rank": 491,
+      "rankSort": 494,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 169785,
+      "team": "Jacquet Potato",
+      "rank": 491,
+      "rankSort": 495,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 183157,
+      "team": "Los niños de moi",
+      "rank": 491,
+      "rankSort": 496,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 594232,
+      "team": "DeZerbed Winners",
+      "rank": 491,
+      "rankSort": 497,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2206786,
+      "team": "FC Klimontowianka",
+      "rank": 491,
+      "rankSort": 498,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6665938,
+      "team": "Bigteta FC",
+      "rank": 491,
+      "rankSort": 499,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8669182,
+      "team": "Pole Calmer",
+      "rank": 491,
+      "rankSort": 500,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1479,
+      "team": "Llanana's in Pyjamas",
+      "rank": 501,
+      "rankSort": 501,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 21354,
+      "team": "Bruno dos tres",
+      "rank": 501,
+      "rankSort": 502,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 38361,
+      "team": "greenman71",
+      "rank": 501,
+      "rankSort": 503,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 102773,
+      "team": "Razorsight FC",
+      "rank": 501,
+      "rankSort": 504,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 147310,
+      "team": "PotatoTeam",
+      "rank": 501,
+      "rankSort": 505,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 342578,
+      "team": "as good aznou",
+      "rank": 501,
+      "rankSort": 506,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 645428,
+      "team": "Championship Cobras",
+      "rank": 501,
+      "rankSort": 507,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 997279,
+      "team": "Crimson Lions Argyle",
+      "rank": 501,
+      "rankSort": 508,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1190968,
+      "team": "Chelsea Grinners",
+      "rank": 501,
+      "rankSort": 509,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1209021,
+      "team": "De halve",
+      "rank": 501,
+      "rankSort": 510,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1516052,
+      "team": "DH Kings",
+      "rank": 501,
+      "rankSort": 511,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2941805,
+      "team": "Wakanda FC",
+      "rank": 501,
+      "rankSort": 512,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3028901,
+      "team": "Stranger Mings",
+      "rank": 501,
+      "rankSort": 513,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5789918,
+      "team": "RouteOne",
+      "rank": 501,
+      "rankSort": 514,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6048401,
+      "team": "Egg fried Rice",
+      "rank": 501,
+      "rankSort": 515,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 218170,
+      "team": "LS United",
+      "rank": 516,
+      "rankSort": 516,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 375098,
+      "team": "Iwobi Wan-Kenobi",
+      "rank": 516,
+      "rankSort": 517,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 960520,
+      "team": "Savage Rhinos Ultras",
+      "rank": 516,
+      "rankSort": 518,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4775302,
+      "team": "Artur's Team",
+      "rank": 516,
+      "rankSort": 519,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7020753,
+      "team": "NotTooXabi",
+      "rank": 516,
+      "rankSort": 520,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7393282,
+      "team": "3amkom",
+      "rank": 516,
+      "rankSort": 521,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 12666,
+      "team": "فريق Khaled",
+      "rank": 522,
+      "rankSort": 522,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2760624,
+      "team": "HaalandsÅsen",
+      "rank": 522,
+      "rankSort": 523,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1450964,
+      "team": "Red Devils FC",
+      "rank": 524,
+      "rankSort": 524,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8678975,
+      "team": "crazy hassan",
+      "rank": 524,
+      "rankSort": 525,
+      "points": 1131,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 639484,
+      "team": "Gruse",
+      "rank": 526,
+      "rankSort": 526,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4730883,
+      "team": "Wirtz Team Name Ever",
+      "rank": 526,
+      "rankSort": 527,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7978934,
+      "team": "Carrick Me Home",
+      "rank": 526,
+      "rankSort": 528,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 32426,
+      "team": "GoGunners [GG]",
+      "rank": 529,
+      "rankSort": 529,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 442044,
+      "team": "Calumbus Brew",
+      "rank": 529,
+      "rankSort": 530,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1689107,
+      "team": "Club Tropicana",
+      "rank": 529,
+      "rankSort": 531,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7027,
+      "team": "Jolly Rogers",
+      "rank": 532,
+      "rankSort": 532,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 13052,
+      "team": "Lei Chaobla",
+      "rank": 532,
+      "rankSort": 533,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 52096,
+      "team": "GreenWhiteandGold",
+      "rank": 532,
+      "rankSort": 534,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 69005,
+      "team": "Feghoulis n Dias",
+      "rank": 532,
+      "rankSort": 535,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 597654,
+      "team": "Dave 'N' Nite",
+      "rank": 532,
+      "rankSort": 536,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1098775,
+      "team": "atdxi",
+      "rank": 532,
+      "rankSort": 537,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1379260,
+      "team": "Bakhitos",
+      "rank": 532,
+      "rankSort": 538,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2498609,
+      "team": "Beercelona",
+      "rank": 532,
+      "rankSort": 539,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4004105,
+      "team": "Cole Blooded FC",
+      "rank": 532,
+      "rankSort": 540,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 129802,
+      "team": "iwithtuchel",
+      "rank": 541,
+      "rankSort": 541,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 185357,
+      "team": "Kai Me a River",
+      "rank": 541,
+      "rankSort": 542,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 597845,
+      "team": "Benteke & the Boyz",
+      "rank": 541,
+      "rankSort": 543,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 865944,
+      "team": "Muller Republic",
+      "rank": 541,
+      "rankSort": 544,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1166026,
+      "team": "Chhim lebanon",
+      "rank": 541,
+      "rankSort": 545,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1470544,
+      "team": "Bobsliegh",
+      "rank": 541,
+      "rankSort": 546,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1594634,
+      "team": "Kaneorama",
+      "rank": 541,
+      "rankSort": 547,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2400796,
+      "team": "dan's Team",
+      "rank": 541,
+      "rankSort": 548,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2755289,
+      "team": "awob abob bobb",
+      "rank": 541,
+      "rankSort": 549,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3672662,
+      "team": "ravi's Team",
+      "rank": 541,
+      "rankSort": 550,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5263359,
+      "team": "KOBE FC",
+      "rank": 541,
+      "rankSort": 551,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5534265,
+      "team": "GodPåBunn",
+      "rank": 541,
+      "rankSort": 552,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8089986,
+      "team": "Go on the lads",
+      "rank": 541,
+      "rankSort": 553,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8398109,
+      "team": "GlynnHodgesLeftPeg",
+      "rank": 541,
+      "rankSort": 554,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 170522,
+      "team": "Palmer Violets",
+      "rank": 555,
+      "rankSort": 555,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 351629,
+      "team": "Papa Bouba Diop II.",
+      "rank": 555,
+      "rankSort": 556,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 820374,
+      "team": "Swedish Scouse Mafia",
+      "rank": 555,
+      "rankSort": 557,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 895772,
+      "team": "Kante stop me",
+      "rank": 555,
+      "rankSort": 558,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 899794,
+      "team": "Sacred Rebels Town",
+      "rank": 555,
+      "rankSort": 559,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 902778,
+      "team": "Frozen Owls Dynamo",
+      "rank": 555,
+      "rankSort": 560,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 929764,
+      "team": "Feral Wolves XI",
+      "rank": 555,
+      "rankSort": 561,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 950059,
+      "team": "Stormy Nomads Real",
+      "rank": 555,
+      "rankSort": 562,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1039781,
+      "team": "Frozen Rhinos Argyle",
+      "rank": 555,
+      "rankSort": 563,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1669217,
+      "team": "Tiki- Tanaka",
+      "rank": 555,
+      "rankSort": 564,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3637410,
+      "team": "Tonali Rama",
+      "rank": 555,
+      "rankSort": 565,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4005182,
+      "team": "leigh fc",
+      "rank": 555,
+      "rankSort": 566,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7655784,
+      "team": "yassin7ok",
+      "rank": 555,
+      "rankSort": 567,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7701215,
+      "team": "Bazcelona",
+      "rank": 555,
+      "rankSort": 568,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 45528,
+      "team": "Zohar's Team",
+      "rank": 569,
+      "rankSort": 569,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 873336,
+      "team": "Abdullah Team",
+      "rank": 569,
+      "rankSort": 570,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1662351,
+      "team": "The Individual 11",
+      "rank": 569,
+      "rankSort": 571,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2790458,
+      "team": "Jestinna",
+      "rank": 569,
+      "rankSort": 572,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3516152,
+      "team": "Six Appeal",
+      "rank": 569,
+      "rankSort": 573,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3964979,
+      "team": "403 Forbidden",
+      "rank": 569,
+      "rankSort": 574,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6137468,
+      "team": "Si_lmofti",
+      "rank": 569,
+      "rankSort": 575,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6383102,
+      "team": "7anaka",
+      "rank": 569,
+      "rankSort": 576,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7096459,
+      "team": "Time for Slurp",
+      "rank": 569,
+      "rankSort": 577,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 443451,
+      "team": "De Bruyne Identity",
+      "rank": 578,
+      "rankSort": 578,
+      "points": 1130,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 30747,
+      "team": "OBK Army",
+      "rank": 579,
+      "rankSort": 579,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 110032,
+      "team": "Daylight Brobbery",
+      "rank": 579,
+      "rankSort": 580,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 258001,
+      "team": "Rohling in the Deep",
+      "rank": 579,
+      "rankSort": 581,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 782354,
+      "team": "Portugal SG born",
+      "rank": 582,
+      "rankSort": 582,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7107576,
+      "team": "CG FC",
+      "rank": 582,
+      "rankSort": 583,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7740813,
+      "team": "life gave me lammens",
+      "rank": 582,
+      "rankSort": 584,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 473305,
+      "team": "La Vecchia Signora",
+      "rank": 585,
+      "rankSort": 585,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2624043,
+      "team": "Mo team",
+      "rank": 585,
+      "rankSort": 586,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3171889,
+      "team": "Winning Eleven",
+      "rank": 585,
+      "rankSort": 587,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4009852,
+      "team": "Chamber of xGcre",
+      "rank": 585,
+      "rankSort": 588,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4474916,
+      "team": "Khamis Albiceleste",
+      "rank": 585,
+      "rankSort": 589,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4857158,
+      "team": "Get What You DeZerb",
+      "rank": 585,
+      "rankSort": 590,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5462227,
+      "team": "Alikh8_11",
+      "rank": 585,
+      "rankSort": 591,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6103853,
+      "team": "Beb",
+      "rank": 585,
+      "rankSort": 592,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7385202,
+      "team": "ali",
+      "rank": 585,
+      "rankSort": 593,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3130,
+      "team": "Athletic Gilbao",
+      "rank": 594,
+      "rankSort": 594,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 58790,
+      "team": "Leko Izduhnalite",
+      "rank": 594,
+      "rankSort": 595,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 95034,
+      "team": "PoorSkills FC",
+      "rank": 594,
+      "rankSort": 596,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 234103,
+      "team": "Palmer Violets",
+      "rank": 594,
+      "rankSort": 597,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 690833,
+      "team": "saka nina mitoma",
+      "rank": 594,
+      "rankSort": 598,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1198288,
+      "team": "Yoan the gaffer",
+      "rank": 594,
+      "rankSort": 599,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2009592,
+      "team": "Lordmoyne",
+      "rank": 594,
+      "rankSort": 600,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3552689,
+      "team": "Untouchables",
+      "rank": 594,
+      "rankSort": 601,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3849944,
+      "team": "10-9",
+      "rank": 594,
+      "rankSort": 602,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 65421,
+      "team": "Saka Potatoes",
+      "rank": 603,
+      "rankSort": 603,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 85994,
+      "team": "CungaLunga",
+      "rank": 603,
+      "rankSort": 604,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 101511,
+      "team": "Bijol and End All",
+      "rank": 603,
+      "rankSort": 605,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 342992,
+      "team": "Back of the Neto",
+      "rank": 603,
+      "rankSort": 606,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 368332,
+      "team": "Brehm3",
+      "rank": 603,
+      "rankSort": 607,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 420713,
+      "team": "Osula hoops",
+      "rank": 603,
+      "rankSort": 608,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 964387,
+      "team": "Furious Lions Villa",
+      "rank": 603,
+      "rankSort": 609,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1065384,
+      "team": "Fearless Aces Real",
+      "rank": 603,
+      "rankSort": 610,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1304330,
+      "team": "Lasso's Lads",
+      "rank": 603,
+      "rankSort": 611,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1411601,
+      "team": "My Morning Jacquet",
+      "rank": 603,
+      "rankSort": 612,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7526569,
+      "team": "\" Blue\" Falcone",
+      "rank": 603,
+      "rankSort": 613,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8034299,
+      "team": "Park the bus",
+      "rank": 603,
+      "rankSort": 614,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8890826,
+      "team": "fcbbar",
+      "rank": 603,
+      "rankSort": 615,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 462251,
+      "team": "Rakija Rovers",
+      "rank": 616,
+      "rankSort": 616,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5382346,
+      "team": "Atlético Keyser Söze",
+      "rank": 616,
+      "rankSort": 617,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7093032,
+      "team": "Nofair",
+      "rank": 616,
+      "rankSort": 618,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7471644,
+      "team": "ČŔØČČÎℲÎXÎØ",
+      "rank": 616,
+      "rankSort": 619,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8111444,
+      "team": "dzenkinimo fc",
+      "rank": 616,
+      "rankSort": 620,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 33262,
+      "team": "HusseinRmz8",
+      "rank": 621,
+      "rankSort": 621,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 170801,
+      "team": "Shiratorizawa High",
+      "rank": 621,
+      "rankSort": 622,
+      "points": 1129,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6035775,
+      "team": "Me Myself Ndiaye",
+      "rank": 623,
+      "rankSort": 623,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 293486,
+      "team": "Alhamdulillah",
+      "rank": 624,
+      "rankSort": 624,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6105687,
+      "team": "blues",
+      "rank": 624,
+      "rankSort": 625,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 92360,
+      "team": "Spade FC",
+      "rank": 626,
+      "rankSort": 626,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 419060,
+      "team": "Ronald ArousedHoe",
+      "rank": 626,
+      "rankSort": 627,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1218134,
+      "team": "M1 Belongs 2 Watford",
+      "rank": 626,
+      "rankSort": 628,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2266380,
+      "team": "I stare at GOATs",
+      "rank": 626,
+      "rankSort": 629,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2682352,
+      "team": "Hamed",
+      "rank": 626,
+      "rankSort": 630,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4340461,
+      "team": "Leyton Orientals",
+      "rank": 626,
+      "rankSort": 631,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8007377,
+      "team": "Half the world (a)",
+      "rank": 626,
+      "rankSort": 632,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8147391,
+      "team": "TOT for the league",
+      "rank": 626,
+      "rankSort": 633,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 24294,
+      "team": "Why ayew running",
+      "rank": 634,
+      "rankSort": 634,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 126418,
+      "team": "Mateo FC",
+      "rank": 634,
+      "rankSort": 635,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 162955,
+      "team": "Pound Fantasy-EE",
+      "rank": 634,
+      "rankSort": 636,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1204624,
+      "team": "Sesko Meal Deal",
+      "rank": 634,
+      "rankSort": 637,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1751462,
+      "team": "Branded forever",
+      "rank": 634,
+      "rankSort": 638,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1763259,
+      "team": "Mudge United",
+      "rank": 634,
+      "rankSort": 639,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1791271,
+      "team": "Netzflix and Hill",
+      "rank": 634,
+      "rankSort": 640,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1993349,
+      "team": "CunhaBrunoCunhaBruno",
+      "rank": 634,
+      "rankSort": 641,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3662209,
+      "team": "Eze Does It",
+      "rank": 634,
+      "rankSort": 642,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4312245,
+      "team": "skrytbygget",
+      "rank": 634,
+      "rankSort": 643,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4635159,
+      "team": "Para bailar La Bamba",
+      "rank": 634,
+      "rankSort": 644,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7920355,
+      "team": "Van Hecke of a Team",
+      "rank": 634,
+      "rankSort": 645,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7701,
+      "team": "Dovster FC",
+      "rank": 646,
+      "rankSort": 646,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 36840,
+      "team": "FC Fondop",
+      "rank": 646,
+      "rankSort": 647,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 64764,
+      "team": "Bromstad Bonkers",
+      "rank": 646,
+      "rankSort": 648,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 72045,
+      "team": "WinterisHere!",
+      "rank": 646,
+      "rankSort": 649,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 178978,
+      "team": "RedDevilHimself",
+      "rank": 646,
+      "rankSort": 650,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 278844,
+      "team": "go for the bronze",
+      "rank": 646,
+      "rankSort": 651,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 397323,
+      "team": "TOSTER",
+      "rank": 646,
+      "rankSort": 652,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 807326,
+      "team": "Loggen FC",
+      "rank": 646,
+      "rankSort": 653,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 992856,
+      "team": "Crafty Nomads Albion",
+      "rank": 646,
+      "rankSort": 654,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1233043,
+      "team": "Hauan IL",
+      "rank": 646,
+      "rankSort": 655,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1644377,
+      "team": "Wirtz of wisdom",
+      "rank": 646,
+      "rankSort": 656,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2343708,
+      "team": "Reece's Pieces",
+      "rank": 646,
+      "rankSort": 657,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2573588,
+      "team": "Guru XI",
+      "rank": 646,
+      "rankSort": 658,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4532985,
+      "team": "Soccer ball XI",
+      "rank": 646,
+      "rankSort": 659,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5218481,
+      "team": "Youssef F.C",
+      "rank": 646,
+      "rankSort": 660,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7523144,
+      "team": "z3r0c00l",
+      "rank": 646,
+      "rankSort": 661,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 23023,
+      "team": "Rock & Iraola",
+      "rank": 662,
+      "rankSort": 662,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 91759,
+      "team": "EM EM",
+      "rank": 662,
+      "rankSort": 663,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 243851,
+      "team": "jamon iberico fc",
+      "rank": 662,
+      "rankSort": 664,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 807269,
+      "team": "Return of the Mbeumo",
+      "rank": 662,
+      "rankSort": 665,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 807330,
+      "team": "Drogba Dynasty",
+      "rank": 662,
+      "rankSort": 666,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1555411,
+      "team": "Ankara Messii!!!!",
+      "rank": 662,
+      "rankSort": 667,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2722253,
+      "team": "BK Borsten",
+      "rank": 662,
+      "rankSort": 668,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3211022,
+      "team": "Cracker Jack",
+      "rank": 662,
+      "rankSort": 669,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3894799,
+      "team": "AbuHLaL",
+      "rank": 662,
+      "rankSort": 670,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4779154,
+      "team": "sh1",
+      "rank": 662,
+      "rankSort": 671,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6242524,
+      "team": "Cash me if you can",
+      "rank": 662,
+      "rankSort": 672,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6320783,
+      "team": "Er Lingus",
+      "rank": 662,
+      "rankSort": 673,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6473743,
+      "team": "MissingFromMidfield",
+      "rank": 662,
+      "rankSort": 674,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8101944,
+      "team": "Raya Sunshine",
+      "rank": 662,
+      "rankSort": 675,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8405217,
+      "team": "Ruben's Team",
+      "rank": 662,
+      "rankSort": 676,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 755265,
+      "team": "FC Mango",
+      "rank": 677,
+      "rankSort": 677,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 964640,
+      "team": "Blazing Rebels",
+      "rank": 677,
+      "rankSort": 678,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1808847,
+      "team": "TIFOU FC",
+      "rank": 677,
+      "rankSort": 679,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 498414,
+      "team": "tsk tsk spat'",
+      "rank": 680,
+      "rankSort": 680,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1552208,
+      "team": "Supikarhu",
+      "rank": 680,
+      "rankSort": 681,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3954847,
+      "team": "El Tigre Armenio",
+      "rank": 682,
+      "rankSort": 682,
+      "points": 1128,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2108302,
+      "team": "The Chosen Ones",
+      "rank": 683,
+      "rankSort": 683,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 515382,
+      "team": "GetRichardsOrDieTryn",
+      "rank": 684,
+      "rankSort": 684,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 965771,
+      "team": "Turbo Outlaws United",
+      "rank": 684,
+      "rankSort": 685,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2760707,
+      "team": "pennanttraitors",
+      "rank": 684,
+      "rankSort": 686,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3223264,
+      "team": "B'allon Dorgu",
+      "rank": 684,
+      "rankSort": 687,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3651694,
+      "team": "Gunners & Roses FC",
+      "rank": 684,
+      "rankSort": 688,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5380418,
+      "team": "tonkzs",
+      "rank": 684,
+      "rankSort": 689,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5842,
+      "team": "ExpectingTheWirtz",
+      "rank": 690,
+      "rankSort": 690,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 33599,
+      "team": "Pev United",
+      "rank": 690,
+      "rankSort": 691,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 52872,
+      "team": "Zabsonboys FC",
+      "rank": 690,
+      "rankSort": 692,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 58185,
+      "team": "KingCiteh3388",
+      "rank": 690,
+      "rankSort": 693,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 63495,
+      "team": "Harlem Globe Rogers",
+      "rank": 690,
+      "rankSort": 694,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 307693,
+      "team": "The walking Djed",
+      "rank": 690,
+      "rankSort": 695,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 424667,
+      "team": "xG&T FC",
+      "rank": 690,
+      "rankSort": 696,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 617425,
+      "team": "ArsenalLover",
+      "rank": 690,
+      "rankSort": 697,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1005917,
+      "team": "Sara's Team",
+      "rank": 690,
+      "rankSort": 698,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1912009,
+      "team": "Eryo94",
+      "rank": 690,
+      "rankSort": 699,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5339850,
+      "team": "Senne'd Nouss",
+      "rank": 690,
+      "rankSort": 700,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6329891,
+      "team": "Prebz",
+      "rank": 690,
+      "rankSort": 701,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7702872,
+      "team": "DrJoe",
+      "rank": 690,
+      "rankSort": 702,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8050495,
+      "team": "WenLifeGivesULammens",
+      "rank": 690,
+      "rankSort": 703,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 17216,
+      "team": "Mainoo attraction",
+      "rank": 704,
+      "rankSort": 704,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 25227,
+      "team": "Hungry Hippolytes",
+      "rank": 704,
+      "rankSort": 705,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 67937,
+      "team": "NSK XI",
+      "rank": 704,
+      "rankSort": 706,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 135390,
+      "team": "batman",
+      "rank": 704,
+      "rankSort": 707,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 655076,
+      "team": "ChampagneSuperRovers",
+      "rank": 704,
+      "rankSort": 708,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 897773,
+      "team": "Lucky Legends United",
+      "rank": 704,
+      "rankSort": 709,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1224418,
+      "team": "TILL HEHE MANS",
+      "rank": 704,
+      "rankSort": 710,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2530510,
+      "team": "Iraamola",
+      "rank": 704,
+      "rankSort": 711,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2954292,
+      "team": "stefan fc",
+      "rank": 704,
+      "rankSort": 712,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5011335,
+      "team": "RSD",
+      "rank": 704,
+      "rankSort": 713,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5616797,
+      "team": "Mark's Team",
+      "rank": 704,
+      "rankSort": 714,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6298711,
+      "team": "Cancelo Culture",
+      "rank": 704,
+      "rankSort": 715,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7740963,
+      "team": "Ctrl Alt DeLigt",
+      "rank": 704,
+      "rankSort": 716,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6530,
+      "team": "Albin's Team",
+      "rank": 717,
+      "rankSort": 717,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 274089,
+      "team": "Jakes XI",
+      "rank": 717,
+      "rankSort": 718,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 303657,
+      "team": "MISHO FC",
+      "rank": 717,
+      "rankSort": 719,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 632825,
+      "team": "Jacquet Potato",
+      "rank": 717,
+      "rankSort": 720,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 975257,
+      "team": "Sonic Badgers United",
+      "rank": 717,
+      "rankSort": 721,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1001174,
+      "team": "Savage Wizards Vale",
+      "rank": 717,
+      "rankSort": 722,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1428235,
+      "team": "And The Winner Is ..",
+      "rank": 717,
+      "rankSort": 723,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1468027,
+      "team": "De Augustijntrappers",
+      "rank": 717,
+      "rankSort": 724,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1887890,
+      "team": "Amorims white creps",
+      "rank": 717,
+      "rankSort": 725,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2718152,
+      "team": "Naftavik",
+      "rank": 717,
+      "rankSort": 726,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2904791,
+      "team": "Mekovech",
+      "rank": 717,
+      "rankSort": 727,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2936058,
+      "team": "Set&Forget Team",
+      "rank": 717,
+      "rankSort": 728,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3776893,
+      "team": "Change Name",
+      "rank": 717,
+      "rankSort": 729,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3843682,
+      "team": "Blink 18Eto'o",
+      "rank": 717,
+      "rankSort": 730,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5862500,
+      "team": "Here we go!.. Again",
+      "rank": 717,
+      "rankSort": 731,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5863557,
+      "team": "Bowen Arrow",
+      "rank": 717,
+      "rankSort": 732,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8705550,
+      "team": "Konsaquences",
+      "rank": 717,
+      "rankSort": 733,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 40668,
+      "team": "Izz Cold",
+      "rank": 734,
+      "rankSort": 734,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 416904,
+      "team": "D. yasser",
+      "rank": 734,
+      "rankSort": 735,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 653868,
+      "team": "The Konate Kid",
+      "rank": 734,
+      "rankSort": 736,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1925113,
+      "team": "VARcelona",
+      "rank": 734,
+      "rankSort": 737,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1937201,
+      "team": "AC Awesome",
+      "rank": 734,
+      "rankSort": 738,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2199497,
+      "team": "Referee not fair (X)",
+      "rank": 734,
+      "rankSort": 739,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3817783,
+      "team": "Revamp Master",
+      "rank": 734,
+      "rankSort": 740,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5254718,
+      "team": "Carl Berners Menn",
+      "rank": 734,
+      "rankSort": 741,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5856793,
+      "team": "Monkey Magic XI",
+      "rank": 734,
+      "rankSort": 742,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7690267,
+      "team": "Biscuit  Wheels",
+      "rank": 734,
+      "rankSort": 743,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8171423,
+      "team": "Zanka no Tachi FC",
+      "rank": 734,
+      "rankSort": 744,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1761405,
+      "team": "Rou's Team",
+      "rank": 745,
+      "rankSort": 745,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3794980,
+      "team": "BrightBrew",
+      "rank": 746,
+      "rankSort": 746,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5881641,
+      "team": "Dr. Zozz",
+      "rank": 746,
+      "rankSort": 747,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6648534,
+      "team": "Don't have a Kulu",
+      "rank": 746,
+      "rankSort": 748,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7555788,
+      "team": "Farizi_Tendong",
+      "rank": 746,
+      "rankSort": 749,
+      "points": 1127,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 344699,
+      "team": "FC Madballs",
+      "rank": 750,
+      "rankSort": 750,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4502537,
+      "team": "Change Name",
+      "rank": 750,
+      "rankSort": 751,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4827945,
+      "team": "BoingBoingOllieOllie",
+      "rank": 750,
+      "rankSort": 752,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7502551,
+      "team": "Change Name",
+      "rank": 750,
+      "rankSort": 753,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7519175,
+      "team": "ICE COLD IIIziz",
+      "rank": 750,
+      "rankSort": 754,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7254,
+      "team": "Jossy's Giants",
+      "rank": 755,
+      "rankSort": 755,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 387821,
+      "team": "Porkys Little Men",
+      "rank": 755,
+      "rankSort": 756,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 945081,
+      "team": "Gunners N' Roses",
+      "rank": 755,
+      "rankSort": 757,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1475625,
+      "team": "THE CRAZY",
+      "rank": 755,
+      "rankSort": 758,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1556474,
+      "team": "Father J's Legends",
+      "rank": 755,
+      "rankSort": 759,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2109290,
+      "team": "McFlipper",
+      "rank": 755,
+      "rankSort": 760,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3211472,
+      "team": "Dag's Team",
+      "rank": 755,
+      "rankSort": 761,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3704061,
+      "team": "All About Youri",
+      "rank": 755,
+      "rankSort": 762,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3992782,
+      "team": "Mt Colah Noscopies",
+      "rank": 755,
+      "rankSort": 763,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4257695,
+      "team": "generalissimo mbappé",
+      "rank": 755,
+      "rankSort": 764,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6961606,
+      "team": "Jolly Rogers",
+      "rank": 755,
+      "rankSort": 765,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2525,
+      "team": "Oulunkylän Tähti",
+      "rank": 766,
+      "rankSort": 766,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 17605,
+      "team": "Club Oguz",
+      "rank": 766,
+      "rankSort": 767,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 216752,
+      "team": "Taksdal farming",
+      "rank": 766,
+      "rankSort": 768,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1159758,
+      "team": "Nitra United",
+      "rank": 766,
+      "rankSort": 769,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1163295,
+      "team": "Pembuat bola ⚽",
+      "rank": 766,
+      "rankSort": 770,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1306820,
+      "team": "1. FC Vinopa",
+      "rank": 766,
+      "rankSort": 771,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3507471,
+      "team": "Two in a Rice",
+      "rank": 766,
+      "rankSort": 772,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3736533,
+      "team": "TheNutScratchers",
+      "rank": 766,
+      "rankSort": 773,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6928177,
+      "team": "Eager Beavers",
+      "rank": 766,
+      "rankSort": 774,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 76835,
+      "team": "qpr for playoffs",
+      "rank": 775,
+      "rankSort": 775,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 122451,
+      "team": "FPL@KN",
+      "rank": 775,
+      "rankSort": 776,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 163247,
+      "team": "YouriAmadMan",
+      "rank": 775,
+      "rankSort": 777,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 185250,
+      "team": "daddyteam",
+      "rank": 775,
+      "rankSort": 778,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 215882,
+      "team": "Dviz",
+      "rank": 775,
+      "rankSort": 779,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 257936,
+      "team": "Daylight Brobbery",
+      "rank": 775,
+      "rankSort": 780,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 313170,
+      "team": "JJ",
+      "rank": 775,
+      "rankSort": 781,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 368196,
+      "team": "Vinichinus junior",
+      "rank": 775,
+      "rankSort": 782,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 471593,
+      "team": "sideways always",
+      "rank": 775,
+      "rankSort": 783,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 564304,
+      "team": "Chicken Chow Mainoo",
+      "rank": 775,
+      "rankSort": 784,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1136936,
+      "team": "Zvezdo's Team",
+      "rank": 775,
+      "rankSort": 785,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1403546,
+      "team": "Not 2 Xabi Alonso",
+      "rank": 775,
+      "rankSort": 786,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2150509,
+      "team": "DiomandesAreForever",
+      "rank": 775,
+      "rankSort": 787,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2449421,
+      "team": "bASKetak",
+      "rank": 775,
+      "rankSort": 788,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3256587,
+      "team": "TXT",
+      "rank": 775,
+      "rankSort": 789,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7245717,
+      "team": "MDT",
+      "rank": 775,
+      "rankSort": 790,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7817323,
+      "team": "Bube Jellingham",
+      "rank": 775,
+      "rankSort": 791,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8799538,
+      "team": "are those my feet?",
+      "rank": 775,
+      "rankSort": 792,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2617,
+      "team": "Gunner Gangsta !!",
+      "rank": 793,
+      "rankSort": 793,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 111593,
+      "team": "Koutinho FC",
+      "rank": 793,
+      "rankSort": 794,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 175443,
+      "team": "Choccy Celtic",
+      "rank": 793,
+      "rankSort": 795,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 290238,
+      "team": "Ballon d'Orgu",
+      "rank": 793,
+      "rankSort": 796,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 390074,
+      "team": "Jeremie PingPong",
+      "rank": 793,
+      "rankSort": 797,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 828013,
+      "team": "Enzo Dream Team",
+      "rank": 793,
+      "rankSort": 798,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1410380,
+      "team": "Daylight Brobbery",
+      "rank": 793,
+      "rankSort": 799,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1462105,
+      "team": "Limping Looneys",
+      "rank": 793,
+      "rankSort": 800,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1574116,
+      "team": "FC Catenaccio",
+      "rank": 793,
+      "rankSort": 801,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1765663,
+      "team": "lastdance",
+      "rank": 793,
+      "rankSort": 802,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1788174,
+      "team": "MeDoSky",
+      "rank": 793,
+      "rankSort": 803,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2026242,
+      "team": "Crispycalimari",
+      "rank": 793,
+      "rankSort": 804,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3234975,
+      "team": "Mashallah Salah",
+      "rank": 793,
+      "rankSort": 805,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3315589,
+      "team": "Air Gordon 1’s",
+      "rank": 793,
+      "rankSort": 806,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3415670,
+      "team": "MFC",
+      "rank": 793,
+      "rankSort": 807,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4025374,
+      "team": "Havent got a Kalou",
+      "rank": 793,
+      "rankSort": 808,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4904511,
+      "team": "AHH FC",
+      "rank": 793,
+      "rankSort": 809,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5333640,
+      "team": "Not Too Xabi",
+      "rank": 793,
+      "rankSort": 810,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6096419,
+      "team": "Müller Reus",
+      "rank": 793,
+      "rankSort": 811,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6714742,
+      "team": "Wreka Mags",
+      "rank": 793,
+      "rankSort": 812,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8035497,
+      "team": "Ph0€n!><  Un!t€d",
+      "rank": 793,
+      "rankSort": 813,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 11594,
+      "team": "Bakst&Brygg",
+      "rank": 814,
+      "rankSort": 814,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 48675,
+      "team": "Kratos XI",
+      "rank": 814,
+      "rankSort": 815,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 390989,
+      "team": "Pi'Rats",
+      "rank": 814,
+      "rankSort": 816,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 705240,
+      "team": "Tropical FPL - Ryan",
+      "rank": 814,
+      "rankSort": 817,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1570775,
+      "team": "Årvoll Kickers",
+      "rank": 814,
+      "rankSort": 818,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3010321,
+      "team": "The Boss Basque Boss",
+      "rank": 814,
+      "rankSort": 819,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3422689,
+      "team": "Dhivakhar's Team",
+      "rank": 814,
+      "rankSort": 820,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6022610,
+      "team": "Outbid XI",
+      "rank": 814,
+      "rankSort": 821,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2770544,
+      "team": "cazemizo",
+      "rank": 822,
+      "rankSort": 822,
+      "points": 1126,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1239147,
+      "team": "Minteh Fresh",
+      "rank": 823,
+      "rankSort": 823,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2844752,
+      "team": "FC Potji",
+      "rank": 823,
+      "rankSort": 824,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6761443,
+      "team": "Hoši z Blekfíldu 4*",
+      "rank": 823,
+      "rankSort": 825,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 593968,
+      "team": "BEKKS",
+      "rank": 826,
+      "rankSort": 826,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 606726,
+      "team": "Alfalfa Bugs",
+      "rank": 826,
+      "rankSort": 827,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 750365,
+      "team": "The Gooseberry Fools",
+      "rank": 826,
+      "rankSort": 828,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 39278,
+      "team": "Tim",
+      "rank": 829,
+      "rankSort": 829,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 52063,
+      "team": "Any Dom, Dijk or Ali",
+      "rank": 829,
+      "rankSort": 830,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 61259,
+      "team": "PaddyIce",
+      "rank": 829,
+      "rankSort": 831,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 147279,
+      "team": "Mighty Reds",
+      "rank": 829,
+      "rankSort": 832,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 243565,
+      "team": "Shelveys Shiny Head",
+      "rank": 829,
+      "rankSort": 833,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 425403,
+      "team": "Ballon d’Orgu",
+      "rank": 829,
+      "rankSort": 834,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1882296,
+      "team": "sLammens Dunk",
+      "rank": 829,
+      "rankSort": 835,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1952339,
+      "team": "Template FC",
+      "rank": 829,
+      "rankSort": 836,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2266835,
+      "team": "Goon Squad",
+      "rank": 829,
+      "rankSort": 837,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2411033,
+      "team": "Fish and Chips",
+      "rank": 829,
+      "rankSort": 838,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2827477,
+      "team": "Jammy Rogers",
+      "rank": 829,
+      "rankSort": 839,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4618602,
+      "team": "Babineta",
+      "rank": 829,
+      "rankSort": 840,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8603908,
+      "team": "Eshin",
+      "rank": 829,
+      "rankSort": 841,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 76191,
+      "team": "FPL_Tokyo",
+      "rank": 842,
+      "rankSort": 842,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 160410,
+      "team": "SH E KO✌️�",
+      "rank": 842,
+      "rankSort": 843,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 351667,
+      "team": "United Forever",
+      "rank": 842,
+      "rankSort": 844,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 577974,
+      "team": "Saka Potatoes",
+      "rank": 842,
+      "rankSort": 845,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 968756,
+      "team": "Sonic Bandits Argyle",
+      "rank": 842,
+      "rankSort": 846,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1025500,
+      "team": "Midnight Crows",
+      "rank": 842,
+      "rankSort": 847,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1518545,
+      "team": "Easy dubs",
+      "rank": 842,
+      "rankSort": 848,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1643802,
+      "team": "Ingrown Tonali",
+      "rank": 842,
+      "rankSort": 849,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1941531,
+      "team": "Steady Orang Kita",
+      "rank": 842,
+      "rankSort": 850,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1972794,
+      "team": "Tumba Lumba",
+      "rank": 842,
+      "rankSort": 851,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2430762,
+      "team": "Catch me if u can",
+      "rank": 842,
+      "rankSort": 852,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3843240,
+      "team": "Spider-Mané",
+      "rank": 842,
+      "rankSort": 853,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4884317,
+      "team": "Expected Toulouse",
+      "rank": 842,
+      "rankSort": 854,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5535954,
+      "team": "Elite 11",
+      "rank": 842,
+      "rankSort": 855,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5675821,
+      "team": "HBA",
+      "rank": 842,
+      "rankSort": 856,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6324327,
+      "team": "The Mighty Reds",
+      "rank": 842,
+      "rankSort": 857,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7301582,
+      "team": "McGinn & Tonic",
+      "rank": 842,
+      "rankSort": 858,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1943,
+      "team": "No-Way, No-Howe",
+      "rank": 859,
+      "rankSort": 859,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 27217,
+      "team": "Untied United",
+      "rank": 859,
+      "rankSort": 860,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 58273,
+      "team": "Spirit Squad",
+      "rank": 859,
+      "rankSort": 861,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 191666,
+      "team": "Ballondorgu",
+      "rank": 859,
+      "rankSort": 862,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 475578,
+      "team": "Rodopa Smolyan",
+      "rank": 859,
+      "rankSort": 863,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 532908,
+      "team": "Rebuild FC",
+      "rank": 859,
+      "rankSort": 864,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 622100,
+      "team": "RED DEVILS",
+      "rank": 859,
+      "rankSort": 865,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 721060,
+      "team": "Ha Ha Ha Haaland",
+      "rank": 859,
+      "rankSort": 866,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 754238,
+      "team": "Miramaks's Team",
+      "rank": 859,
+      "rankSort": 867,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 835647,
+      "team": "Ctrl Alt Jesus",
+      "rank": 859,
+      "rankSort": 868,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 960124,
+      "team": "Blazing Dynamos Vale",
+      "rank": 859,
+      "rankSort": 869,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 974388,
+      "team": "Lethal Giants Forest",
+      "rank": 859,
+      "rankSort": 870,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 977131,
+      "team": "Northern Raiders FC",
+      "rank": 859,
+      "rankSort": 871,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1287692,
+      "team": "On Amad One",
+      "rank": 859,
+      "rankSort": 872,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1356588,
+      "team": "Haalandaise Sós",
+      "rank": 859,
+      "rankSort": 873,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1413978,
+      "team": "Said cherif",
+      "rank": 859,
+      "rankSort": 874,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1448738,
+      "team": "Slalombrus FK",
+      "rank": 859,
+      "rankSort": 875,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1670874,
+      "team": "GedO",
+      "rank": 859,
+      "rankSort": 876,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2100411,
+      "team": "Tizzle FC",
+      "rank": 859,
+      "rankSort": 877,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2236309,
+      "team": "Jonny's Team",
+      "rank": 859,
+      "rankSort": 878,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5182817,
+      "team": "TH14",
+      "rank": 859,
+      "rankSort": 879,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5186612,
+      "team": "BlackSox 1919",
+      "rank": 859,
+      "rankSort": 880,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5520007,
+      "team": "Super Svensson FC",
+      "rank": 859,
+      "rankSort": 881,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7110609,
+      "team": "Better call Tzol",
+      "rank": 859,
+      "rankSort": 882,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7550874,
+      "team": "Kings Return FC",
+      "rank": 859,
+      "rankSort": 883,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7763254,
+      "team": "Behind the Throne",
+      "rank": 859,
+      "rankSort": 884,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1456079,
+      "team": "Game of Throw-ins",
+      "rank": 885,
+      "rankSort": 885,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2688447,
+      "team": "Noah's Ark",
+      "rank": 885,
+      "rankSort": 886,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4126916,
+      "team": "No Salah No Problem",
+      "rank": 885,
+      "rankSort": 887,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 84770,
+      "team": "Alamrosy Sc",
+      "rank": 888,
+      "rankSort": 888,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1779530,
+      "team": "Ba7r",
+      "rank": 888,
+      "rankSort": 889,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4717860,
+      "team": "Ahmed",
+      "rank": 888,
+      "rankSort": 890,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5093212,
+      "team": "Winning Eleven",
+      "rank": 891,
+      "rankSort": 891,
+      "points": 1125,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 54501,
+      "team": "JADA United",
+      "rank": 892,
+      "rankSort": 892,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1324990,
+      "team": "Me Myself Ndiaye",
+      "rank": 893,
+      "rankSort": 893,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3509822,
+      "team": "Slapnut Mafia",
+      "rank": 893,
+      "rankSort": 894,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1351,
+      "team": "Livin Baleba Loca",
+      "rank": 895,
+      "rankSort": 895,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 16830,
+      "team": "ZWM FC",
+      "rank": 895,
+      "rankSort": 896,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 255045,
+      "team": "Archer4848",
+      "rank": 895,
+      "rankSort": 897,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 646060,
+      "team": "rEDMEPTION vALLEY",
+      "rank": 895,
+      "rankSort": 898,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 160444,
+      "team": "Beto and Better",
+      "rank": 899,
+      "rankSort": 899,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 312375,
+      "team": "Argentina rigged",
+      "rank": 899,
+      "rankSort": 900,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 445298,
+      "team": "Cunha Pass The Salt?",
+      "rank": 899,
+      "rankSort": 901,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 743233,
+      "team": "Lucky Starter",
+      "rank": 899,
+      "rankSort": 902,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1181941,
+      "team": "Comeback FC",
+      "rank": 899,
+      "rankSort": 903,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1458782,
+      "team": "ManCityCheated#114",
+      "rank": 899,
+      "rankSort": 904,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2132194,
+      "team": "WHU-Tang Clan **",
+      "rank": 899,
+      "rankSort": 905,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3671644,
+      "team": "Skeleton Coast",
+      "rank": 899,
+      "rankSort": 906,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4808877,
+      "team": "AC Wilson",
+      "rank": 899,
+      "rankSort": 907,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4990060,
+      "team": "Avengers",
+      "rank": 899,
+      "rankSort": 908,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5144201,
+      "team": "Ligt out of Heaven",
+      "rank": 899,
+      "rankSort": 909,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5363261,
+      "team": "Beyonders",
+      "rank": 899,
+      "rankSort": 910,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7606159,
+      "team": "FC Zielona",
+      "rank": 899,
+      "rankSort": 911,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1230,
+      "team": "A Hit is a Hit",
+      "rank": 912,
+      "rankSort": 912,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 17333,
+      "team": "Weekend @ McBurnie's",
+      "rank": 912,
+      "rankSort": 913,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 71163,
+      "team": "No Points FC",
+      "rank": 912,
+      "rankSort": 914,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 119692,
+      "team": "Farke Life",
+      "rank": 912,
+      "rankSort": 915,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 159963,
+      "team": "Twist my Iraola",
+      "rank": 912,
+      "rankSort": 916,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 408565,
+      "team": "Sesko meal deal",
+      "rank": 912,
+      "rankSort": 917,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 711288,
+      "team": "TM City FC",
+      "rank": 912,
+      "rankSort": 918,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1028214,
+      "team": "XOILACZ.IO",
+      "rank": 912,
+      "rankSort": 919,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1069275,
+      "team": "Duce",
+      "rank": 912,
+      "rankSort": 920,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1089536,
+      "team": "Lekker Lads",
+      "rank": 912,
+      "rankSort": 921,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1134489,
+      "team": "Bruno Fernachos",
+      "rank": 912,
+      "rankSort": 922,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1177612,
+      "team": "Commonspence",
+      "rank": 912,
+      "rankSort": 923,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1224538,
+      "team": "nayvay",
+      "rank": 912,
+      "rankSort": 924,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1949486,
+      "team": "HERO'S",
+      "rank": 912,
+      "rankSort": 925,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1952632,
+      "team": "Mikels Men",
+      "rank": 912,
+      "rankSort": 926,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2094426,
+      "team": "Lyubchester United",
+      "rank": 912,
+      "rankSort": 927,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2574067,
+      "team": "torwarts",
+      "rank": 912,
+      "rankSort": 928,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2860336,
+      "team": "Professor⚽",
+      "rank": 912,
+      "rankSort": 929,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2877188,
+      "team": "Elite UBsoft XL",
+      "rank": 912,
+      "rankSort": 930,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3088523,
+      "team": "berlin",
+      "rank": 912,
+      "rankSort": 931,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4217040,
+      "team": "ffneto FC",
+      "rank": 912,
+      "rankSort": 932,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5896479,
+      "team": "khalil_123",
+      "rank": 912,
+      "rankSort": 933,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 6483437,
+      "team": "Galactiaconos",
+      "rank": 912,
+      "rankSort": 934,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 7942288,
+      "team": "Foot",
+      "rank": 912,
+      "rankSort": 935,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8214860,
+      "team": "Reds XI",
+      "rank": 912,
+      "rankSort": 936,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 378019,
+      "team": "Shanning City",
+      "rank": 937,
+      "rankSort": 937,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 409592,
+      "team": "Backstreet Moyes",
+      "rank": 937,
+      "rankSort": 938,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 633475,
+      "team": "Bombardovskaja",
+      "rank": 937,
+      "rankSort": 939,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 862955,
+      "team": "Alexander Select",
+      "rank": 937,
+      "rankSort": 940,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 876496,
+      "team": "Andrew's Team",
+      "rank": 937,
+      "rankSort": 941,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 945295,
+      "team": "Epic Cannons Villa",
+      "rank": 937,
+      "rankSort": 942,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 978249,
+      "team": "club paradise",
+      "rank": 937,
+      "rankSort": 943,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1013488,
+      "team": "Dynamo",
+      "rank": 937,
+      "rankSort": 944,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1065991,
+      "team": "Loyal Aces United",
+      "rank": 937,
+      "rankSort": 945,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1230738,
+      "team": "GURU CF",
+      "rank": 937,
+      "rankSort": 946,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2194578,
+      "team": "Benksjkes",
+      "rank": 937,
+      "rankSort": 947,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2330001,
+      "team": "DemPellis",
+      "rank": 937,
+      "rankSort": 948,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3463291,
+      "team": "Marco Polo",
+      "rank": 937,
+      "rankSort": 949,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3645717,
+      "team": "SEJA-TEA",
+      "rank": 937,
+      "rankSort": 950,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3921581,
+      "team": "The best�",
+      "rank": 937,
+      "rankSort": 951,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4171712,
+      "team": "HezBaller FC",
+      "rank": 937,
+      "rankSort": 952,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4465759,
+      "team": "TransforMATive XI",
+      "rank": 937,
+      "rankSort": 953,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 4733795,
+      "team": "Kadija's Team",
+      "rank": 937,
+      "rankSort": 954,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5898579,
+      "team": "Baffy Babes",
+      "rank": 937,
+      "rankSort": 955,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8006980,
+      "team": "player001builtsquid",
+      "rank": 937,
+      "rankSort": 956,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8665753,
+      "team": "youssef's Team",
+      "rank": 937,
+      "rankSort": 957,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 104646,
+      "team": "Heff United",
+      "rank": 958,
+      "rankSort": 958,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 305361,
+      "team": "Stach ma Bi*ch Up!",
+      "rank": 958,
+      "rankSort": 959,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 481696,
+      "team": "hary_huri_kane",
+      "rank": 958,
+      "rankSort": 960,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 536939,
+      "team": "Isak to glory",
+      "rank": 958,
+      "rankSort": 961,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 923182,
+      "team": "حامل اللقب ٢",
+      "rank": 958,
+      "rankSort": 962,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1403603,
+      "team": "qais's Team",
+      "rank": 958,
+      "rankSort": 963,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2301759,
+      "team": "Schelby's Team",
+      "rank": 958,
+      "rankSort": 964,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3380166,
+      "team": "Me Myself Ndiaye",
+      "rank": 958,
+      "rankSort": 965,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3589207,
+      "team": "JuventinoSempre",
+      "rank": 958,
+      "rankSort": 966,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3752811,
+      "team": "Game of Throw-Ins",
+      "rank": 958,
+      "rankSort": 967,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5151204,
+      "team": "Lunkans Grabbar",
+      "rank": 958,
+      "rankSort": 968,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5993836,
+      "team": "So Tzolis Crew",
+      "rank": 958,
+      "rankSort": 969,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1737780,
+      "team": "House of Waly",
+      "rank": 970,
+      "rankSort": 970,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3246488,
+      "team": "Haalandaise Sauce",
+      "rank": 970,
+      "rankSort": 971,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5033221,
+      "team": "Just better Griff!",
+      "rank": 970,
+      "rankSort": 972,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 5503850,
+      "team": "Hasselkoff",
+      "rank": 970,
+      "rankSort": 973,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8176320,
+      "team": "NIGHTWING7",
+      "rank": 970,
+      "rankSort": 974,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 8288011,
+      "team": "السوسي",
+      "rank": 970,
+      "rankSort": 975,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 3650728,
+      "team": "Saka Potatoes",
+      "rank": 976,
+      "rankSort": 976,
+      "points": 1124,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 161586,
+      "team": "Stratton Oakmont",
+      "rank": 977,
+      "rankSort": 977,
+      "points": 1123,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 548440,
+      "team": "Calafiori Dreamin'",
+      "rank": 977,
+      "rankSort": 978,
+      "points": 1123,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 560442,
+      "team": "Hakuna Mateta",
+      "rank": 977,
+      "rankSort": 979,
+      "points": 1123,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 1944020,
+      "team": "Los Gofres",
+      "rank": 977,
+      "rankSort": 980,
+      "points": 1123,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 2219446,
+      "team": "Brunos Simskola",
+      "rank": 977,
+      "rankSort": 981,
+      "points": 1123,
+      "cohortOrigin": "official overall leaderboard"
+    },
+    {
+      "id": 10596,
+      "team": "Not too Xabi",
+      "rank": 982,
+      "rankSort": 982,
+      "points": 1123,
+      "cohortOrigin": "official overall leaderboard"
     }
-  ]
+  ],
+  "managerHistorySource": "https://fantasy.premierleague.com/api/entry/{id}/history/",
+  "originalCohortObservedAt": "2026-12-23T18:57:40Z",
+  "sourcePages": 20
 }
