@@ -14,6 +14,7 @@ import { decisionValue, valueBankedFt, type DecisionPolicy } from './decisionPol
 import { createLineupExpectation, gameweekAbsence } from './lineupExpectation';
 import { marginalFtOptionValue } from './marginalFtOption';
 import { expectedFixturePoints } from './playerModel';
+import { v2MinutesDistribution, applyV2Minutes, type V2MinutesHistory } from './v2Minutes';
 import { isEligibleNewTransferTarget } from '../transferEligibility';
 import { forecastMean, importedForecastPolicy } from '../forecastPolicy';
 import { validateSeasonChipPlan, validateSquad, type SeasonChipUse } from './seasonRules';
@@ -42,6 +43,8 @@ export interface PlannerSimulationInput extends FplReviewSimInput {
   horizonOnly?: boolean;
   /** Current-half automatic chip limit; manual scenarios remain explicit. */
   automaticChipThroughGw?: number;
+  /** Validated personal minutes candidate; absent preserves site/synthetic model. */
+  v2MinutesHistory?: V2MinutesHistory;
   /** Personal risk/FT policy; absent leaves existing site solver unchanged. */
   personalV2?: DecisionPolicy;
 
@@ -222,7 +225,8 @@ export function runPlannerSimulation(input: PlannerSimulationInput, onProgress?:
       const forecastElement = override ? {
         ...el, status: override.status, chance_of_playing_next_round: override.chance,
       } : el;
-      const bd = computePlayerXPts(forecastElement, gw, input.repoFixtures, teams, Math.max(1, completedEvents), gw - nextGw, priors);
+      const base = computePlayerXPts(forecastElement, gw, input.repoFixtures, teams, Math.max(1, completedEvents), gw - nextGw, priors);
+      const bd = input.v2MinutesHistory ? applyV2Minutes(base, v2MinutesDistribution(forecastElement,input.v2MinutesHistory.get(p.id),nextGw,Math.max(1,completedEvents),gw-nextGw)) : base;
       models.set(`${p.id}:${gw}`, bd);
       const imported = p.gwProjections?.[gw];
       // Fixture blanks override imported projections. Zero is a legitimate imported forecast.

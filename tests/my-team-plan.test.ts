@@ -378,3 +378,17 @@ test('planner graphics fit one-page cohort intelligence in Chromium',{skip:proce
   assert.ok(box.width<=boardSize.width&&box.height<=boardSize.height&&box.footer<=boardSize.height&&box.last<=box.right);
  }finally{await browser.close()}
 });
+
+test('personal planner uses V2 history in actual roadmap and projection universe',()=>{
+  const {snapshot,entry,now}=scenario();
+  const history=new Map(snapshot.players.map(p=>[p.id,[{gw:9,minutes:90,starts:1},{gw:10,minutes:90,starts:1},{gw:11,minutes:80,starts:1},{gw:12,minutes:0,starts:0},{gw:13,minutes:90,starts:1},{gw:14,minutes:90,starts:1}]]));
+  const old=buildFiveWeekPlan(snapshot,entry,now,undefined,{horizon:1});
+  const report=buildFiveWeekPlan(snapshot,entry,now,undefined,{horizon:1},undefined,history);
+  assert.equal(report.forecastEngine.candidatePlayers,snapshot.players.length);
+  assert.notDeepEqual(report.playerProjectionUniverse,old.playerProjectionUniverse);
+  const row=report.weeks[0].starters[0],expected=report.playerProjectionUniverse.find(p=>p.playerId===row.id&&p.gameweek===report.horizon[0]);
+  assert.equal(row.xPts,expected?.xPts);
+  assert.equal(report.weeks[0].starters.length,11);
+  assert.equal(report.weeks[0].bench.length,4);
+  assert.match(renderText(report),/Active forecast engine: VORTEX v2 FactorMinutes/);
+});

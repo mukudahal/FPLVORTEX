@@ -10,6 +10,8 @@ import { enrichPlayers, toRepoElement } from '../src/lib/analytics';
 import { toRepoFixtures, toRepoTeams } from '../src/lib/fixtures';
 import { runPlannerSimulation } from '../src/lib/repoModel/compassPlanner';
 import { estimateMinutesDistribution } from '../src/lib/repoModel/minutes';
+import { v2MinutesDistribution,V2_MINUTES_MODEL,factorFeatures,type V2MinutesHistory } from '../src/lib/repoModel/v2Minutes';
+import { loadV2MinutesHistory } from './v2-planner-history';
 import { makeFixtureForecasts } from '../src/lib/fixtureForecast';
 import { mapOfficialChipToPlanningChip } from '../src/lib/freeTransfers';
 import { getSnapshotFreshness } from '../src/lib/snapshotFreshness';
@@ -80,7 +82,7 @@ function validateChipHistory(history: unknown, next: number) {
   if (errors.length) throw new Error('Invalid chip history. ' + errors.join(' '));
 }
 
-export function buildFiveWeekPlan(snapshot: Snapshot, entry: EntryData, asOf = new Date(), confirmedState?: { squad: number[]; bankTenths: number; freeTransfers: number; sellingPrices: Record<number, number>; chipsUsed?: EntryData['chipsUsed'] }, evidence?: unknown, completed?: CompletedMoves) {
+export function buildFiveWeekPlan(snapshot: Snapshot, entry: EntryData, asOf = new Date(), confirmedState?: { squad: number[]; bankTenths: number; freeTransfers: number; sellingPrices: Record<number, number>; chipsUsed?: EntryData['chipsUsed'] }, evidence?: unknown, completed?: CompletedMoves, v2History?: V2MinutesHistory) {
   const now = asOf.getTime();
   assertPlanningSnapshot(snapshot, asOf);
   if (entry.provenance?.kind !== 'official' || !entry.provenance.requestedIdVerified || !['live','cache'].includes(entry.source)) throw new Error('Verified official entry required; no archived or demo team.');
@@ -133,7 +135,7 @@ export function buildFiveWeekPlan(snapshot: Snapshot, entry: EntryData, asOf = n
     new Set(context.teamNews.filter(n=>n.chance===0 && n.throughGw>next).map(n=>n.playerId)),
   );
   const result = runPlannerSimulation({
-    players, captaincyViceFallback:true, goalkeeperTransfers:goalkeeperPolicy.transfers, localForecastsOnly:true, fullHorizonTransferShortlist:true, maxNormalMoves:3, horizonOnly, automaticChipThroughGw:next<=19?19:38, currentSquadIds:ids, bankTenths:bank, freeTransfersNow:ft, sellingPrices,
+    players, v2MinutesHistory:v2History, captaincyViceFallback:true, goalkeeperTransfers:goalkeeperPolicy.transfers, localForecastsOnly:true, fullHorizonTransferShortlist:true, maxNormalMoves:3, horizonOnly, automaticChipThroughGw:next<=19?19:38, currentSquadIds:ids, bankTenths:bank, freeTransfersNow:ft, sellingPrices,
     nextGw:next, horizon:context.horizon, decay:.9, draws:10000, personalV2:PERSONAL_V2, availabilityOverrides:context.teamNews,
     chipsUsed: chipsUsed?.map(use => ({ name: mapOfficialChipToPlanningChip(use.name)!, event: use.event })), chipHistoryKnown:chipsUsed !== undefined,
     repoFixtures:fixtures, repoTeams:toRepoTeams(snapshot.teams), repoElements:elements,
@@ -160,8 +162,9 @@ export function buildFiveWeekPlan(snapshot: Snapshot, entry: EntryData, asOf = n
     const p = byId.get(id)!;
     const matches = snapshot.fixtures.filter(f => f.event === gw && (f.teamH === p.teamId || f.teamA === p.teamId));
     const availability = reportAvailability(id,gw);
-    const m = estimateMinutesDistribution({...elem.get(id)!,status:availability.status,chance_of_playing_next_round:availability.chance},
-      Math.max(1, completedEvents), gw-next);
+    const adjusted = {...elem.get(id)!,status:availability.status,chance_of_playing_next_round:availability.chance};
+    const m = v2History ? v2MinutesDistribution(adjusted,v2History.get(id),next,Math.max(1,completedEvents),gw-next)
+      : estimateMinutesDistribution(adjusted,Math.max(1,completedEvents),gw-next);
     return { id, name:p.name, code:p.code, teamCode:teams.get(p.teamId)?.code ?? null, club:teams.get(p.teamId)?.shortName, position:p.position,
       priceTenths:p.cost, xG:p.xG, xA:p.xA, ownership:p.ownership, threat:p.threat, defensiveContributions:p.defensiveContribution,
       penaltyOrder:p.penaltiesOrder, newsAdded:p.newsAdded ?? null, perFixtureStartProbability: m.pStart, perFixture60Probability: m.p60,
@@ -257,7 +260,9 @@ export function buildFiveWeekPlan(snapshot: Snapshot, entry: EntryData, asOf = n
   };
   const holdTotal=round(rows.reduce((sum,w)=>sum+w.fixedHoldXPts,0));
   const total=round(rows.reduce((sum,w)=>sum+w.xPts,0));
-  return {playerConsiderations:buildPlayerConsiderations(snapshot, result.gws.length),entryId:entry.id, teamName:entry.teamName, season:snapshot.meta.season, currentGameweek:snapshot.meta.currentEventId, computedAt:asOf.toISOString(), snapshotAt:snapshot.meta.generatedAt,
+  const considerations=buildPlayerConsiderations(snapshot, result.gws.length);
+  if(v2History) for(const p of considerations.players) for(const w of p.weeks) w.xPts=result.forecastByGw[w.gw]?.[p.id]??null;
+  return {playerConsiderations:considerations,entryId:entry.id, teamName:entry.teamName, season:snapshot.meta.season, currentGameweek:snapshot.meta.currentEventId, computedAt:asOf.toISOString(), snapshotAt:snapshot.meta.generatedAt,
     horizon:result.gws, currentRank:entry.overallRank, currentPoints:entry.overallPoints,
     completedTransfers: completed?.moves.map(move => ({
       ...move, gw: completed.gameweek, out: describe(move.outId,next), incoming: describe(move.inId,next),
@@ -266,6 +271,7 @@ export function buildFiveWeekPlan(snapshot: Snapshot, entry: EntryData, asOf = n
     goalkeeperPolicy, fixtureOpportunities, horizonSummary, cohort, averageComparison, teamNews:context.teamNews,
     openingTransferDecision:result.strategy.openingTransferDecision,
     personalAdvisor:result.personalAdvisor,
+    forecastEngine:{name:v2History?V2_MINUTES_MODEL:'VORTEX incumbent mechanistic',candidatePlayers:v2History?players.filter(p=>factorFeatures(v2History.get(p.id)??[],next)!==null).length:0,totalPlayers:players.length},
     playerProjectionUniverse:result.gws.flatMap(gw=>players.map(p=>({playerId:p.id,gameweek:gw,xPts:result.forecastByGw[gw][p.id]}))),
     teamRating:{basis:'Hold xPts divided by strongest feasible tested no-chip continuation; not a global squad optimum.',holdNetXPts:holdTotal,bestTestedNetXPts:Math.max(holdTotal,...result.options.filter(o=>o.feasible!==false).map(o=>o.horizonXPts)),
       efficiencyPct:holdTotal>0?round(100*holdTotal/Math.max(holdTotal,...result.options.filter(o=>o.feasible!==false).map(o=>o.horizonXPts))):null},
@@ -357,7 +363,7 @@ export type Report = ReturnType<typeof buildFiveWeekPlan> & {
     snapshotSource: string;
     entryAt: string;
     entrySourceUrl: string;
-    forecastInputs: { localModel: string; importedFileDate: string | null; importedPlayerWeeks: number; localPlayerWeeks: number; independentExternalModelsVerified: number };
+    forecastInputs: { localModel: string; minutesHistorySha256?: string; importedFileDate: string | null; importedPlayerWeeks: number; localPlayerWeeks: number; independentExternalModelsVerified: number };
   };
 };
 export function renderText(r: Report): string {
@@ -397,6 +403,7 @@ export function renderText(r: Report): string {
   for (const w of r.weeks) lines.push('| '+[w.gw,w.transfers.map(t=>t.out.name+' → '+t.incoming.name).join(', ')||'Roll',w.hitCost,num(w.xPts),num(w.gainVsFixedHold),num(w.deltaVsHoldThisWeek)].join(' | ')+' |');
   lines.push('', 'Search horizon GW'+r.searchGameweeks.join(', GW')+'.', '', 'The opening-XV gains add up to the fixed-squad comparison across the reported gameweeks. Rolling from a later week retains earlier decisions. Free-transfer option value is part of search ranking only.',
     '', '### Opening alternatives', '');
+  lines.push('Active forecast engine: '+r.forecastEngine.name+'; '+r.forecastEngine.candidatePlayers+'/'+r.forecastEngine.totalPlayers+' players with trained minutes features.','');
   lines.push('Team forecast coverage: '+r.playerProjectionUniverse.length+' player-gameweek projections; '+r.horizon.length+' gameweeks. Hold rating: '+num(r.teamRating.efficiencyPct)+'% of best tested no-chip continuation (not a global optimum).','');
   if(r.publicStrategy){lines.push('### Public strategy evidence (not confirmed moves)','');for(const o of r.publicStrategy.observations)lines.push('- '+o.source+' ('+o.publishedDate+', '+o.type+'): '+o.summary+' [Source]('+o.url+')');lines.push('');}
   if(r.personalAdvisor){
@@ -475,7 +482,7 @@ export function renderText(r: Report): string {
       if(m.normalDecisionHistory){const h=m.normalDecisionHistory;lines.push('Published normal decisions: '+h.rolls+'/'+h.observations+' rolls ('+percent(h.observations?h.rolls/h.observations:null)+'); '+h.hitWeeks+' hit weeks, '+h.hitPointsPaid+' hit points paid. Hit ROI requires a valid counterfactual.','');}
       if(m.provenDecisionHistory){const h=m.provenDecisionHistory;lines.push('Repeat top-10k subset: '+h.rolls+'/'+h.observations+' rolls; '+h.hitWeeks+' hit weeks. Do not use cohort ownership alone as a transfer recommendation.','');}
     }
-    if(r.historicalEvidence){const h=r.historicalEvidence;lines.push('Frozen model audit: '+h.forecast.gameweeks.length+' GWs, '+(h.forecast.vortex?.n??0)+' matched player/GWs; RMSE '+num(h.forecast.vortex?.rmse)+' vs official '+num(h.forecast.official?.rmse)+', MAE '+num(h.forecast.vortex?.mae)+' vs official '+num(h.forecast.official?.mae)+'. '+h.forecast.verdict+'.','Previous policy: '+h.baseline.joint.wins+'/'+h.baseline.joint.sampleSize+' wins vs hold, '+h.baseline.joint.netPoints+' pts. Transfer-only: '+h.baseline.transferOnly.wins+'/'+h.baseline.transferOnly.sampleSize+' wins, '+h.baseline.transferOnly.netPoints+' pts. V2 replay: '+h.guarded.joint.wins+'/'+h.guarded.joint.sampleSize+' wins, '+h.guarded.joint.ties+' ties, '+h.guarded.joint.losses+' losses, '+h.guarded.joint.netPoints+' pts. Retrospective independent-week comparisons, not proof of superiority; ≥30 GW decisions needed.','');}
+    if(r.historicalEvidence){const h=r.historicalEvidence;lines.push('Frozen incumbent model audit (not V2 candidate calibration): '+h.forecast.gameweeks.length+' GWs, '+(h.forecast.vortex?.n??0)+' matched player/GWs; RMSE '+num(h.forecast.vortex?.rmse)+' vs official '+num(h.forecast.official?.rmse)+', MAE '+num(h.forecast.vortex?.mae)+' vs official '+num(h.forecast.official?.mae)+'. '+h.forecast.verdict+'.','Previous policy: '+h.baseline.joint.wins+'/'+h.baseline.joint.sampleSize+' wins vs hold, '+h.baseline.joint.netPoints+' pts. Transfer-only: '+h.baseline.transferOnly.wins+'/'+h.baseline.transferOnly.sampleSize+' wins, '+h.baseline.transferOnly.netPoints+' pts. V2 replay: '+h.guarded.joint.wins+'/'+h.guarded.joint.sampleSize+' wins, '+h.guarded.joint.ties+' ties, '+h.guarded.joint.losses+' losses, '+h.guarded.joint.netPoints+' pts. Retrospective independent-week comparisons, not proof of superiority; ≥30 GW decisions needed.','');}
     else if(r.historicalEvidence===null)lines.push('Historical decision evidence unavailable; no win rate invented.','');
 
     lines.push('Rank objective: top '+goal.targetRank.toLocaleString('en-GB')+' by GW'+goal.targetGw+'.',
@@ -560,7 +567,8 @@ async function main() {
     ? JSON.parse(process.env.VORTEX_COMPLETED_TRANSFERS) : undefined;
   const openingEntry=verified?.entry??entry;
   const assumedId=Number(process.env.VORTEX_ASSUMED_OWNED_PLAYER_ID || 0);
-  const planned=buildFiveWeekPlan(snapshot,openingEntry,new Date(),state,evidence,completed);
+  const v2History=await loadV2MinutesHistory(snapshot,snapshot.meta.nextEventId);
+  const planned=buildFiveWeekPlan(snapshot,openingEntry,new Date(),state,evidence,completed,v2History);
   // If the manager confirms an incoming player but not the outgoing player or actual prices,
   // enumerate legal one-free-transfer scenarios. Never silently overwrite the verified public squad.
   let ownershipScenarios: Report['ownershipScenarios'];
@@ -583,7 +591,7 @@ async function main() {
         counts.set(club,(counts.get(club)??0)+1);
       }
       if([...counts.values()].some(n=>n>3)) continue;
-      const candidate=buildFiveWeekPlan(snapshot,openingEntry,new Date(),undefined,evidence,simulated);
+      const candidate=buildFiveWeekPlan(snapshot,openingEntry,new Date(),undefined,evidence,simulated,v2History);
       alternatives.push({outgoingId:outgoing.id,outgoingName:outgoing.name,horizonXPts:candidate.totalXPts,gainVsHold:candidate.gainVsHold,
         openingAction:candidate.weeks[0].transfers.map(t=>t.out.name+' → '+t.incoming.name).join(', ')||'Roll',
         bankTenths:restored.bankTenths,freeTransfers:restored.freeTransfers});
@@ -591,6 +599,12 @@ async function main() {
     ownershipScenarios={playerId:assumedId,playerName:incoming.name,assumedBuyTenths:incoming.cost,alternatives};
   }
   const playerConsiderations = await fetchVerifiedPlayerConsiderations(snapshot.meta.nextEventId, planned.horizon.length);
+  const projected = new Map(planned.playerProjectionUniverse.map(row=>[row.playerId+':'+row.gameweek,row.xPts]));
+  for(const player of playerConsiderations.players)for(const week of player.weeks){
+    const xPts=projected.get(player.id+':'+week.gw);
+    if(xPts===undefined)throw Error('Verified transfer market and planner projection roster differ. Refresh and rerun.');
+    week.xPts=xPts;
+  }
   const report: Report = {
     ...planned,
     ownershipScenarios,
@@ -598,10 +612,10 @@ async function main() {
     publicStateEvidence:verified?.publicStateEvidence,
     provenance: {
       revision,
-      modelVersion: await productionModelVersion(),
+      modelVersion: (await productionModelVersion())+'-v2-factor-minutes-'+createHash('sha256').update((await Promise.all(['src/lib/repoModel/v2MinutesCoefficients.json','src/lib/repoModel/v2Minutes.ts','scripts/v2-planner-history.ts','src/lib/repoModel/compassPlanner.ts'].map(f=>readFile(f,'utf8')))).join('\n')).digest('hex').slice(0,12),
       snapshotId: createHash('sha256').update(JSON.stringify(snapshot)).digest('hex'),
       snapshotSource: sourceUrl,
-      forecastInputs: {localModel:'VORTEX mechanistic', importedFileDate:snapshot.meta.repoData?.projectionFileDate ?? null,
+      forecastInputs: {localModel:planned.forecastEngine.name,minutesHistorySha256:createHash('sha256').update(JSON.stringify([...v2History])).digest('hex'), importedFileDate:snapshot.meta.repoData?.projectionFileDate ?? null,
         importedPlayerWeeks:0,localPlayerWeeks:snapshot.players.length*planned.horizon.length,independentExternalModelsVerified:0},
       entryAt: entry.provenance?.sourceCapturedAt ?? entry.generatedAt,
       entrySourceUrl:actualEntrySourceUrl,
@@ -642,6 +656,7 @@ async function main() {
   const archiveRoot = process.env.VORTEX_RECOMMENDATION_ARCHIVE ?? join(output,'accountability');
   {
     await writeImmutableArchive(join(archiveRoot,'inputs',report.provenance!.snapshotId+'.json.gz'),snapshot);
+    await writeImmutableArchive(join(archiveRoot,'inputs',report.provenance!.forecastInputs.minutesHistorySha256+'-v2-minutes.json.gz'),{season:report.season,openingGw:report.horizon[0],rows:[...v2History]});
     const filename = report.computedAt.replaceAll(':','-')+'-'+report.provenance!.snapshotId.slice(0,12)+'.json.gz';
     const saved = await writeImmutableArchive(join(archiveRoot,report.season.replace('/','-'),'entry-'+id,'gw'+report.horizon[0],filename), report);
     if (!saved) throw new Error('Immutable recommendation already exists at the generated archive path.');
