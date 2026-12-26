@@ -1,2307 +1,1335 @@
 {
   "season": "2026-27",
-  "gameweek": 16,
-  "deadline": "2026-12-19T11:00:00Z",
-  "checkedAt": "2026-12-24T21:21:50.215564+00:00",
+  "gameweek": 17,
+  "deadline": "2026-12-26T11:00:00Z",
+  "checkedAt": "2026-12-26T16:26:05.698509+00:00",
   "expected": 1000,
-  "captured": 1000,
-  "phase": "settled",
-  "phaseCaptured": 1000,
+  "captured": 240,
+  "phase": "published",
+  "phaseCaptured": 240,
   "completedIds": [
     38,
     130,
-    361,
     616,
-    669,
     687,
-    748,
-    1196,
-    1230,
-    1351,
-    1479,
     1654,
     1690,
-    1943,
-    2525,
-    2617,
     2712,
     2970,
-    3130,
-    3965,
-    4883,
-    5809,
     5831,
-    5842,
-    6530,
-    7027,
-    7254,
     7563,
-    7701,
     9267,
     10249,
-    10596,
     11486,
-    11594,
-    12010,
-    12632,
-    12666,
-    13052,
-    13113,
-    14316,
-    15631,
-    15823,
     16124,
     16499,
     16818,
-    16830,
-    17216,
-    17333,
-    17479,
-    17605,
-    19967,
     20202,
-    21354,
-    21778,
     21895,
     22493,
-    23023,
-    24294,
     24964,
-    25227,
-    26760,
-    27217,
-    27561,
-    28782,
     28824,
-    28895,
-    30747,
     31365,
     32058,
-    32426,
     33049,
-    33262,
-    33599,
-    35448,
-    36840,
-    37515,
-    38361,
     38834,
-    39278,
-    40668,
     41809,
     42821,
-    43981,
-    44263,
     45211,
-    45528,
     47874,
-    48675,
     48683,
-    48831,
     49526,
-    52063,
-    52096,
-    52872,
-    54501,
-    54831,
     54837,
-    54864,
-    58185,
-    58273,
-    58790,
-    58869,
-    59030,
-    61259,
-    63495,
-    64764,
-    65421,
-    67937,
     68808,
-    69005,
-    71002,
-    71163,
-    71824,
-    72045,
-    76191,
     76566,
-    76835,
-    77072,
-    77252,
-    78555,
     79464,
-    84770,
-    85994,
-    86172,
-    90889,
-    91759,
-    92360,
-    95034,
-    95813,
-    98410,
     99157,
-    101511,
-    102773,
     102826,
     104119,
-    104646,
     106739,
-    108508,
     109576,
-    110032,
-    111593,
-    112097,
     113327,
-    119692,
-    122451,
-    126418,
-    129802,
     134957,
-    135390,
     135772,
     141596,
-    144851,
-    145931,
-    147279,
-    147310,
     151010,
     152507,
-    152730,
     154290,
-    155899,
     157499,
     158536,
-    159963,
     160214,
-    160410,
-    160444,
-    161586,
-    162955,
-    163110,
-    163247,
-    169785,
-    170522,
-    170801,
     171328,
-    171759,
-    175443,
     177999,
-    178978,
-    183157,
-    185250,
-    185357,
-    191666,
     198528,
     205261,
     208675,
     209970,
-    215882,
     216412,
-    216752,
-    218170,
-    222768,
-    225223,
-    230165,
-    234103,
     236708,
-    243565,
-    243851,
     245325,
     246300,
-    250692,
     252172,
-    255045,
-    257936,
-    258001,
-    258226,
     263454,
     263770,
-    270550,
-    274089,
-    276017,
-    278844,
-    281707,
     287178,
-    290238,
-    292598,
     293389,
-    293486,
-    299809,
-    303657,
     305064,
-    305361,
-    307693,
-    312375,
-    313170,
-    317608,
     320424,
-    323383,
-    328227,
-    331738,
-    334495,
-    339015,
     340429,
-    342578,
-    342992,
-    344699,
-    351629,
-    351667,
-    351723,
-    356967,
-    357205,
-    368196,
-    368332,
-    375098,
     375939,
-    377758,
-    378019,
     379776,
-    387821,
-    390074,
-    390989,
-    397323,
-    404734,
-    406472,
-    408565,
-    409592,
     414519,
-    416904,
-    419060,
     420555,
-    420713,
-    423538,
-    424667,
-    425403,
     426058,
     433296,
-    442044,
-    443451,
-    445298,
-    459061,
-    462251,
-    464566,
     464709,
     469175,
-    471593,
-    473305,
-    475578,
-    481696,
     481707,
     483424,
     487030,
-    498414,
     499509,
-    503357,
-    511528,
-    515382,
-    519918,
-    521269,
-    532908,
-    534233,
-    536939,
-    548440,
-    549016,
-    549616,
     551402,
-    553180,
     558174,
-    560442,
     563391,
-    563466,
-    564304,
     567554,
-    577974,
-    578409,
-    585796,
-    585958,
-    587658,
     591952,
-    593968,
-    594232,
-    597654,
-    597845,
     605526,
-    606726,
     614444,
-    617425,
-    622100,
-    622445,
     625649,
     626302,
-    632825,
-    633475,
-    634785,
     638087,
-    639484,
-    645428,
     645511,
-    646060,
-    649938,
-    653868,
-    655076,
-    659579,
-    659992,
     661476,
     668763,
     678576,
-    690833,
     695378,
     703096,
-    705240,
-    710791,
     711054,
-    711288,
-    715016,
-    721060,
-    743233,
-    743729,
-    745793,
     748196,
-    750365,
-    754238,
     754869,
-    755265,
     765710,
     774358,
-    780827,
-    781675,
-    782354,
-    786058,
     799349,
     800050,
     800710,
-    807269,
-    807326,
-    807330,
-    811821,
     816652,
     819758,
-    819972,
     820114,
-    820374,
-    828013,
-    833014,
-    835647,
     836822,
-    838193,
     849843,
-    851134,
-    857014,
-    861763,
-    862955,
-    863740,
-    865944,
-    873336,
     876095,
-    876496,
     881148,
-    884098,
     892186,
-    895045,
-    895772,
-    897773,
-    899794,
-    900739,
-    902778,
     904783,
-    923182,
-    929764,
-    931436,
     936917,
     939502,
     939541,
-    942719,
-    945081,
-    945295,
-    950059,
-    950158,
     953182,
     956866,
-    959760,
-    960124,
-    960520,
-    964387,
-    964640,
-    964751,
-    965771,
-    965992,
-    966490,
-    968756,
-    973368,
-    974388,
-    975257,
-    977131,
-    978249,
-    990424,
-    992856,
-    997279,
-    1001174,
-    1005917,
-    1009010,
-    1013488,
     1014738,
-    1014785,
     1020943,
-    1021664,
     1025033,
-    1025500,
-    1028214,
     1030235,
-    1035149,
-    1038115,
     1038466,
-    1039050,
-    1039781,
     1052778,
     1057752,
     1058571,
-    1065384,
-    1065991,
-    1069275,
-    1089536,
-    1093613,
-    1098775,
-    1120807,
-    1130984,
-    1134489,
-    1136936,
-    1148820,
-    1157732,
-    1159758,
-    1163295,
-    1166026,
-    1174213,
-    1177612,
-    1181941,
-    1185060,
-    1190968,
-    1198288,
-    1204624,
-    1209021,
-    1216511,
-    1218134,
-    1224418,
-    1224538,
-    1230738,
-    1233043,
     1237474,
-    1239147,
-    1260789,
-    1263702,
-    1273879,
     1287126,
-    1287692,
-    1304330,
-    1306820,
-    1321322,
-    1324990,
     1349025,
-    1356588,
     1367416,
-    1379260,
     1393423,
-    1403546,
-    1403603,
-    1410380,
-    1411601,
-    1413978,
     1422600,
-    1428235,
-    1438252,
     1447927,
-    1448738,
-    1450964,
     1454002,
-    1456079,
-    1458782,
-    1462105,
-    1468027,
-    1470544,
     1475036,
-    1475625,
     1483758,
     1501235,
-    1513247,
-    1516005,
-    1516052,
-    1516189,
-    1518545,
-    1552208,
-    1555411,
-    1556474,
-    1570775,
     1573587,
-    1574116,
     1583013,
-    1594634,
     1605982,
-    1616725,
-    1643802,
-    1644377,
-    1662351,
-    1669217,
-    1670874,
     1678467,
-    1689107,
-    1707864,
     1729294,
-    1737780,
-    1741245,
-    1750627,
-    1751462,
-    1754746,
-    1760225,
-    1761405,
-    1763259,
-    1765663,
-    1779530,
-    1788174,
-    1791271,
-    1801819,
-    1808847,
-    1819063,
-    1823131,
     1829025,
-    1839536,
-    1854835,
     1865468,
     1875531,
-    1882296,
-    1887890,
     1889454,
-    1912009,
-    1925113,
     1929106,
-    1937064,
-    1937201,
     1937257,
     1937640,
-    1941531,
-    1944020,
-    1949486,
-    1952339,
-    1952632,
-    1972794,
-    1974277,
-    1993349,
-    2009592,
-    2017260,
-    2022775,
-    2026242,
-    2030062,
-    2053202,
     2076855,
     2089946,
-    2094426,
-    2100411,
-    2108302,
-    2109290,
-    2115780,
     2116184,
     2118566,
-    2132194,
-    2134282,
-    2150509,
-    2156305,
-    2187911,
-    2194578,
-    2199497,
-    2206786,
-    2219446,
-    2232955,
-    2236309,
-    2254522,
-    2266380,
-    2266835,
-    2275625,
-    2293217,
-    2301759,
-    2306111,
-    2330001,
     2332819,
-    2343708,
-    2380179,
-    2400678,
-    2400796,
-    2411033,
     2415383,
     2419913,
-    2425213,
-    2430762,
-    2449421,
-    2455750,
-    2498609,
-    2525088,
-    2530510,
-    2563750,
     2570128,
-    2571321,
-    2573588,
-    2574067,
     2584504,
-    2624043,
-    2634455,
     2663404,
-    2669779,
-    2682352,
-    2688447,
     2693634,
-    2696371,
     2711622,
-    2718152,
     2721176,
-    2722253,
     2726811,
-    2755289,
     2759830,
-    2760624,
-    2760707,
-    2770544,
     2783624,
-    2790458,
-    2801261,
     2823691,
-    2827477,
-    2835955,
-    2844752,
-    2860336,
     2861580,
-    2877188,
-    2892197,
-    2904791,
-    2916308,
-    2936058,
-    2941805,
     2953815,
-    2954292,
-    2972348,
     2978754,
-    3010321,
     3024643,
-    3028901,
-    3088523,
     3091326,
     3102364,
     3111648,
-    3120622,
-    3154804,
-    3171889,
-    3211022,
-    3211472,
-    3216244,
-    3221836,
-    3223264,
-    3234975,
-    3246488,
-    3256587,
-    3307413,
-    3315589,
     3338716,
-    3380166,
-    3383383,
-    3391135,
     3393153,
-    3393938,
-    3415670,
-    3422689,
-    3438908,
     3459399,
-    3460117,
-    3463291,
     3491916,
-    3495560,
-    3507471,
-    3509822,
-    3516152,
-    3541755,
-    3552689,
-    3589207,
-    3630249,
-    3630921,
-    3637410,
-    3645717,
-    3650728,
-    3651694,
-    3662209,
-    3671644,
-    3672662,
-    3682933,
-    3693085,
     3693631,
     3696857,
-    3704061,
     3720028,
-    3736533,
     3746366,
-    3752811,
-    3753938,
-    3776893,
     3785270,
-    3794980,
-    3817783,
-    3825157,
-    3831725,
-    3843240,
-    3843682,
-    3844179,
-    3849944,
-    3871956,
-    3894799,
-    3921581,
-    3948289,
-    3954847,
-    3959401,
-    3964979,
-    3971005,
-    3990363,
-    3992782,
-    4004105,
-    4005182,
-    4009852,
     4022137,
-    4025374,
     4109079,
-    4110942,
-    4126916,
-    4136980,
-    4145910,
     4153423,
-    4171712,
-    4175626,
     4182037,
-    4217040,
-    4233493,
-    4257695,
-    4312245,
-    4330223,
     4338950,
-    4340461,
     4373347,
     4406460,
     4430567,
-    4465759,
     4471762,
-    4474916,
-    4502537,
-    4525061,
-    4532985,
-    4566634,
-    4574770,
-    4581114,
-    4605716,
-    4618602,
     4633220,
-    4635159,
     4713363,
-    4717860,
-    4730883,
-    4733795,
-    4736358,
-    4775302,
-    4779154,
-    4794447,
     4800950,
-    4808877,
-    4827945,
-    4857158,
-    4864317,
     4872386,
-    4884317,
     4892987,
-    4904511,
     4923597,
-    4990060,
-    5003758,
-    5011335,
-    5031544,
-    5033221,
     5083767,
-    5093212,
-    5125229,
-    5137147,
-    5144201,
-    5151204,
-    5182817,
     5185099,
-    5186612,
     5189645,
-    5217385,
-    5218481,
     5234587,
     5236630,
-    5254718,
-    5263359,
     5333454,
-    5333640,
-    5339850,
-    5340179,
     5359755,
-    5363261,
-    5380418,
-    5382346,
-    5393965,
     5402465,
-    5426905,
     5431804,
     5454446,
-    5455958,
-    5462227,
-    5466218,
-    5503850,
-    5520007,
-    5534265,
-    5535954,
-    5559355,
-    5578453,
     5595941,
-    5616797,
-    5675821,
-    5696133,
     5705327,
-    5734308,
-    5789918,
     5801667,
-    5856793,
     5860483,
-    5862500,
-    5863557,
     5864538,
-    5881641,
-    5896479,
-    5898579,
-    5931352,
-    5993836,
-    6022610,
-    6032737,
-    6035775,
-    6048401,
-    6096419,
-    6103853,
-    6105687,
-    6137468,
-    6160402,
-    6167333,
-    6181243,
-    6242524,
-    6279327,
-    6283328,
-    6284656,
     6293132,
-    6298711,
     6301731,
-    6320783,
-    6324327,
-    6329891,
-    6341460,
-    6346118,
-    6383102,
     6395931,
-    6473743,
-    6483437,
     6487823,
-    6494808,
-    6551675,
     6608382,
-    6638449,
-    6648534,
-    6665938,
     6673857,
-    6714742,
-    6727529,
-    6761443,
     6824588,
-    6928177,
-    6937378,
     6946826,
-    6961606,
     6981516,
-    7020753,
-    7062497,
-    7093032,
-    7096459,
-    7107576,
-    7110609,
     7141134,
-    7198463,
-    7244742,
-    7245717,
-    7273126,
-    7301582,
-    7340710,
-    7385202,
-    7393282,
     7453958,
     7466513,
-    7471644,
-    7502551,
-    7519175,
-    7523144,
-    7526569,
-    7545829,
-    7550874,
-    7555788,
     7580288,
-    7606159,
-    7655784,
-    7668910,
-    7678668,
-    7690196,
-    7690267,
-    7701215,
-    7702872,
-    7740813,
-    7740963,
-    7763254,
-    7794502,
-    7817323,
-    7889601,
-    7920355,
     7940727,
-    7942288,
-    7968907,
-    7978934,
-    8006980,
-    8007377,
-    8034299,
-    8035497,
-    8050495,
     8050576,
-    8089986,
-    8101944,
     8105350,
-    8108607,
-    8111444,
-    8147391,
-    8171423,
-    8176320,
-    8214860,
     8222800,
     8243730,
-    8276960,
-    8287717,
-    8288011,
     8310869,
-    8316294,
     8354098,
     8377701,
-    8398109,
-    8405217,
     8425180,
     8434029,
-    8440777,
     8469417,
-    8509408,
-    8511451,
-    8533525,
     8568048,
-    8603908,
     8637254,
-    8653303,
-    8665753,
-    8669182,
     8678969,
-    8678975,
-    8703761,
-    8705550,
-    8795741,
-    8799538,
-    8866613,
-    8872810,
-    8878247,
-    8890826
+    8795741
   ],
   "failed": [],
-  "completeGameweek": 16,
-  "settled": true,
+  "completeGameweek": null,
+  "settled": false,
   "mostBought": [
-    {
-      "playerId": 566,
-      "player": "Silva",
-      "count": 112
-    },
-    {
-      "playerId": 79,
-      "player": "Evanilson",
-      "count": 107
-    },
-    {
-      "playerId": 15,
-      "player": "Ødegaard",
-      "count": 94
-    },
-    {
-      "playerId": 60,
-      "player": "Hill",
-      "count": 82
-    },
     {
       "playerId": 106,
       "player": "Thiago",
-      "count": 65
+      "count": 108
+    },
+    {
+      "playerId": 165,
+      "player": "João Pedro",
+      "count": 39
     },
     {
       "playerId": 40,
       "player": "Rogers",
-      "count": 60
+      "count": 36
     },
     {
       "playerId": 4,
       "player": "Gabriel",
-      "count": 50
+      "count": 23
     },
     {
-      "playerId": 115,
-      "player": "De Cuyper",
-      "count": 48
+      "playerId": 362,
+      "player": "Jacquet",
+      "count": 21
     },
     {
-      "playerId": 346,
-      "player": "Calvert-Lewin",
-      "count": 47
+      "playerId": 95,
+      "player": "O.Dango",
+      "count": 18
     },
     {
-      "playerId": 68,
-      "player": "Tavernier",
-      "count": 38
+      "playerId": 15,
+      "player": "Ødegaard",
+      "count": 17
+    },
+    {
+      "playerId": 87,
+      "player": "Ajer",
+      "count": 16
+    },
+    {
+      "playerId": 156,
+      "player": "Neto",
+      "count": 15
+    },
+    {
+      "playerId": 497,
+      "player": "Dubravka",
+      "count": 14
     }
   ],
   "mostSold": [
     {
-      "playerId": 112,
-      "player": "Van Hecke",
-      "count": 217
-    },
-    {
       "playerId": 166,
       "player": "N.Jackson",
-      "count": 203
+      "count": 105
     },
     {
-      "playerId": 426,
-      "player": "B.Fernandes",
-      "count": 114
+      "playerId": 68,
+      "player": "Tavernier",
+      "count": 62
     },
     {
-      "playerId": 453,
-      "player": "Barnes",
-      "count": 81
-    },
-    {
-      "playerId": 31,
-      "player": "Konsa",
-      "count": 73
-    },
-    {
-      "playerId": 53,
-      "player": "Manzambi",
-      "count": 65
-    },
-    {
-      "playerId": 356,
-      "player": "Virgil",
-      "count": 45
-    },
-    {
-      "playerId": 496,
-      "player": "Kinsky",
+      "playerId": 112,
+      "player": "Van Hecke",
       "count": 27
     },
     {
-      "playerId": 379,
-      "player": "Isak",
-      "count": 20
+      "playerId": 79,
+      "player": "Evanilson",
+      "count": 25
     },
     {
       "playerId": 8,
       "player": "Calafiori",
-      "count": 19
+      "count": 16
+    },
+    {
+      "playerId": 346,
+      "player": "Calvert-Lewin",
+      "count": 15
+    },
+    {
+      "playerId": 453,
+      "player": "Barnes",
+      "count": 15
+    },
+    {
+      "playerId": 53,
+      "player": "Manzambi",
+      "count": 14
+    },
+    {
+      "playerId": 496,
+      "player": "Kinsky",
+      "count": 13
+    },
+    {
+      "playerId": 109,
+      "player": "Verbruggen",
+      "count": 11
     }
   ],
   "squadOwnership": [
     {
       "playerId": 411,
       "player": "Haaland",
-      "managers": 996,
-      "ownershipPct": 99.6
-    },
-    {
-      "playerId": 124,
-      "player": "Groß",
-      "managers": 886,
-      "ownershipPct": 88.6
+      "managers": 234,
+      "ownershipPct": 97.5
     },
     {
       "playerId": 115,
       "player": "De Cuyper",
-      "managers": 881,
-      "ownershipPct": 88.1
+      "managers": 209,
+      "ownershipPct": 87.08
+    },
+    {
+      "playerId": 124,
+      "player": "Groß",
+      "managers": 208,
+      "ownershipPct": 86.67
     },
     {
       "playerId": 334,
       "player": "Muharemović",
-      "managers": 841,
-      "ownershipPct": 84.1
-    },
-    {
-      "playerId": 346,
-      "player": "Calvert-Lewin",
-      "managers": 825,
-      "ownershipPct": 82.5
+      "managers": 193,
+      "ownershipPct": 80.42
     },
     {
       "playerId": 366,
       "player": "Wirtz",
-      "managers": 740,
-      "ownershipPct": 74.0
+      "managers": 186,
+      "ownershipPct": 77.5
     },
     {
-      "playerId": 68,
-      "player": "Tavernier",
-      "managers": 727,
-      "ownershipPct": 72.7
+      "playerId": 346,
+      "player": "Calvert-Lewin",
+      "managers": 186,
+      "ownershipPct": 77.5
     },
     {
       "playerId": 566,
       "player": "Silva",
-      "managers": 687,
-      "ownershipPct": 68.7
-    },
-    {
-      "playerId": 166,
-      "player": "N.Jackson",
-      "managers": 639,
-      "ownershipPct": 63.9
-    },
-    {
-      "playerId": 109,
-      "player": "Verbruggen",
-      "managers": 544,
-      "ownershipPct": 54.4
+      "managers": 156,
+      "ownershipPct": 65.0
     },
     {
       "playerId": 40,
       "player": "Rogers",
-      "managers": 491,
-      "ownershipPct": 49.1
-    },
-    {
-      "playerId": 112,
-      "player": "Van Hecke",
-      "managers": 491,
-      "ownershipPct": 49.1
-    },
-    {
-      "playerId": 453,
-      "player": "Barnes",
-      "managers": 468,
-      "ownershipPct": 46.8
-    },
-    {
-      "playerId": 496,
-      "player": "Kinsky",
-      "managers": 431,
-      "ownershipPct": 43.1
-    },
-    {
-      "playerId": 480,
-      "player": "Gibbs-White",
-      "managers": 417,
-      "ownershipPct": 41.7
-    },
-    {
-      "playerId": 362,
-      "player": "Jacquet",
-      "managers": 383,
-      "ownershipPct": 38.3
-    },
-    {
-      "playerId": 1,
-      "player": "Raya",
-      "managers": 365,
-      "ownershipPct": 36.5
-    },
-    {
-      "playerId": 4,
-      "player": "Gabriel",
-      "managers": 290,
-      "ownershipPct": 29.0
-    },
-    {
-      "playerId": 504,
-      "player": "Vuskovic",
-      "managers": 279,
-      "ownershipPct": 27.9
-    },
-    {
-      "playerId": 60,
-      "player": "Hill",
-      "managers": 256,
-      "ownershipPct": 25.6
-    },
-    {
-      "playerId": 426,
-      "player": "B.Fernandes",
-      "managers": 245,
-      "ownershipPct": 24.5
-    },
-    {
-      "playerId": 79,
-      "player": "Evanilson",
-      "managers": 216,
-      "ownershipPct": 21.6
-    },
-    {
-      "playerId": 8,
-      "player": "Calafiori",
-      "managers": 204,
-      "ownershipPct": 20.4
-    },
-    {
-      "playerId": 385,
-      "player": "Trafford",
-      "managers": 186,
-      "ownershipPct": 18.6
-    },
-    {
-      "playerId": 15,
-      "player": "Ødegaard",
-      "managers": 167,
-      "ownershipPct": 16.7
-    },
-    {
-      "playerId": 53,
-      "player": "Manzambi",
-      "managers": 164,
-      "ownershipPct": 16.4
-    },
-    {
-      "playerId": 31,
-      "player": "Konsa",
-      "managers": 148,
-      "ownershipPct": 14.8
-    },
-    {
-      "playerId": 249,
-      "player": "Barry",
-      "managers": 142,
-      "ownershipPct": 14.2
-    },
-    {
-      "playerId": 183,
-      "player": "Rudoni",
-      "managers": 127,
-      "ownershipPct": 12.7
-    },
-    {
-      "playerId": 154,
-      "player": "Palmer",
-      "managers": 112,
-      "ownershipPct": 11.2
-    },
-    {
-      "playerId": 368,
-      "player": "Szoboszlai",
-      "managers": 97,
-      "ownershipPct": 9.7
-    },
-    {
-      "playerId": 497,
-      "player": "Dubravka",
-      "managers": 94,
-      "ownershipPct": 9.4
-    },
-    {
-      "playerId": 127,
-      "player": "Gomez",
-      "managers": 94,
-      "ownershipPct": 9.4
+      "managers": 147,
+      "ownershipPct": 61.25
     },
     {
       "playerId": 106,
       "player": "Thiago",
-      "managers": 84,
-      "ownershipPct": 8.4
+      "managers": 130,
+      "ownershipPct": 54.17
     },
     {
-      "playerId": 173,
-      "player": "Thomas",
+      "playerId": 109,
+      "player": "Verbruggen",
+      "managers": 120,
+      "ownershipPct": 50.0
+    },
+    {
+      "playerId": 362,
+      "player": "Jacquet",
+      "managers": 113,
+      "ownershipPct": 47.08
+    },
+    {
+      "playerId": 453,
+      "player": "Barnes",
+      "managers": 96,
+      "ownershipPct": 40.0
+    },
+    {
+      "playerId": 4,
+      "player": "Gabriel",
+      "managers": 95,
+      "ownershipPct": 39.58
+    },
+    {
+      "playerId": 112,
+      "player": "Van Hecke",
+      "managers": 93,
+      "ownershipPct": 38.75
+    },
+    {
+      "playerId": 480,
+      "player": "Gibbs-White",
+      "managers": 93,
+      "ownershipPct": 38.75
+    },
+    {
+      "playerId": 1,
+      "player": "Raya",
+      "managers": 92,
+      "ownershipPct": 38.33
+    },
+    {
+      "playerId": 68,
+      "player": "Tavernier",
+      "managers": 90,
+      "ownershipPct": 37.5
+    },
+    {
+      "playerId": 496,
+      "player": "Kinsky",
       "managers": 75,
-      "ownershipPct": 7.5
+      "ownershipPct": 31.25
     },
     {
-      "playerId": 87,
-      "player": "Ajer",
-      "managers": 72,
-      "ownershipPct": 7.2
+      "playerId": 60,
+      "player": "Hill",
+      "managers": 73,
+      "ownershipPct": 30.42
     },
     {
-      "playerId": 449,
-      "player": "Hall",
-      "managers": 69,
-      "ownershipPct": 6.9
+      "playerId": 426,
+      "player": "B.Fernandes",
+      "managers": 67,
+      "ownershipPct": 27.92
     },
     {
-      "playerId": 379,
-      "player": "Isak",
-      "managers": 61,
-      "ownershipPct": 6.1
+      "playerId": 504,
+      "player": "Vuskovic",
+      "managers": 63,
+      "ownershipPct": 26.25
     },
     {
-      "playerId": 623,
-      "player": "Bentley",
-      "managers": 56,
-      "ownershipPct": 5.6
-    },
-    {
-      "playerId": 95,
-      "player": "O.Dango",
-      "managers": 49,
-      "ownershipPct": 4.9
-    },
-    {
-      "playerId": 57,
-      "player": "Petrović",
+      "playerId": 249,
+      "player": "Barry",
       "managers": 47,
-      "ownershipPct": 4.7
+      "ownershipPct": 19.58
     },
     {
-      "playerId": 330,
-      "player": "Bogle",
+      "playerId": 166,
+      "player": "N.Jackson",
       "managers": 44,
-      "ownershipPct": 4.4
+      "ownershipPct": 18.33
     },
     {
-      "playerId": 356,
-      "player": "Virgil",
-      "managers": 41,
-      "ownershipPct": 4.1
+      "playerId": 15,
+      "player": "Ødegaard",
+      "managers": 43,
+      "ownershipPct": 17.92
     },
     {
-      "playerId": 301,
+      "playerId": 154,
       "player": "Palmer",
-      "managers": 36,
-      "ownershipPct": 3.6
+      "managers": 41,
+      "ownershipPct": 17.08
     },
     {
-      "playerId": 250,
-      "player": "Leno",
-      "managers": 31,
-      "ownershipPct": 3.1
-    },
-    {
-      "playerId": 236,
-      "player": "Dewsbury-Hall",
-      "managers": 31,
-      "ownershipPct": 3.1
-    },
-    {
-      "playerId": 302,
-      "player": "Button",
-      "managers": 29,
-      "ownershipPct": 2.9
-    },
-    {
-      "playerId": 304,
-      "player": "O'Shea",
-      "managers": 26,
-      "ownershipPct": 2.6
-    },
-    {
-      "playerId": 427,
-      "player": "Mbeumo",
-      "managers": 26,
-      "ownershipPct": 2.6
-    },
-    {
-      "playerId": 290,
-      "player": "Slater",
-      "managers": 24,
-      "ownershipPct": 2.4
-    },
-    {
-      "playerId": 572,
-      "player": "Tzolakis",
-      "managers": 21,
-      "ownershipPct": 2.1
-    },
-    {
-      "playerId": 277,
-      "player": "Egan",
-      "managers": 20,
-      "ownershipPct": 2.0
-    },
-    {
-      "playerId": 251,
-      "player": "Lecomte",
-      "managers": 19,
-      "ownershipPct": 1.9
-    },
-    {
-      "playerId": 82,
-      "player": "Kelleher",
-      "managers": 17,
-      "ownershipPct": 1.7
-    },
-    {
-      "playerId": 259,
-      "player": "Diop",
-      "managers": 16,
-      "ownershipPct": 1.6
-    },
-    {
-      "playerId": 332,
-      "player": "Justin",
-      "managers": 15,
-      "ownershipPct": 1.5
-    },
-    {
-      "playerId": 598,
-      "player": "Elvedi",
-      "managers": 14,
-      "ownershipPct": 1.4
-    },
-    {
-      "playerId": 58,
-      "player": "Forster",
-      "managers": 14,
-      "ownershipPct": 1.4
-    },
-    {
-      "playerId": 597,
-      "player": "Suzuki",
-      "managers": 14,
-      "ownershipPct": 1.4
-    },
-    {
-      "playerId": 565,
-      "player": "M.Sangaré",
-      "managers": 13,
-      "ownershipPct": 1.3
-    },
-    {
-      "playerId": 223,
-      "player": "Mateta",
-      "managers": 13,
-      "ownershipPct": 1.3
-    },
-    {
-      "playerId": 111,
-      "player": "Steele",
-      "managers": 12,
-      "ownershipPct": 1.2
-    },
-    {
-      "playerId": 52,
-      "player": "Alysson",
-      "managers": 12,
-      "ownershipPct": 1.2
-    },
-    {
-      "playerId": 273,
-      "player": "Phillips",
-      "managers": 11,
-      "ownershipPct": 1.1
-    },
-    {
-      "playerId": 391,
-      "player": "Gvardiol",
-      "managers": 11,
-      "ownershipPct": 1.1
-    },
-    {
-      "playerId": 534,
-      "player": "Hume",
-      "managers": 11,
-      "ownershipPct": 1.1
-    },
-    {
-      "playerId": 384,
-      "player": "Donnarumma",
-      "managers": 10,
-      "ownershipPct": 1.0
-    },
-    {
-      "playerId": 586,
-      "player": "Mendy",
-      "managers": 9,
-      "ownershipPct": 0.9
-    },
-    {
-      "playerId": 286,
-      "player": "Belloumi",
-      "managers": 9,
-      "ownershipPct": 0.9
-    },
-    {
-      "playerId": 350,
-      "player": "A.Becker",
-      "managers": 9,
-      "ownershipPct": 0.9
-    },
-    {
-      "playerId": 305,
-      "player": "Davis",
-      "managers": 8,
-      "ownershipPct": 0.8
-    },
-    {
-      "playerId": 156,
-      "player": "Neto",
-      "managers": 8,
-      "ownershipPct": 0.8
-    },
-    {
-      "playerId": 629,
-      "player": "Zetterer",
-      "managers": 8,
-      "ownershipPct": 0.8
-    },
-    {
-      "playerId": 279,
-      "player": "Ajayi",
-      "managers": 8,
-      "ownershipPct": 0.8
-    },
-    {
-      "playerId": 94,
-      "player": "Schade",
-      "managers": 8,
-      "ownershipPct": 0.8
-    },
-    {
-      "playerId": 469,
-      "player": "N.Williams",
-      "managers": 7,
-      "ownershipPct": 0.7
-    },
-    {
-      "playerId": 155,
-      "player": "Enzo",
-      "managers": 7,
-      "ownershipPct": 0.7
-    },
-    {
-      "playerId": 88,
-      "player": "Kayode",
-      "managers": 7,
-      "ownershipPct": 0.7
-    },
-    {
-      "playerId": 67,
-      "player": "Rayan",
-      "managers": 7,
-      "ownershipPct": 0.7
-    },
-    {
-      "playerId": 175,
-      "player": "van Ewijk",
-      "managers": 7,
-      "ownershipPct": 0.7
-    },
-    {
-      "playerId": 650,
-      "player": "Affengruber",
-      "managers": 7,
-      "ownershipPct": 0.7
-    },
-    {
-      "playerId": 579,
-      "player": "Araujo",
-      "managers": 6,
-      "ownershipPct": 0.6
-    },
-    {
-      "playerId": 212,
-      "player": "Hughes",
-      "managers": 6,
-      "ownershipPct": 0.6
+      "playerId": 385,
+      "player": "Trafford",
+      "managers": 39,
+      "ownershipPct": 16.25
     },
     {
       "playerId": 165,
       "player": "João Pedro",
+      "managers": 38,
+      "ownershipPct": 15.83
+    },
+    {
+      "playerId": 497,
+      "player": "Dubravka",
+      "managers": 38,
+      "ownershipPct": 15.83
+    },
+    {
+      "playerId": 127,
+      "player": "Gomez",
+      "managers": 37,
+      "ownershipPct": 15.42
+    },
+    {
+      "playerId": 53,
+      "player": "Manzambi",
+      "managers": 33,
+      "ownershipPct": 13.75
+    },
+    {
+      "playerId": 87,
+      "player": "Ajer",
+      "managers": 30,
+      "ownershipPct": 12.5
+    },
+    {
+      "playerId": 8,
+      "player": "Calafiori",
+      "managers": 30,
+      "ownershipPct": 12.5
+    },
+    {
+      "playerId": 95,
+      "player": "O.Dango",
+      "managers": 30,
+      "ownershipPct": 12.5
+    },
+    {
+      "playerId": 31,
+      "player": "Konsa",
+      "managers": 29,
+      "ownershipPct": 12.08
+    },
+    {
+      "playerId": 79,
+      "player": "Evanilson",
+      "managers": 27,
+      "ownershipPct": 11.25
+    },
+    {
+      "playerId": 368,
+      "player": "Szoboszlai",
+      "managers": 25,
+      "ownershipPct": 10.42
+    },
+    {
+      "playerId": 183,
+      "player": "Rudoni",
+      "managers": 21,
+      "ownershipPct": 8.75
+    },
+    {
+      "playerId": 623,
+      "player": "Bentley",
+      "managers": 19,
+      "ownershipPct": 7.92
+    },
+    {
+      "playerId": 173,
+      "player": "Thomas",
+      "managers": 15,
+      "ownershipPct": 6.25
+    },
+    {
+      "playerId": 156,
+      "player": "Neto",
+      "managers": 15,
+      "ownershipPct": 6.25
+    },
+    {
+      "playerId": 330,
+      "player": "Bogle",
+      "managers": 12,
+      "ownershipPct": 5.0
+    },
+    {
+      "playerId": 236,
+      "player": "Dewsbury-Hall",
+      "managers": 11,
+      "ownershipPct": 4.58
+    },
+    {
+      "playerId": 57,
+      "player": "Petrović",
+      "managers": 11,
+      "ownershipPct": 4.58
+    },
+    {
+      "playerId": 301,
+      "player": "Palmer",
+      "managers": 10,
+      "ownershipPct": 4.17
+    },
+    {
+      "playerId": 52,
+      "player": "Alysson",
+      "managers": 10,
+      "ownershipPct": 4.17
+    },
+    {
+      "playerId": 290,
+      "player": "Slater",
+      "managers": 9,
+      "ownershipPct": 3.75
+    },
+    {
+      "playerId": 572,
+      "player": "Tzolakis",
+      "managers": 9,
+      "ownershipPct": 3.75
+    },
+    {
+      "playerId": 250,
+      "player": "Leno",
+      "managers": 8,
+      "ownershipPct": 3.33
+    },
+    {
+      "playerId": 379,
+      "player": "Isak",
+      "managers": 8,
+      "ownershipPct": 3.33
+    },
+    {
+      "playerId": 175,
+      "player": "van Ewijk",
+      "managers": 8,
+      "ownershipPct": 3.33
+    },
+    {
+      "playerId": 449,
+      "player": "Hall",
+      "managers": 8,
+      "ownershipPct": 3.33
+    },
+    {
+      "playerId": 356,
+      "player": "Virgil",
       "managers": 6,
-      "ownershipPct": 0.6
+      "ownershipPct": 2.5
+    },
+    {
+      "playerId": 302,
+      "player": "Button",
+      "managers": 6,
+      "ownershipPct": 2.5
+    },
+    {
+      "playerId": 598,
+      "player": "Elvedi",
+      "managers": 6,
+      "ownershipPct": 2.5
+    },
+    {
+      "playerId": 251,
+      "player": "Lecomte",
+      "managers": 5,
+      "ownershipPct": 2.08
+    },
+    {
+      "playerId": 273,
+      "player": "Phillips",
+      "managers": 5,
+      "ownershipPct": 2.08
+    },
+    {
+      "playerId": 230,
+      "player": "Branthwaite",
+      "managers": 5,
+      "ownershipPct": 2.08
+    },
+    {
+      "playerId": 613,
+      "player": "Ahoka",
+      "managers": 5,
+      "ownershipPct": 2.08
+    },
+    {
+      "playerId": 277,
+      "player": "Egan",
+      "managers": 5,
+      "ownershipPct": 2.08
+    },
+    {
+      "playerId": 83,
+      "player": "Valdimarsson",
+      "managers": 5,
+      "ownershipPct": 2.08
+    },
+    {
+      "playerId": 534,
+      "player": "Hume",
+      "managers": 5,
+      "ownershipPct": 2.08
+    },
+    {
+      "playerId": 304,
+      "player": "O'Shea",
+      "managers": 4,
+      "ownershipPct": 1.67
+    },
+    {
+      "playerId": 111,
+      "player": "Steele",
+      "managers": 4,
+      "ownershipPct": 1.67
+    },
+    {
+      "playerId": 586,
+      "player": "Mendy",
+      "managers": 4,
+      "ownershipPct": 1.67
     },
     {
       "playerId": 86,
       "player": "Lewis-Potter",
-      "managers": 6,
-      "ownershipPct": 0.6
-    },
-    {
-      "playerId": 110,
-      "player": "Rushworth",
-      "managers": 6,
-      "ownershipPct": 0.6
-    },
-    {
-      "playerId": 272,
-      "player": "Kusi-Asare",
-      "managers": 5,
-      "ownershipPct": 0.5
-    },
-    {
-      "playerId": 539,
-      "player": "O'Nien",
-      "managers": 5,
-      "ownershipPct": 0.5
-    },
-    {
-      "playerId": 26,
-      "player": "Havertz",
-      "managers": 5,
-      "ownershipPct": 0.5
-    },
-    {
-      "playerId": 45,
-      "player": "McGinn",
-      "managers": 5,
-      "ownershipPct": 0.5
-    },
-    {
-      "playerId": 6,
-      "player": "Saliba",
-      "managers": 5,
-      "ownershipPct": 0.5
-    },
-    {
-      "playerId": 233,
-      "player": "Mykolenko",
-      "managers": 5,
-      "ownershipPct": 0.5
-    },
-    {
-      "playerId": 28,
-      "player": "Martinez",
-      "managers": 5,
-      "ownershipPct": 0.5
-    },
-    {
-      "playerId": 591,
-      "player": "Enciso",
-      "managers": 5,
-      "ownershipPct": 0.5
-    },
-    {
-      "playerId": 70,
-      "player": "Kluivert",
-      "managers": 5,
-      "ownershipPct": 0.5
-    },
-    {
-      "playerId": 567,
-      "player": "Horníček",
       "managers": 4,
-      "ownershipPct": 0.4
-    },
-    {
-      "playerId": 625,
-      "player": "Cairns",
-      "managers": 4,
-      "ownershipPct": 0.4
-    },
-    {
-      "playerId": 412,
-      "player": "Lammens",
-      "managers": 4,
-      "ownershipPct": 0.4
-    },
-    {
-      "playerId": 61,
-      "player": "Truffert",
-      "managers": 4,
-      "ownershipPct": 0.4
+      "ownershipPct": 1.67
     },
     {
       "playerId": 85,
       "player": "Van den Berg",
-      "managers": 4,
-      "ownershipPct": 0.4
-    },
-    {
-      "playerId": 268,
-      "player": "King",
-      "managers": 4,
-      "ownershipPct": 0.4
-    },
-    {
-      "playerId": 564,
-      "player": "Scherpen",
-      "managers": 4,
-      "ownershipPct": 0.4
-    },
-    {
-      "playerId": 529,
-      "player": "Roefs",
-      "managers": 4,
-      "ownershipPct": 0.4
-    },
-    {
-      "playerId": 445,
-      "player": "Thiaw",
-      "managers": 4,
-      "ownershipPct": 0.4
-    },
-    {
-      "playerId": 201,
-      "player": "Muñoz",
       "managers": 3,
-      "ownershipPct": 0.3
+      "ownershipPct": 1.25
     },
     {
-      "playerId": 512,
-      "player": "Kudus",
+      "playerId": 229,
+      "player": "Tarkowski",
       "managers": 3,
-      "ownershipPct": 0.3
+      "ownershipPct": 1.25
     },
     {
-      "playerId": 555,
-      "player": "Matthews",
+      "playerId": 367,
+      "player": "Gakpo",
       "managers": 3,
-      "ownershipPct": 0.3
+      "ownershipPct": 1.25
     },
     {
-      "playerId": 542,
-      "player": "E.Le Fée",
+      "playerId": 539,
+      "player": "O'Nien",
       "managers": 3,
-      "ownershipPct": 0.3
+      "ownershipPct": 1.25
     },
     {
-      "playerId": 36,
-      "player": "Maatsen",
+      "playerId": 412,
+      "player": "Lammens",
       "managers": 3,
-      "ownershipPct": 0.3
+      "ownershipPct": 1.25
+    },
+    {
+      "playerId": 82,
+      "player": "Kelleher",
+      "managers": 3,
+      "ownershipPct": 1.25
+    },
+    {
+      "playerId": 110,
+      "player": "Rushworth",
+      "managers": 3,
+      "ownershipPct": 1.25
+    },
+    {
+      "playerId": 332,
+      "player": "Justin",
+      "managers": 3,
+      "ownershipPct": 1.25
+    },
+    {
+      "playerId": 629,
+      "player": "Zetterer",
+      "managers": 3,
+      "ownershipPct": 1.25
+    },
+    {
+      "playerId": 384,
+      "player": "Donnarumma",
+      "managers": 3,
+      "ownershipPct": 1.25
+    },
+    {
+      "playerId": 597,
+      "player": "Suzuki",
+      "managers": 3,
+      "ownershipPct": 1.25
+    },
+    {
+      "playerId": 88,
+      "player": "Kayode",
+      "managers": 3,
+      "ownershipPct": 1.25
+    },
+    {
+      "playerId": 70,
+      "player": "Kluivert",
+      "managers": 3,
+      "ownershipPct": 1.25
+    },
+    {
+      "playerId": 272,
+      "player": "Kusi-Asare",
+      "managers": 2,
+      "ownershipPct": 0.83
+    },
+    {
+      "playerId": 58,
+      "player": "Forster",
+      "managers": 2,
+      "ownershipPct": 0.83
+    },
+    {
+      "playerId": 427,
+      "player": "Mbeumo",
+      "managers": 2,
+      "ownershipPct": 0.83
+    },
+    {
+      "playerId": 567,
+      "player": "Horníček",
+      "managers": 2,
+      "ownershipPct": 0.83
+    },
+    {
+      "playerId": 323,
+      "player": "McAteer",
+      "managers": 2,
+      "ownershipPct": 0.83
+    },
+    {
+      "playerId": 28,
+      "player": "Martinez",
+      "managers": 2,
+      "ownershipPct": 0.83
+    },
+    {
+      "playerId": 259,
+      "player": "Diop",
+      "managers": 2,
+      "ownershipPct": 0.83
     },
     {
       "playerId": 533,
       "player": "Mukiele",
-      "managers": 3,
-      "ownershipPct": 0.3
-    },
-    {
-      "playerId": 16,
-      "player": "Madueke",
-      "managers": 3,
-      "ownershipPct": 0.3
-    },
-    {
-      "playerId": 423,
-      "player": "Shaw",
-      "managers": 3,
-      "ownershipPct": 0.3
-    },
-    {
-      "playerId": 321,
-      "player": "Walle Egeli",
       "managers": 2,
-      "ownershipPct": 0.2
+      "ownershipPct": 0.83
     },
     {
-      "playerId": 601,
-      "player": "Williams-Barnett",
+      "playerId": 279,
+      "player": "Ajayi",
       "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 552,
-      "player": "Brobbey",
-      "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 237,
-      "player": "Ndiaye",
-      "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 78,
-      "player": "Kroupi.Jr",
-      "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 503,
-      "player": "Van de Ven",
-      "managers": 2,
-      "ownershipPct": 0.2
+      "ownershipPct": 0.83
     },
     {
       "playerId": 289,
       "player": "Crooks",
       "managers": 2,
-      "ownershipPct": 0.2
+      "ownershipPct": 0.83
     },
     {
-      "playerId": 499,
-      "player": "Pedro Porro",
+      "playerId": 350,
+      "player": "A.Becker",
       "managers": 2,
-      "ownershipPct": 0.2
+      "ownershipPct": 0.83
     },
     {
-      "playerId": 467,
-      "player": "Sels",
+      "playerId": 151,
+      "player": "Acheampong",
       "managers": 2,
-      "ownershipPct": 0.2
+      "ownershipPct": 0.83
     },
     {
-      "playerId": 448,
-      "player": "Burn",
+      "playerId": 223,
+      "player": "Mateta",
       "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 254,
-      "player": "Robinson",
-      "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 129,
-      "player": "Ayari",
-      "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 481,
-      "player": "Anderson",
-      "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 5,
-      "player": "J.Timber",
-      "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 667,
-      "player": "Wright",
-      "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 98,
-      "player": "Janelt",
-      "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 226,
-      "player": "Pickford",
-      "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 37,
-      "player": "Lindelöf",
-      "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 230,
-      "player": "Branthwaite",
-      "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 428,
-      "player": "Cunha",
-      "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 593,
-      "player": "Dedić",
-      "managers": 2,
-      "ownershipPct": 0.2
-    },
-    {
-      "playerId": 472,
-      "player": "Murillo",
-      "managers": 2,
-      "ownershipPct": 0.2
+      "ownershipPct": 0.83
     },
     {
       "playerId": 252,
       "player": "McNally",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 558,
-      "player": "Schlager",
+      "playerId": 661,
+      "player": "Balcombe",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 557,
-      "player": "Tzolis",
+      "playerId": 512,
+      "player": "Kudus",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 613,
-      "player": "Ahoka",
+      "playerId": 601,
+      "player": "Williams-Barnett",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 13,
-      "player": "Rice",
+      "playerId": 305,
+      "player": "Davis",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 51,
-      "player": "George Hemmings",
+      "playerId": 650,
+      "player": "Affengruber",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 627,
-      "player": "Barcola",
+      "playerId": 552,
+      "player": "Brobbey",
       "managers": 1,
-      "ownershipPct": 0.1
-    },
-    {
-      "playerId": 295,
-      "player": "McBurnie",
-      "managers": 1,
-      "ownershipPct": 0.1
-    },
-    {
-      "playerId": 171,
-      "player": "Dovin",
-      "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
       "playerId": 138,
       "player": "Kostoulas",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 64,
-      "player": "Smith",
+      "playerId": 237,
+      "player": "Ndiaye",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
       "playerId": 345,
       "player": "Tanaka",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 414,
-      "player": "Heaton",
+      "playerId": 67,
+      "player": "Rayan",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 560,
-      "player": "Penders",
+      "playerId": 16,
+      "player": "Madueke",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
+    },
+    {
+      "playerId": 303,
+      "player": "Kipré",
+      "managers": 1,
+      "ownershipPct": 0.42
+    },
+    {
+      "playerId": 254,
+      "player": "Robinson",
+      "managers": 1,
+      "ownershipPct": 0.42
     },
     {
       "playerId": 105,
       "player": "Anthony",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 526,
-      "player": "Solanke",
+      "playerId": 286,
+      "player": "Belloumi",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 280,
-      "player": "Coyle",
+      "playerId": 564,
+      "player": "Scherpen",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 69,
-      "player": "Scott",
+      "playerId": 481,
+      "player": "Anderson",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 323,
-      "player": "McAteer",
+      "playerId": 591,
+      "player": "Enciso",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 336,
-      "player": "Okafor",
+      "playerId": 113,
+      "player": "F.Kadıoğlu",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 474,
-      "player": "Jair Cunha",
+      "playerId": 501,
+      "player": "Danso",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 349,
-      "player": "Mateo Joseph",
+      "playerId": 94,
+      "player": "Schade",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
       "playerId": 502,
       "player": "Robertson",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 495,
-      "player": "Austin",
+      "playerId": 667,
+      "player": "Wright",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 91,
-      "player": "Pinnock",
+      "playerId": 98,
+      "player": "Janelt",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 96,
-      "player": "Damsgaard",
+      "playerId": 37,
+      "player": "Lindelöf",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 282,
-      "player": "Giles",
+      "playerId": 555,
+      "player": "Matthews",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 211,
-      "player": "Yeremy",
+      "playerId": 157,
+      "player": "Estêvão",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
+    },
+    {
+      "playerId": 503,
+      "player": "Van de Ven",
+      "managers": 1,
+      "ownershipPct": 0.42
+    },
+    {
+      "playerId": 558,
+      "player": "Schlager",
+      "managers": 1,
+      "ownershipPct": 0.42
+    },
+    {
+      "playerId": 233,
+      "player": "Mykolenko",
+      "managers": 1,
+      "ownershipPct": 0.42
+    },
+    {
+      "playerId": 155,
+      "player": "Enzo",
+      "managers": 1,
+      "ownershipPct": 0.42
     },
     {
       "playerId": 671,
       "player": "Gunter",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
+    },
+    {
+      "playerId": 306,
+      "player": "Greaves",
+      "managers": 1,
+      "ownershipPct": 0.42
     },
     {
       "playerId": 176,
       "player": "Dasilva",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 473,
-      "player": "Aina",
+      "playerId": 625,
+      "player": "Cairns",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 288,
-      "player": "Dowell",
+      "playerId": 565,
+      "player": "M.Sangaré",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 424,
-      "player": "Amass",
+      "playerId": 6,
+      "player": "Saliba",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 460,
-      "player": "Willock",
+      "playerId": 226,
+      "player": "Pickford",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
     },
     {
-      "playerId": 10,
-      "player": "White",
+      "playerId": 445,
+      "player": "Thiaw",
       "managers": 1,
-      "ownershipPct": 0.1
+      "ownershipPct": 0.42
+    },
+    {
+      "playerId": 423,
+      "player": "Shaw",
+      "managers": 1,
+      "ownershipPct": 0.42
+    },
+    {
+      "playerId": 212,
+      "player": "Hughes",
+      "managers": 1,
+      "ownershipPct": 0.42
     }
   ],
   "chipCounts": {
-    "none": 794,
-    "3xc": 146,
-    "wildcard": 7,
-    "bboost": 46,
-    "freehit": 7
+    "none": 220,
+    "freehit": 8,
+    "wildcard": 10,
+    "bboost": 2
   },
   "captains": [
     {
       "playerId": 411,
       "player": "Haaland",
-      "count": 932
+      "count": 181
     },
     {
-      "playerId": 115,
-      "player": "De Cuyper",
-      "count": 45
+      "playerId": 426,
+      "player": "B.Fernandes",
+      "count": 26
     },
     {
-      "playerId": 79,
-      "player": "Evanilson",
-      "count": 13
+      "playerId": 106,
+      "player": "Thiago",
+      "count": 15
     },
     {
-      "playerId": 124,
-      "player": "Groß",
+      "playerId": 154,
+      "player": "Palmer",
+      "count": 7
+    },
+    {
+      "playerId": 165,
+      "player": "João Pedro",
       "count": 4
+    },
+    {
+      "playerId": 366,
+      "player": "Wirtz",
+      "count": 2
+    },
+    {
+      "playerId": 4,
+      "player": "Gabriel",
+      "count": 2
+    },
+    {
+      "playerId": 249,
+      "player": "Barry",
+      "count": 1
+    },
+    {
+      "playerId": 40,
+      "player": "Rogers",
+      "count": 1
+    },
+    {
+      "playerId": 480,
+      "player": "Gibbs-White",
+      "count": 1
+    }
+  ],
+  "repeatTop10k": 27,
+  "provenMostBought": [
+    {
+      "playerId": 106,
+      "player": "Thiago",
+      "count": 9
+    },
+    {
+      "playerId": 497,
+      "player": "Dubravka",
+      "count": 4
+    },
+    {
+      "playerId": 613,
+      "player": "Ahoka",
+      "count": 3
     },
     {
       "playerId": 453,
       "player": "Barnes",
       "count": 2
+    },
+    {
+      "playerId": 165,
+      "player": "João Pedro",
+      "count": 2
+    },
+    {
+      "playerId": 362,
+      "player": "Jacquet",
+      "count": 2
+    },
+    {
+      "playerId": 1,
+      "player": "Raya",
+      "count": 2
+    },
+    {
+      "playerId": 88,
+      "player": "Kayode",
+      "count": 2
+    },
+    {
+      "playerId": 127,
+      "player": "Gomez",
+      "count": 2
+    },
+    {
+      "playerId": 366,
+      "player": "Wirtz",
+      "count": 2
+    }
+  ],
+  "provenMostSold": [
+    {
+      "playerId": 166,
+      "player": "N.Jackson",
+      "count": 11
+    },
+    {
+      "playerId": 68,
+      "player": "Tavernier",
+      "count": 4
+    },
+    {
+      "playerId": 334,
+      "player": "Muharemović",
+      "count": 2
+    },
+    {
+      "playerId": 368,
+      "player": "Szoboszlai",
+      "count": 2
+    },
+    {
+      "playerId": 88,
+      "player": "Kayode",
+      "count": 2
+    },
+    {
+      "playerId": 251,
+      "player": "Lecomte",
+      "count": 2
+    },
+    {
+      "playerId": 427,
+      "player": "Mbeumo",
+      "count": 1
+    },
+    {
+      "playerId": 512,
+      "player": "Kudus",
+      "count": 1
+    },
+    {
+      "playerId": 356,
+      "player": "Virgil",
+      "count": 1
     },
     {
       "playerId": 346,
       "player": "Calvert-Lewin",
       "count": 1
-    },
-    {
-      "playerId": 60,
-      "player": "Hill",
-      "count": 1
-    },
-    {
-      "playerId": 379,
-      "player": "Isak",
-      "count": 1
-    },
-    {
-      "playerId": 15,
-      "player": "Ødegaard",
-      "count": 1
-    }
-  ],
-  "repeatTop10k": 53,
-  "provenMostBought": [
-    {
-      "playerId": 566,
-      "player": "Silva",
-      "count": 8
-    },
-    {
-      "playerId": 60,
-      "player": "Hill",
-      "count": 6
-    },
-    {
-      "playerId": 154,
-      "player": "Palmer",
-      "count": 5
-    },
-    {
-      "playerId": 334,
-      "player": "Muharemović",
-      "count": 5
-    },
-    {
-      "playerId": 480,
-      "player": "Gibbs-White",
-      "count": 4
-    },
-    {
-      "playerId": 106,
-      "player": "Thiago",
-      "count": 4
-    },
-    {
-      "playerId": 15,
-      "player": "Ødegaard",
-      "count": 4
-    },
-    {
-      "playerId": 79,
-      "player": "Evanilson",
-      "count": 4
-    },
-    {
-      "playerId": 68,
-      "player": "Tavernier",
-      "count": 3
-    },
-    {
-      "playerId": 4,
-      "player": "Gabriel",
-      "count": 3
-    }
-  ],
-  "provenMostSold": [
-    {
-      "playerId": 112,
-      "player": "Van Hecke",
-      "count": 9
-    },
-    {
-      "playerId": 426,
-      "player": "B.Fernandes",
-      "count": 8
-    },
-    {
-      "playerId": 166,
-      "player": "N.Jackson",
-      "count": 7
-    },
-    {
-      "playerId": 31,
-      "player": "Konsa",
-      "count": 5
-    },
-    {
-      "playerId": 453,
-      "player": "Barnes",
-      "count": 4
-    },
-    {
-      "playerId": 173,
-      "player": "Thomas",
-      "count": 3
-    },
-    {
-      "playerId": 356,
-      "player": "Virgil",
-      "count": 3
-    },
-    {
-      "playerId": 379,
-      "player": "Isak",
-      "count": 3
-    },
-    {
-      "playerId": 53,
-      "player": "Manzambi",
-      "count": 2
-    },
-    {
-      "playerId": 183,
-      "player": "Rudoni",
-      "count": 2
     }
   ],
   "normalDecisionHistory": {
-    "observations": 13387,
-    "rolls": 5543,
-    "hitWeeks": 151,
-    "hitPointsPaid": 648
+    "observations": 3421,
+    "rolls": 1414,
+    "hitWeeks": 30,
+    "hitPointsPaid": 124
   },
   "provenDecisionHistory": {
-    "observations": 706,
-    "rolls": 319,
-    "hitWeeks": 4,
-    "hitPointsPaid": 16
+    "observations": 383,
+    "rolls": 184,
+    "hitWeeks": 2,
+    "hitPointsPaid": 8
   },
   "hitRoi": null
 }
